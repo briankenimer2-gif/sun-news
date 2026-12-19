@@ -1,0 +1,933 @@
+{
+ "_about": "Direct RSS feeds (source = the outlet) and Google News searches (each result names its own outlet). section = where stories from this feed go unless the headline clearly belongs elsewhere. Searches marked 'follow' come from Brian's LinkedIn and YouTube follows.",
+ "direct": [
+  {
+   "source": "Fox News",
+   "section": "national",
+   "url": "https://moxie.foxnews.com/google-publisher/latest.xml"
+  },
+  {
+   "source": "Fox News",
+   "section": "national",
+   "url": "https://moxie.foxnews.com/google-publisher/politics.xml"
+  },
+  {
+   "source": "Fox News",
+   "section": "global",
+   "url": "https://moxie.foxnews.com/google-publisher/world.xml"
+  },
+  {
+   "source": "Fox News",
+   "section": "national",
+   "url": "https://moxie.foxnews.com/google-publisher/us.xml"
+  },
+  {
+   "source": "Fox Business",
+   "section": "national",
+   "url": "https://moxie.foxbusiness.com/google-publisher/latest.xml"
+  },
+  {
+   "source": "New York Post",
+   "section": "national",
+   "url": "https://nypost.com/news/feed/"
+  },
+  {
+   "source": "New York Post",
+   "section": "national",
+   "url": "https://nypost.com/us-news/feed/"
+  },
+  {
+   "source": "New York Post",
+   "section": "global",
+   "url": "https://nypost.com/world-news/feed/"
+  },
+  {
+   "source": "New York Post",
+   "section": "national",
+   "url": "https://nypost.com/business/feed/"
+  },
+  {
+   "source": "Washington Examiner",
+   "section": "national",
+   "url": "https://www.washingtonexaminer.com/feed"
+  },
+  {
+   "source": "Daily Signal",
+   "section": "national",
+   "url": "https://www.dailysignal.com/feed/"
+  },
+  {
+   "source": "Just the News",
+   "section": "national",
+   "url": "https://justthenews.com/rss.xml"
+  },
+  {
+   "source": "The Federalist",
+   "section": "national",
+   "url": "https://thefederalist.com/feed/"
+  },
+  {
+   "source": "Daily Wire",
+   "section": "national",
+   "url": "https://www.dailywire.com/feeds/rss.xml"
+  },
+  {
+   "source": "Christian Post",
+   "section": "national",
+   "url": "https://www.christianpost.com/rss"
+  },
+  {
+   "source": "Catholic News Agency",
+   "section": "global",
+   "url": "https://www.catholicnewsagency.com/rss"
+  },
+  {
+   "source": "Daily Citizen",
+   "section": "national",
+   "url": "https://dailycitizen.focusonthefamily.com/feed/"
+  },
+  {
+   "source": "Deseret News",
+   "section": "national",
+   "url": "https://www.deseret.com/arc/outboundfeeds/rss/?outputType=xml"
+  },
+  {
+   "source": "CBS News",
+   "section": "national",
+   "url": "https://www.cbsnews.com/latest/rss/main"
+  },
+  {
+   "source": "CBS News",
+   "section": "national",
+   "url": "https://www.cbsnews.com/latest/rss/politics"
+  },
+  {
+   "source": "CBS News",
+   "section": "global",
+   "url": "https://www.cbsnews.com/latest/rss/world"
+  },
+  {
+   "source": "CBS News",
+   "section": "national",
+   "url": "https://www.cbsnews.com/latest/rss/moneywatch"
+  },
+  {
+   "source": "NBC News",
+   "section": "national",
+   "url": "https://feeds.nbcnews.com/nbcnews/public/news"
+  },
+  {
+   "source": "ABC News",
+   "section": "national",
+   "url": "https://abcnews.go.com/abcnews/topstories"
+  },
+  {
+   "source": "ABC News",
+   "section": "national",
+   "url": "https://abcnews.go.com/abcnews/politicsheadlines"
+  },
+  {
+   "source": "ABC News",
+   "section": "global",
+   "url": "https://abcnews.go.com/abcnews/internationalheadlines"
+  },
+  {
+   "source": "UPI",
+   "section": "national",
+   "url": "https://rss.upi.com/news/top_news.rss"
+  },
+  {
+   "source": "UPI",
+   "section": "global",
+   "url": "https://rss.upi.com/news/world_news.rss"
+  },
+  {
+   "source": "The Hill",
+   "section": "national",
+   "url": "https://thehill.com/feed/"
+  },
+  {
+   "source": "BBC",
+   "section": "global",
+   "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+  },
+  {
+   "source": "Al Jazeera",
+   "section": "global",
+   "url": "https://www.aljazeera.com/xml/rss/all.xml"
+  },
+  {
+   "source": "AFP",
+   "section": "global",
+   "url": "https://www.france24.com/en/rss"
+  },
+  {
+   "source": "USNI News",
+   "section": "national",
+   "url": "https://news.usni.org/feed"
+  },
+  {
+   "source": "Defense News",
+   "section": "national",
+   "url": "https://www.defensenews.com/arc/outboundfeeds/rss/"
+  },
+  {
+   "source": "Breaking Defense",
+   "section": "national",
+   "url": "https://breakingdefense.com/feed/"
+  },
+  {
+   "source": "CBC",
+   "section": "continental",
+   "url": "https://www.cbc.ca/webfeed/rss/rss-topstories"
+  },
+  {
+   "source": "Global News",
+   "section": "continental",
+   "url": "https://globalnews.ca/feed/"
+  },
+  {
+   "source": "Mexico News Daily",
+   "section": "continental",
+   "url": "https://mexiconewsdaily.com/feed/"
+  },
+  {
+   "source": "MercoPress",
+   "section": "hemisphere",
+   "url": "https://en.mercopress.com/rss"
+  },
+  {
+   "source": "NBC4 Columbus (WCMH)",
+   "section": "local",
+   "url": "https://www.nbc4i.com/feed/"
+  },
+  {
+   "source": "10TV Columbus (WBNS)",
+   "section": "local",
+   "url": "https://www.10tv.com/feeds/syndication/rss/news/local"
+  },
+  {
+   "source": "ABC6 Columbus (WSYX)",
+   "section": "local",
+   "url": "https://abc6onyourside.com/news/local.rss"
+  },
+  {
+   "source": "Ohio Capital Journal",
+   "section": "state",
+   "url": "https://ohiocapitaljournal.com/feed/"
+  },
+  {
+   "source": "Signal Ohio",
+   "section": "state",
+   "url": "https://signalohio.org/feed/"
+  },
+  {
+   "source": "cleveland.com",
+   "section": "state",
+   "url": "https://www.cleveland.com/arc/outboundfeeds/rss/?outputType=xml"
+  },
+  {
+   "source": "WLWT",
+   "section": "state",
+   "url": "https://www.wlwt.com/topstories-rss"
+  },
+  {
+   "source": "Fox 8 Cleveland",
+   "section": "state",
+   "url": "https://fox8.com/feed/"
+  }
+ ],
+ "google": [
+  {
+   "section": "local",
+   "q": "Columbus Ohio"
+  },
+  {
+   "section": "local",
+   "q": "Franklin County Ohio"
+  },
+  {
+   "section": "local",
+   "q": "Gahanna OR Reynoldsburg OR Blacklick OR \"New Albany\" OR Pataskala"
+  },
+  {
+   "section": "local",
+   "q": "\"Licking County\" OR Newark Ohio OR Heath Ohio"
+  },
+  {
+   "section": "local",
+   "q": "\"Delaware County\" Ohio OR Westerville OR Dublin Ohio"
+  },
+  {
+   "section": "local",
+   "q": "\"Fairfield County\" Ohio OR Lancaster Ohio OR Pickerington"
+  },
+  {
+   "section": "local",
+   "q": "Columbus City Council OR Ginther OR \"Columbus police\""
+  },
+  {
+   "section": "local",
+   "q": "\"Columbus City Schools\" OR \"Ohio State University\" -football"
+  },
+  {
+   "section": "local",
+   "q": "Intel Ohio OR \"Rickenbacker\" OR \"John Glenn Columbus\" OR COTA"
+  },
+  {
+   "section": "local",
+   "q": "\"One Columbus\" OR \"Columbus Partnership\" OR central Ohio business",
+   "follow": true
+  },
+  {
+   "section": "state",
+   "q": "Ohio Statehouse OR \"Ohio House\" OR \"Ohio Senate\""
+  },
+  {
+   "section": "state",
+   "q": "Ohio governor OR DeWine OR \"Amy Acton\" OR Ramaswamy"
+  },
+  {
+   "section": "state",
+   "q": "\"Ohio Supreme Court\" OR \"Ohio attorney general\""
+  },
+  {
+   "section": "state",
+   "q": "Ohio bill law OR legislation"
+  },
+  {
+   "section": "state",
+   "q": "Cleveland Ohio"
+  },
+  {
+   "section": "state",
+   "q": "Cincinnati Ohio"
+  },
+  {
+   "section": "state",
+   "q": "Dayton Ohio OR \"Wright-Patterson\""
+  },
+  {
+   "section": "state",
+   "q": "Toledo Ohio OR Akron Ohio OR Youngstown"
+  },
+  {
+   "section": "state",
+   "q": "Ohio economy OR jobs OR company OR plant"
+  },
+  {
+   "section": "state",
+   "q": "Ohio energy OR \"AEP Ohio\" OR \"data center\" Ohio"
+  },
+  {
+   "section": "state",
+   "q": "\"Sherrod Brown\" OR \"Jon Husted\" OR \"Bernie Moreno\""
+  },
+  {
+   "section": "regional",
+   "q": "Michigan governor OR legislature OR Detroit"
+  },
+  {
+   "section": "regional",
+   "q": "Indiana governor OR legislature OR Indianapolis"
+  },
+  {
+   "section": "regional",
+   "q": "Pennsylvania governor OR legislature OR Pittsburgh OR Philadelphia"
+  },
+  {
+   "section": "regional",
+   "q": "Kentucky governor OR legislature OR Louisville"
+  },
+  {
+   "section": "regional",
+   "q": "West Virginia governor OR legislature OR Charleston WV"
+  },
+  {
+   "section": "regional",
+   "q": "Illinois governor OR legislature OR Chicago"
+  },
+  {
+   "section": "regional",
+   "q": "Wisconsin governor OR legislature OR Milwaukee"
+  },
+  {
+   "section": "regional",
+   "q": "Minnesota governor OR legislature OR Minneapolis"
+  },
+  {
+   "section": "regional",
+   "q": "Iowa governor OR legislature OR \"Des Moines\""
+  },
+  {
+   "section": "regional",
+   "q": "Missouri governor OR legislature OR \"St. Louis\" OR \"Kansas City\""
+  },
+  {
+   "section": "regional",
+   "q": "Great Lakes shipyard OR Marinette OR \"Sturgeon Bay\"",
+   "follow": true
+  },
+  {
+   "section": "national",
+   "q": "Congress OR Senate OR House vote"
+  },
+  {
+   "section": "national",
+   "q": "White House OR Trump administration"
+  },
+  {
+   "section": "national",
+   "q": "\"Supreme Court\" ruling"
+  },
+  {
+   "section": "national",
+   "q": "\"religious liberty\" OR \"religious freedom\""
+  },
+  {
+   "section": "national",
+   "q": "Christian OR church OR pastor OR Catholic OR evangelical"
+  },
+  {
+   "section": "national",
+   "q": "pro-life OR abortion law"
+  },
+  {
+   "section": "national",
+   "q": "economy OR inflation OR \"Federal Reserve\" OR jobs report"
+  },
+  {
+   "section": "national",
+   "q": "\"stock market\" OR Dow OR S&P 500"
+  },
+  {
+   "section": "national",
+   "q": "tariffs OR trade deal"
+  },
+  {
+   "section": "national",
+   "q": "Navy shipbuilding OR shipyard"
+  },
+  {
+   "section": "national",
+   "q": "\"Huntington Ingalls\" OR HII OR \"Newport News Shipbuilding\" OR \"Bath Iron Works\" OR \"Electric Boat\"",
+   "follow": true
+  },
+  {
+   "section": "national",
+   "q": "submarine OR destroyer OR frigate OR \"aircraft carrier\" Navy"
+  },
+  {
+   "section": "national",
+   "q": "Pentagon OR Hegseth OR \"Defense Department\""
+  },
+  {
+   "section": "national",
+   "q": "defense contract OR \"Lockheed Martin\" OR \"BAE Systems\" OR Raytheon"
+  },
+  {
+   "section": "national",
+   "q": "Anduril OR Saronic OR Palantir OR Hadrian OR \"defense tech\"",
+   "follow": true
+  },
+  {
+   "section": "national",
+   "q": "\"Coast Guard\" cutter OR icebreaker",
+   "follow": true
+  },
+  {
+   "section": "national",
+   "q": "\"Marine Corps\" OR Army OR \"Air Force\" OR \"Space Force\""
+  },
+  {
+   "section": "national",
+   "q": "energy OR oil OR \"natural gas\" OR nuclear power OR grid"
+  },
+  {
+   "section": "national",
+   "q": "\"data center\" OR Nvidia OR Intel OR semiconductor",
+   "follow": true
+  },
+  {
+   "section": "national",
+   "q": "artificial intelligence OR OpenAI OR Anthropic OR Google AI"
+  },
+  {
+   "section": "national",
+   "q": "robotics OR \"advanced manufacturing\" OR reshoring OR factory",
+   "follow": true
+  },
+  {
+   "section": "national",
+   "q": "airline OR FAA OR Boeing OR \"air traffic\"",
+   "follow": true
+  },
+  {
+   "section": "national",
+   "q": "\"private jet\" OR \"business aviation\" OR NetJets OR Flexjet",
+   "follow": true
+  },
+  {
+   "section": "national",
+   "q": "NASA OR SpaceX OR launch"
+  },
+  {
+   "section": "national",
+   "q": "FDA OR CDC OR \"health officials\" OR measles"
+  },
+  {
+   "section": "national",
+   "q": "storm OR hurricane OR tornado OR \"winter weather\" OR \"National Weather Service\""
+  },
+  {
+   "section": "national",
+   "q": "court OR judge OR indicted OR sentenced"
+  },
+  {
+   "section": "national",
+   "q": "immigration OR border OR ICE OR deportation"
+  },
+  {
+   "section": "national",
+   "q": "Commerce Secretary OR Lutnick OR \"small business\"",
+   "follow": true
+  },
+  {
+   "section": "national",
+   "q": "\"Sen. John Kennedy\" OR \"Jen Kiggans\" OR Youngkin",
+   "follow": true
+  },
+  {
+   "section": "national",
+   "q": "coatings OR \"surface preparation\" OR corrosion OR blasting industry",
+   "follow": true
+  },
+  {
+   "section": "continental",
+   "q": "Canada Carney OR Ottawa OR Parliament"
+  },
+  {
+   "section": "continental",
+   "q": "Canada tariffs OR trade OR economy"
+  },
+  {
+   "section": "continental",
+   "q": "Canada shipbuilding OR Davie OR Seaspan OR Irving Shipbuilding OR \"Canadian Navy\"",
+   "follow": true
+  },
+  {
+   "section": "continental",
+   "q": "Alberta OR \"Danielle Smith\" OR Ontario premier",
+   "follow": true
+  },
+  {
+   "section": "continental",
+   "q": "Mexico Sheinbaum OR cartel OR Mexico City"
+  },
+  {
+   "section": "hemisphere",
+   "q": "Venezuela"
+  },
+  {
+   "section": "hemisphere",
+   "q": "Cuba"
+  },
+  {
+   "section": "hemisphere",
+   "q": "Brazil OR Lula"
+  },
+  {
+   "section": "hemisphere",
+   "q": "Argentina OR Milei"
+  },
+  {
+   "section": "hemisphere",
+   "q": "Colombia OR Ecuador OR Peru OR Chile"
+  },
+  {
+   "section": "hemisphere",
+   "q": "Haiti OR \"Dominican Republic\" OR Caribbean"
+  },
+  {
+   "section": "hemisphere",
+   "q": "Panama OR Guatemala OR Honduras OR \"El Salvador\" OR Nicaragua OR \"Costa Rica\""
+  },
+  {
+   "section": "global",
+   "q": "Iran OR Hormuz"
+  },
+  {
+   "section": "global",
+   "q": "Israel OR Gaza OR Hamas OR Hezbollah OR Lebanon"
+  },
+  {
+   "section": "global",
+   "q": "Ukraine OR Russia OR Zelensky OR Putin"
+  },
+  {
+   "section": "global",
+   "q": "China OR Beijing OR Xi Jinping"
+  },
+  {
+   "section": "global",
+   "q": "Taiwan OR \"South China Sea\" OR Philippines"
+  },
+  {
+   "section": "global",
+   "q": "\"North Korea\" OR \"South Korea\" OR Japan"
+  },
+  {
+   "section": "global",
+   "q": "NATO OR \"European Union\" OR Germany OR France"
+  },
+  {
+   "section": "global",
+   "q": "\"United Kingdom\" OR \"Prime Minister\" Burnham OR Westminster",
+   "follow": true
+  },
+  {
+   "section": "global",
+   "q": "Australia OR AUKUS OR \"Pat Conroy\" OR Austal",
+   "follow": true
+  },
+  {
+   "section": "global",
+   "q": "Kongsberg OR Rheinmetall OR Hanwha OR Babcock OR Fincantieri",
+   "follow": true
+  },
+  {
+   "section": "global",
+   "q": "India OR Pakistan OR Bangladesh"
+  },
+  {
+   "section": "global",
+   "q": "Africa OR Nigeria OR Sudan OR Ethiopia OR Congo"
+  },
+  {
+   "section": "global",
+   "q": "persecution Christians OR \"Open Doors\" OR \"religious freedom\" abroad"
+  },
+  {
+   "section": "global",
+   "q": "Pope Leo OR Vatican"
+  },
+  {
+   "section": "global",
+   "q": "Syria OR Iraq OR Yemen OR Saudi Arabia OR Turkey"
+  },
+  {
+   "section": "global",
+   "q": "shipping OR \"Red Sea\" OR tanker OR maritime"
+  },
+  {
+   "section": "national",
+   "q": "Republicans OR GOP lawmakers"
+  },
+  {
+   "section": "national",
+   "q": "Democrats OR Schumer OR Jeffries"
+  },
+  {
+   "section": "national",
+   "q": "Speaker Johnson OR Thune"
+  },
+  {
+   "section": "national",
+   "q": "Justice Department OR FBI OR \"attorney general\""
+  },
+  {
+   "section": "national",
+   "q": "Epstein files"
+  },
+  {
+   "section": "national",
+   "q": "Vance OR \"vice president\""
+  },
+  {
+   "section": "national",
+   "q": "\"executive order\" OR regulation OR agency rule"
+  },
+  {
+   "section": "national",
+   "q": "governor signs OR state law"
+  },
+  {
+   "section": "national",
+   "q": "Medicaid OR Medicare OR \"health insurance\" OR Obamacare"
+  },
+  {
+   "section": "national",
+   "q": "school choice OR education department OR teachers union"
+  },
+  {
+   "section": "national",
+   "q": "jobs OR unemployment OR layoffs"
+  },
+  {
+   "section": "national",
+   "q": "housing market OR mortgage rates OR home prices"
+  },
+  {
+   "section": "national",
+   "q": "gas prices OR oil prices OR OPEC"
+  },
+  {
+   "section": "national",
+   "q": "Wall Street OR earnings OR IPO"
+  },
+  {
+   "section": "national",
+   "q": "bank OR banking OR debanking"
+  },
+  {
+   "section": "national",
+   "q": "Amazon OR Apple OR Microsoft OR Google OR Meta"
+  },
+  {
+   "section": "national",
+   "q": "Tesla OR GM OR Ford OR automaker OR EV"
+  },
+  {
+   "section": "national",
+   "q": "cybersecurity OR hackers OR data breach"
+  },
+  {
+   "section": "national",
+   "q": "shooting OR police OR arrested"
+  },
+  {
+   "section": "national",
+   "q": "wildfire OR earthquake OR flooding OR blizzard"
+  },
+  {
+   "section": "national",
+   "q": "Christmas travel OR holiday travel"
+  },
+  {
+   "section": "national",
+   "q": "veterans OR VA"
+  },
+  {
+   "section": "national",
+   "q": "Navy sailors OR warship OR \"USS\""
+  },
+  {
+   "section": "national",
+   "q": "Golden Dome OR missile defense OR hypersonic"
+  },
+  {
+   "section": "national",
+   "q": "drone OR drones military"
+  },
+  {
+   "section": "national",
+   "q": "Southern Baptist OR Methodist OR Mormon OR Latter-day Saints"
+  },
+  {
+   "section": "national",
+   "q": "bishops OR diocese OR archdiocese"
+  },
+  {
+   "section": "national",
+   "q": "Ten Commandments OR prayer school OR chaplain"
+  },
+  {
+   "section": "national",
+   "q": "nuclear energy OR reactor OR uranium"
+  },
+  {
+   "section": "national",
+   "q": "utility OR electricity prices OR power grid"
+  },
+  {
+   "section": "national",
+   "q": "farm OR farmers OR USDA OR agriculture"
+  },
+  {
+   "section": "national",
+   "q": "Boeing OR Airbus OR aerospace"
+  },
+  {
+   "section": "national",
+   "q": "Commerce Department OR export controls OR China chips"
+  },
+  {
+   "section": "regional",
+   "q": "Michigan shooting OR crash OR police"
+  },
+  {
+   "section": "regional",
+   "q": "Pennsylvania Shapiro OR Harrisburg"
+  },
+  {
+   "section": "regional",
+   "q": "Indiana Braun OR statehouse"
+  },
+  {
+   "section": "regional",
+   "q": "Kentucky Beshear OR Frankfort"
+  },
+  {
+   "section": "regional",
+   "q": "Wisconsin Evers OR Madison"
+  },
+  {
+   "section": "regional",
+   "q": "Illinois Pritzker OR Springfield"
+  },
+  {
+   "section": "regional",
+   "q": "Minnesota Klobuchar OR St. Paul"
+  },
+  {
+   "section": "regional",
+   "q": "Iowa Reynolds OR Iowa legislature"
+  },
+  {
+   "section": "regional",
+   "q": "Missouri Kehoe OR Jefferson City"
+  },
+  {
+   "section": "regional",
+   "q": "West Virginia Morrisey"
+  },
+  {
+   "section": "regional",
+   "q": "Michigan Benson OR Lansing OR Whitmer"
+  },
+  {
+   "section": "state",
+   "q": "Ohio police OR Ohio crash OR Ohio shooting"
+  },
+  {
+   "section": "state",
+   "q": "Ohio schools OR Ohio education"
+  },
+  {
+   "section": "state",
+   "q": "Ohio Medicaid OR Ohio hospital"
+  },
+  {
+   "section": "state",
+   "q": "Ohio court ruling OR Ohio judge"
+  },
+  {
+   "section": "state",
+   "q": "LaRose OR Yost OR Ohio auditor"
+  },
+  {
+   "section": "local",
+   "q": "Columbus crash OR Columbus shooting OR Columbus fire"
+  },
+  {
+   "section": "local",
+   "q": "Columbus business OR Columbus development OR Columbus housing"
+  },
+  {
+   "section": "local",
+   "q": "Columbus weather OR central Ohio weather"
+  },
+  {
+   "section": "local",
+   "q": "Westerville OR Worthington OR Hilliard OR \"Grove City\" OR \"Upper Arlington\" OR Bexley OR Whitehall"
+  },
+  {
+   "section": "continental",
+   "q": "Mexico economy OR Mexico tariffs OR peso"
+  },
+  {
+   "section": "continental",
+   "q": "Canada military OR Canada defence"
+  },
+  {
+   "section": "continental",
+   "q": "Quebec OR \"British Columbia\" OR Toronto"
+  },
+  {
+   "section": "hemisphere",
+   "q": "Venezuela Maduro OR Machado"
+  },
+  {
+   "section": "hemisphere",
+   "q": "Bolivia OR Paraguay OR Uruguay"
+  },
+  {
+   "section": "hemisphere",
+   "q": "Puerto Rico OR Jamaica OR Bahamas"
+  },
+  {
+   "section": "global",
+   "q": "Europe economy OR ECB"
+  },
+  {
+   "section": "global",
+   "q": "Poland OR Baltic OR Finland OR Sweden"
+  },
+  {
+   "section": "global",
+   "q": "Italy OR Spain OR Netherlands OR Belgium"
+  },
+  {
+   "section": "global",
+   "q": "Indonesia OR Vietnam OR Thailand OR Malaysia OR Singapore"
+  },
+  {
+   "section": "global",
+   "q": "Egypt OR Jordan OR Qatar OR UAE"
+  },
+  {
+   "section": "global",
+   "q": "Afghanistan OR Taliban"
+  },
+  {
+   "section": "global",
+   "q": "Kenya OR Ethiopia OR Somalia OR \"South Africa\""
+  },
+  {
+   "section": "global",
+   "q": "New Zealand OR Pacific islands"
+  },
+  {
+   "section": "global",
+   "q": "Christians killed OR church attacked"
+  },
+  {
+   "section": "global",
+   "q": "United Nations OR UN Security Council"
+  },
+  {
+   "section": "global",
+   "q": "Iran war OR Iran blockade OR IRGC"
+  },
+  {
+   "section": "global",
+   "q": "Russia Ukraine peace talks OR ceasefire"
+  }
+ ],
+ "google_topics": [
+  {
+   "section": "national",
+   "topic": "NATION"
+  },
+  {
+   "section": "global",
+   "topic": "WORLD"
+  },
+  {
+   "section": "national",
+   "topic": "BUSINESS"
+  },
+  {
+   "section": "national",
+   "topic": "TECHNOLOGY"
+  },
+  {
+   "section": "national",
+   "topic": "SCIENCE"
+  },
+  {
+   "section": "national",
+   "topic": "HEALTH"
+  }
+ ]
+}

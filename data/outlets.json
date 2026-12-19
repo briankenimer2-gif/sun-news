@@ -1,0 +1,1204 @@
+{
+ "_about": "Outlets that count toward the two-source rule. lean: right | wire | mainstream. paywall: true means it can confirm a story but is never the only link shown. Match is case-insensitive on the source name; aliases are other names the same outlet appears under.",
+ "outlets": [
+  {
+   "name": "Fox News",
+   "lean": "right",
+   "aliases": [
+    "FOX News",
+    "Fox News Digital",
+    "Fox Weather",
+    "FOX Weather"
+   ]
+  },
+  {
+   "name": "Fox Business",
+   "lean": "right",
+   "aliases": [
+    "FOX Business"
+   ]
+  },
+  {
+   "name": "New York Post",
+   "lean": "right",
+   "aliases": [
+    "NY Post"
+   ]
+  },
+  {
+   "name": "Wall Street Journal",
+   "lean": "right",
+   "aliases": [
+    "The Wall Street Journal",
+    "WSJ"
+   ],
+   "paywall": true
+  },
+  {
+   "name": "Washington Examiner",
+   "lean": "right"
+  },
+  {
+   "name": "Washington Times",
+   "lean": "right",
+   "aliases": [
+    "The Washington Times"
+   ]
+  },
+  {
+   "name": "Daily Wire",
+   "lean": "right",
+   "aliases": [
+    "The Daily Wire"
+   ]
+  },
+  {
+   "name": "The Federalist",
+   "lean": "right"
+  },
+  {
+   "name": "Daily Signal",
+   "lean": "right",
+   "aliases": [
+    "The Daily Signal"
+   ]
+  },
+  {
+   "name": "Just the News",
+   "lean": "right"
+  },
+  {
+   "name": "National Review",
+   "lean": "right"
+  },
+  {
+   "name": "The Free Press",
+   "lean": "right",
+   "aliases": [
+    "The Free Press (thefp.com)"
+   ]
+  },
+  {
+   "name": "Deseret News",
+   "lean": "right"
+  },
+  {
+   "name": "Christian Post",
+   "lean": "right",
+   "aliases": [
+    "The Christian Post"
+   ]
+  },
+  {
+   "name": "Catholic News Agency",
+   "lean": "right",
+   "aliases": [
+    "EWTN News",
+    "EWTN",
+    "CNA",
+    "National Catholic Register"
+   ]
+  },
+  {
+   "name": "Baptist Press",
+   "lean": "right"
+  },
+  {
+   "name": "Daily Citizen",
+   "lean": "right",
+   "aliases": [
+    "Focus on the Family Daily Citizen",
+    "The Daily Citizen"
+   ]
+  },
+  {
+   "name": "ABC6 Columbus (WSYX)",
+   "lean": "right",
+   "group": "sinclair-columbus",
+   "aliases": [
+    "WSYX",
+    "ABC 6",
+    "ABC6",
+    "abc6onyourside.com"
+   ]
+  },
+  {
+   "name": "FOX28 Columbus",
+   "lean": "right",
+   "group": "sinclair-columbus",
+   "aliases": [
+    "WTTE",
+    "FOX 28",
+    "myfox28columbus.com"
+   ]
+  },
+  {
+   "name": "Local 12 Cincinnati (WKRC)",
+   "lean": "right",
+   "aliases": [
+    "WKRC",
+    "Local 12",
+    "local12.com"
+   ]
+  },
+  {
+   "name": "Fox 8 Cleveland",
+   "lean": "mainstream",
+   "aliases": [
+    "FOX 8 Cleveland WJW",
+    "fox8.com",
+    "WJW"
+   ]
+  },
+  {
+   "name": "The National Desk",
+   "lean": "right",
+   "aliases": [
+    "TNND"
+   ]
+  },
+  {
+   "name": "Associated Press",
+   "lean": "wire",
+   "aliases": [
+    "AP News",
+    "AP",
+    "The Associated Press"
+   ]
+  },
+  {
+   "name": "Reuters",
+   "lean": "wire"
+  },
+  {
+   "name": "AFP",
+   "lean": "wire",
+   "aliases": [
+    "Agence France-Presse",
+    "France 24",
+    "AFP.com"
+   ]
+  },
+  {
+   "name": "UPI",
+   "lean": "wire",
+   "aliases": [
+    "UPI.com",
+    "United Press International"
+   ]
+  },
+  {
+   "name": "CBS News",
+   "lean": "mainstream"
+  },
+  {
+   "name": "NBC News",
+   "lean": "mainstream"
+  },
+  {
+   "name": "ABC News",
+   "lean": "mainstream",
+   "aliases": [
+    "ABC News - Breaking News, Latest News and Videos"
+   ]
+  },
+  {
+   "name": "CNN",
+   "lean": "mainstream"
+  },
+  {
+   "name": "NPR",
+   "lean": "mainstream"
+  },
+  {
+   "name": "PBS NewsHour",
+   "lean": "mainstream",
+   "aliases": [
+    "PBS"
+   ]
+  },
+  {
+   "name": "The Hill",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Axios",
+   "lean": "mainstream",
+   "aliases": [
+    "Axios Columbus"
+   ]
+  },
+  {
+   "name": "Politico",
+   "lean": "mainstream",
+   "aliases": [
+    "POLITICO"
+   ]
+  },
+  {
+   "name": "USA Today",
+   "lean": "mainstream",
+   "aliases": [
+    "USA TODAY"
+   ]
+  },
+  {
+   "name": "New York Times",
+   "lean": "mainstream",
+   "aliases": [
+    "The New York Times"
+   ],
+   "paywall": true
+  },
+  {
+   "name": "Washington Post",
+   "lean": "mainstream",
+   "aliases": [
+    "The Washington Post"
+   ],
+   "paywall": true
+  },
+  {
+   "name": "Bloomberg",
+   "lean": "mainstream",
+   "aliases": [
+    "Bloomberg.com"
+   ],
+   "paywall": true
+  },
+  {
+   "name": "CNBC",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Forbes",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Newsweek",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Time",
+   "lean": "mainstream",
+   "aliases": [
+    "TIME"
+   ]
+  },
+  {
+   "name": "Punchbowl News",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Roll Call",
+   "lean": "mainstream"
+  },
+  {
+   "name": "BBC",
+   "lean": "mainstream",
+   "aliases": [
+    "BBC News"
+   ]
+  },
+  {
+   "name": "Al Jazeera",
+   "lean": "mainstream",
+   "aliases": [
+    "Al Jazeera English"
+   ]
+  },
+  {
+   "name": "The Guardian",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Sky News",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Times of Israel",
+   "lean": "mainstream",
+   "aliases": [
+    "The Times of Israel"
+   ]
+  },
+  {
+   "name": "Jerusalem Post",
+   "lean": "mainstream",
+   "aliases": [
+    "The Jerusalem Post"
+   ]
+  },
+  {
+   "name": "Kyiv Independent",
+   "lean": "mainstream",
+   "aliases": [
+    "The Kyiv Independent"
+   ]
+  },
+  {
+   "name": "CBC",
+   "lean": "mainstream",
+   "aliases": [
+    "CBC News",
+    "CBC.ca"
+   ]
+  },
+  {
+   "name": "CTV News",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Global News",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Globe and Mail",
+   "lean": "mainstream",
+   "aliases": [
+    "The Globe and Mail"
+   ],
+   "paywall": true
+  },
+  {
+   "name": "National Post",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Toronto Sun",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Mexico News Daily",
+   "lean": "mainstream"
+  },
+  {
+   "name": "MercoPress",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Buenos Aires Times",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Rio Times",
+   "lean": "mainstream",
+   "aliases": [
+    "The Rio Times"
+   ]
+  },
+  {
+   "name": "South China Morning Post",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Nikkei Asia",
+   "lean": "mainstream",
+   "paywall": true
+  },
+  {
+   "name": "The Japan Times",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Korea Herald",
+   "lean": "mainstream",
+   "aliases": [
+    "The Korea Herald"
+   ]
+  },
+  {
+   "name": "Yonhap",
+   "lean": "wire",
+   "aliases": [
+    "Yonhap News Agency"
+   ]
+  },
+  {
+   "name": "ABC (Australia)",
+   "lean": "mainstream",
+   "aliases": [
+    "ABC News (Australia)",
+    "ABC Australia"
+   ]
+  },
+  {
+   "name": "Sky News Australia",
+   "lean": "mainstream",
+   "aliases": [
+    "News24"
+   ]
+  },
+  {
+   "name": "Euronews",
+   "lean": "mainstream",
+   "aliases": [
+    "Euronews.com"
+   ]
+  },
+  {
+   "name": "Deutsche Welle",
+   "lean": "mainstream",
+   "aliases": [
+    "DW",
+    "DW.com"
+   ]
+  },
+  {
+   "name": "Voice of America",
+   "lean": "mainstream",
+   "aliases": [
+    "VOA",
+    "VOA News"
+   ]
+  },
+  {
+   "name": "Stars and Stripes",
+   "lean": "mainstream"
+  },
+  {
+   "name": "USNI News",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Defense News",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Breaking Defense",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Military Times",
+   "lean": "mainstream",
+   "aliases": [
+    "Navy Times",
+    "Army Times",
+    "Air & Space Forces Magazine",
+    "Military.com"
+   ]
+  },
+  {
+   "name": "DefenseScoop",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Defense One",
+   "lean": "mainstream"
+  },
+  {
+   "name": "The War Zone",
+   "lean": "mainstream",
+   "aliases": [
+    "TWZ"
+   ]
+  },
+  {
+   "name": "Naval News",
+   "lean": "mainstream"
+  },
+  {
+   "name": "gCaptain",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Aviation Week",
+   "lean": "mainstream",
+   "paywall": true,
+   "aliases": [
+    "Aviation Week Network"
+   ]
+  },
+  {
+   "name": "Simple Flying",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Data Center Frontier",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Data Center Dynamics",
+   "lean": "mainstream",
+   "aliases": [
+    "DCD"
+   ]
+  },
+  {
+   "name": "TechCrunch",
+   "lean": "mainstream"
+  },
+  {
+   "name": "The Verge",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Ars Technica",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Barron's",
+   "lean": "mainstream",
+   "paywall": true
+  },
+  {
+   "name": "MarketWatch",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Yahoo Finance",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Religion News Service",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Columbus Dispatch",
+   "lean": "mainstream",
+   "aliases": [
+    "The Columbus Dispatch",
+    "dispatch.com"
+   ],
+   "paywall": true
+  },
+  {
+   "name": "NBC4 Columbus (WCMH)",
+   "lean": "mainstream",
+   "aliases": [
+    "NBC4 WCMH-TV",
+    "NBC4i",
+    "WCMH",
+    "nbc4i.com",
+    "NBC 4"
+   ]
+  },
+  {
+   "name": "10TV Columbus (WBNS)",
+   "lean": "mainstream",
+   "aliases": [
+    "10TV",
+    "WBNS",
+    "10tv.com",
+    "WBNS 10TV"
+   ]
+  },
+  {
+   "name": "WOSU",
+   "lean": "mainstream",
+   "aliases": [
+    "WOSU Public Media",
+    "WOSU News"
+   ]
+  },
+  {
+   "name": "ThisWeek News",
+   "lean": "mainstream",
+   "aliases": [
+    "ThisWeek Community News"
+   ]
+  },
+  {
+   "name": "Columbus Business First",
+   "lean": "mainstream",
+   "aliases": [
+    "The Business Journals",
+    "bizjournals.com"
+   ],
+   "paywall": true
+  },
+  {
+   "name": "Columbus Underground",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Spectrum News 1 Ohio",
+   "lean": "mainstream",
+   "aliases": [
+    "Spectrum News",
+    "Spectrum News 1"
+   ]
+  },
+  {
+   "name": "Newark Advocate",
+   "lean": "mainstream",
+   "aliases": [
+    "The Newark Advocate"
+   ]
+  },
+  {
+   "name": "Delaware Gazette",
+   "lean": "mainstream",
+   "aliases": [
+    "The Delaware Gazette"
+   ]
+  },
+  {
+   "name": "Lancaster Eagle-Gazette",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Statehouse News Bureau",
+   "lean": "mainstream",
+   "aliases": [
+    "Ohio Public Radio",
+    "statenews.org",
+    "The Statehouse News Bureau"
+   ]
+  },
+  {
+   "name": "Ohio Capital Journal",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Signal Ohio",
+   "lean": "mainstream",
+   "aliases": [
+    "Signal Cleveland",
+    "Signal Akron"
+   ]
+  },
+  {
+   "name": "cleveland.com",
+   "lean": "mainstream",
+   "aliases": [
+    "Cleveland.com",
+    "The Plain Dealer"
+   ]
+  },
+  {
+   "name": "Cincinnati Enquirer",
+   "lean": "mainstream",
+   "aliases": [
+    "The Cincinnati Enquirer",
+    "cincinnati.com"
+   ]
+  },
+  {
+   "name": "Dayton Daily News",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Akron Beacon Journal",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Toledo Blade",
+   "lean": "mainstream",
+   "aliases": [
+    "The Blade"
+   ]
+  },
+  {
+   "name": "News 5 Cleveland (WEWS)",
+   "lean": "mainstream",
+   "aliases": [
+    "News 5 Cleveland",
+    "WEWS",
+    "News5Cleveland"
+   ]
+  },
+  {
+   "name": "WKYC",
+   "lean": "mainstream",
+   "aliases": [
+    "WKYC.com",
+    "3News"
+   ]
+  },
+  {
+   "name": "Cleveland 19",
+   "lean": "mainstream",
+   "aliases": [
+    "Cleveland 19 News",
+    "WOIO"
+   ]
+  },
+  {
+   "name": "WLWT",
+   "lean": "mainstream",
+   "aliases": [
+    "WLWT5"
+   ]
+  },
+  {
+   "name": "WCPO",
+   "lean": "mainstream",
+   "aliases": [
+    "WCPO 9",
+    "WCPO 9 Cincinnati",
+    "WCPO 9 News"
+   ]
+  },
+  {
+   "name": "FOX19",
+   "lean": "mainstream",
+   "aliases": [
+    "FOX19 NOW",
+    "WXIX"
+   ]
+  },
+  {
+   "name": "WHIO",
+   "lean": "mainstream",
+   "aliases": [
+    "WHIO-TV"
+   ]
+  },
+  {
+   "name": "WTOL",
+   "lean": "mainstream",
+   "aliases": [
+    "WTOL 11"
+   ]
+  },
+  {
+   "name": "WVXU",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Ideastream Public Media",
+   "lean": "mainstream",
+   "aliases": [
+    "Ideastream"
+   ]
+  },
+  {
+   "name": "Detroit News",
+   "lean": "mainstream",
+   "aliases": [
+    "The Detroit News"
+   ]
+  },
+  {
+   "name": "Detroit Free Press",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Bridge Michigan",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Michigan Public",
+   "lean": "mainstream",
+   "aliases": [
+    "Michigan Radio"
+   ]
+  },
+  {
+   "name": "WXYZ Detroit",
+   "lean": "mainstream",
+   "aliases": [
+    "WXYZ",
+    "WXYZ 7 Action News Detroit"
+   ]
+  },
+  {
+   "name": "WDIV ClickOnDetroit",
+   "lean": "mainstream",
+   "aliases": [
+    "ClickOnDetroit",
+    "WDIV",
+    "ClickOnDetroit | WDIV Local 4"
+   ]
+  },
+  {
+   "name": "MLive",
+   "lean": "mainstream",
+   "aliases": [
+    "MLive.com"
+   ]
+  },
+  {
+   "name": "Indianapolis Star",
+   "lean": "mainstream",
+   "aliases": [
+    "IndyStar"
+   ]
+  },
+  {
+   "name": "WTHR",
+   "lean": "mainstream"
+  },
+  {
+   "name": "WISH-TV",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Indiana Capital Chronicle",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Pittsburgh Post-Gazette",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Philadelphia Inquirer",
+   "lean": "mainstream",
+   "aliases": [
+    "The Philadelphia Inquirer"
+   ]
+  },
+  {
+   "name": "TribLIVE",
+   "lean": "mainstream",
+   "aliases": [
+    "TribLive",
+    "Pittsburgh Tribune-Review",
+    "TribLIVE.com"
+   ]
+  },
+  {
+   "name": "WTAE",
+   "lean": "mainstream"
+  },
+  {
+   "name": "KDKA",
+   "lean": "mainstream",
+   "aliases": [
+    "CBS Pittsburgh"
+   ]
+  },
+  {
+   "name": "PennLive",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Courier Journal",
+   "lean": "mainstream",
+   "aliases": [
+    "Louisville Courier Journal"
+   ]
+  },
+  {
+   "name": "Lexington Herald-Leader",
+   "lean": "mainstream"
+  },
+  {
+   "name": "WLKY",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Kentucky Lantern",
+   "lean": "mainstream"
+  },
+  {
+   "name": "WV MetroNews",
+   "lean": "mainstream",
+   "aliases": [
+    "MetroNews"
+   ]
+  },
+  {
+   "name": "WSAZ",
+   "lean": "mainstream"
+  },
+  {
+   "name": "WCHS",
+   "lean": "right",
+   "aliases": [
+    "WCHS Eyewitness News"
+   ]
+  },
+  {
+   "name": "West Virginia Public Broadcasting",
+   "lean": "mainstream",
+   "aliases": [
+    "WVPB"
+   ]
+  },
+  {
+   "name": "Chicago Tribune",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Chicago Sun-Times",
+   "lean": "mainstream"
+  },
+  {
+   "name": "WBEZ",
+   "lean": "mainstream"
+  },
+  {
+   "name": "WGN",
+   "lean": "mainstream",
+   "aliases": [
+    "WGN-TV"
+   ]
+  },
+  {
+   "name": "Capitol News Illinois",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Milwaukee Journal Sentinel",
+   "lean": "mainstream",
+   "aliases": [
+    "Journal Sentinel"
+   ]
+  },
+  {
+   "name": "Wisconsin Public Radio",
+   "lean": "mainstream",
+   "aliases": [
+    "WPR"
+   ]
+  },
+  {
+   "name": "WISN",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Star Tribune",
+   "lean": "mainstream",
+   "aliases": [
+    "Minneapolis Star Tribune"
+   ]
+  },
+  {
+   "name": "MPR News",
+   "lean": "mainstream"
+  },
+  {
+   "name": "KSTP",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Des Moines Register",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Iowa Public Radio",
+   "lean": "mainstream"
+  },
+  {
+   "name": "KCRG",
+   "lean": "mainstream"
+  },
+  {
+   "name": "St. Louis Post-Dispatch",
+   "lean": "mainstream",
+   "aliases": [
+    "STLtoday.com"
+   ]
+  },
+  {
+   "name": "KSDK",
+   "lean": "mainstream"
+  },
+  {
+   "name": "KMOV",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Missouri Independent",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Kansas City Star",
+   "lean": "mainstream",
+   "aliases": [
+    "The Kansas City Star"
+   ]
+  },
+  {
+   "name": "The Center Square",
+   "lean": "mainstream"
+  },
+  {
+   "name": "WWMT",
+   "lean": "right"
+  },
+  {
+   "name": "Los Angeles Times",
+   "lean": "mainstream"
+  },
+  {
+   "name": "The Independent",
+   "lean": "mainstream"
+  },
+  {
+   "name": "The Telegraph",
+   "lean": "mainstream",
+   "paywall": true
+  },
+  {
+   "name": "The Times (London)",
+   "lean": "mainstream",
+   "paywall": true,
+   "aliases": [
+    "The Times"
+   ]
+  },
+  {
+   "name": "Financial Times",
+   "lean": "mainstream",
+   "paywall": true
+  },
+  {
+   "name": "The Economist",
+   "lean": "mainstream",
+   "paywall": true
+  },
+  {
+   "name": "Fortune",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Business Insider",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Investor's Business Daily",
+   "lean": "mainstream",
+   "paywall": true
+  },
+  {
+   "name": "The Defense Post",
+   "lean": "mainstream"
+  },
+  {
+   "name": "The Maritime Executive",
+   "lean": "mainstream"
+  },
+  {
+   "name": "FOX 2 Detroit",
+   "lean": "mainstream"
+  },
+  {
+   "name": "FOX6 News Milwaukee",
+   "lean": "mainstream"
+  },
+  {
+   "name": "FOX 9 Minneapolis-St. Paul",
+   "lean": "mainstream"
+  },
+  {
+   "name": "WKEF Dayton",
+   "lean": "right",
+   "aliases": [
+    "WKEF",
+    "Dayton 24/7 Now"
+   ]
+  },
+  {
+   "name": "WTVG",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Crain's Cleveland Business",
+   "lean": "mainstream",
+   "paywall": true
+  },
+  {
+   "name": "Charleston Gazette-Mail",
+   "lean": "mainstream"
+  },
+  {
+   "name": "NBC10 Philadelphia",
+   "lean": "mainstream"
+  },
+  {
+   "name": "6abc Philadelphia",
+   "lean": "mainstream"
+  },
+  {
+   "name": "ABC7 Chicago",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Arab News",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Kyiv Post",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Taipei Times",
+   "lean": "mainstream"
+  },
+  {
+   "name": "The Times of India",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Hindustan Times",
+   "lean": "mainstream"
+  },
+  {
+   "name": "NDTV",
+   "lean": "mainstream"
+  },
+  {
+   "name": "The Straits Times",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Haaretz",
+   "lean": "mainstream",
+   "paywall": true
+  },
+  {
+   "name": "Ynetnews",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Vatican News",
+   "lean": "mainstream"
+  },
+  {
+   "name": "NewsNation",
+   "lean": "mainstream"
+  },
+  {
+   "name": "MS NOW",
+   "lean": "mainstream",
+   "aliases": [
+    "MSNBC"
+   ]
+  },
+  {
+   "name": "Iran International",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Mahoning Matters",
+   "lean": "mainstream"
+  },
+  {
+   "name": "WOI (We Are Iowa)",
+   "lean": "mainstream",
+   "aliases": [
+    "weareiowa.com"
+   ]
+  },
+  {
+   "name": "The Daily Beast",
+   "lean": "mainstream"
+  },
+  {
+   "name": "KSAT",
+   "lean": "mainstream"
+  },
+  {
+   "name": "WRAL",
+   "lean": "mainstream"
+  },
+  {
+   "name": "The Weather Channel",
+   "lean": "mainstream"
+  },
+  {
+   "name": "National Catholic Reporter",
+   "lean": "mainstream"
+  },
+  {
+   "name": "Al Arabiya",
+   "lean": "mainstream",
+   "aliases": [
+    "Al Arabiya English"
+   ]
+  }
+ ]
+}
