@@ -1,0 +1,75 @@
+name: S.U.N. edition
+
+# Runs at 6:05, 11:05 and 8:05 PM Eastern. GitHub schedules use UTC, so each
+# time is listed for both standard and daylight time; build.py skips the one
+# that doesn't match the Eastern clock. GitHub can start scheduled runs late
+# when it is busy (usually minutes).
+on:
+  schedule:
+    - cron: "5 10,11 * * *"
+    - cron: "5 15,16 * * *"
+    - cron: "5 0,1 * * *"
+  workflow_dispatch:
+    inputs:
+      send_email:
+        description: "Email the edition"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: edition
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      # always build on the newest files, even when an old run is re-run
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Build edition
+        id: build
+        env:
+          SCHEDULED: ${{ github.event_name == 'schedule' && '1' || '0' }}
+          SEND_EMAIL: ${{ (github.event_name == 'schedule' || inputs.send_email) && '1' || '0' }}
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+        run: python build.py
+
+      - name: Save edition to the repository
+        if: steps.build.outputs.published == 'true'
+        run: |
+          git config user.name "sun-news-bot"
+          git config user.email "sun-news-bot@users.noreply.github.com"
+          git add docs data/seen.json
+          git commit -m "Edition $(date -u +%Y-%m-%dT%H:%MZ)" || echo "nothing to commit"
+          git pull --rebase origin main || true
+          git push
+
+      - uses: actions/configure-pages@v5
+        if: steps.build.outputs.published == 'true'
+
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.build.outputs.published == 'true'
+        with:
+          path: docs
+
+      - id: deploy
+        if: steps.build.outputs.published == 'true'
+        uses: actions/deploy-pages@v4
