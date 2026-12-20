@@ -579,17 +579,21 @@ def main():
     outlets = Outlets(os.path.join(DATA, "outlets.json"))
     seen_path = os.path.join(DATA, "seen.json")
     seen_eds = json.load(open(seen_path)) if os.path.exists(seen_path) else []
-    seen = [set(t) for e in seen_eds[-3:] for t in e["tokens"]]
+    # stories from the last 3 editions count as already run, except this same edition being rebuilt
+    seen = [set(t) for e in [e for e in seen_eds if e["id"] != ed_id][-3:] for t in e["tokens"]]
 
     items = gather(feeds, outlets)
+    if len(items) < 500:
+        log(f"only {len(items)} usable feed items - the feeds look broken; not publishing")
+        sys.exit(1)
     clusters = merge_pass(cluster(items))
     stories, held = judge(clusters, seen)
     stories, held = finalize(stories, held)
     counts = Counter(s["section"] for s in stories)
     log(f"clusters {len(clusters)}, confirmed stories {len(stories)}: {dict(counts)}")
-    if len(stories) < 20:
-        log("too few stories - something is wrong with the feeds; not publishing")
-        sys.exit(1)
+    if not stories:
+        log("no new confirmed stories since the last edition; nothing to publish")
+        return
 
     toks = [s.pop("_tok") for s in stories]
     for s in stories:
@@ -608,7 +612,7 @@ def main():
     index["editions"] = index["editions"][:21]
     json.dump(index, open(idx_path, "w"), ensure_ascii=False, indent=1)
     seen_eds = [e for e in seen_eds if e["id"] != ed_id] + [{"id": ed_id, "tokens": toks}]
-    json.dump(seen_eds[-3:], open(seen_path, "w"))
+    json.dump(seen_eds[-4:], open(seen_path, "w"))
 
     subject = f"S.U.N. Straight Up News \u2013 {now_et:%A} {Word} Edition, {now_et:%b} {now_et.day}"
     body = email_html(ed, stories)
