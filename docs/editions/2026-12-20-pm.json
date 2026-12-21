@@ -1,0 +1,2122 @@
+{
+"id": "2026-12-20-pm",
+"label": "Sunday night edition",
+"generated": "2026-12-20T20:27:38-05:00",
+"stories": [
+{
+"id": "national-tim-scott-says-hard-to-tell-if-lutnick-gave-the",
+"section": "national",
+"topics": [
+"politics",
+"business",
+"tech"
+],
+"date": "Dec 20",
+"noRight": false,
+"headline": "Tim Scott says ‘hard to tell’ if Lutnick gave ‘the whole truth’ in Nvidia testimony",
+"summary": "Sen. Tim Scott (R-SC) signaled uncertainty Sunday about whether Commerce Secretary Howard Lutnick was entirely honest in his Senate testimony on advanced Nvidia chips being smuggled to China. (Washington Examiner)",
+"sources": [
+{
+"name": "Washington Examiner",
+"lean": "right",
+"url": "https://www.washingtonexaminer.com/news/senate/4840921/tim-scott-lutnick-nvidia-testimony/"
+},
+{
+"name": "WKEF Dayton",
+"lean": "right",
+"url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZW1feExnTFNGczZwallIeEVGQUdPZklZWXg3QThRdUQyWWYteTcyWGZWUmpyOUlKbGZhZWdlOVBQYXJYemJtODNuUG53MjEtY2RWY3ZadEJ4RFhNNjhlSFBtWEotazBVQUFxNnhTX2cwdFhDR0Fla2N5YVJYd0RrSFNycHhmSFZtMmJXNUlzbWVmMEdTNzg0T284cm9XcGpZaFpLSk5MRU52R1FqTXZGVGlTV1BjWGs?oc=5"
+},
+{
+"name": "The Hill",
+"lean": "mainstream",
+"url": "https://thehill.com/homenews/administration/6293531-scott-questions-lutnick-testimony/"
+},
+{
+"name": "NBC News",
+"lean": "mainstream",
+"url": "https://www.nbcnews.com/politics/congress/tim-scott-howard-lutnick-nvidia-megaspeed-chip-smuggling-china-rcna615593"
+},
+{
+"name": "New York Times (subscription)",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQmxWVnNDZUFMd1lYOGdjbFotZjgycEkwZlNKaTQ2Yzkwd2hmQndHcFYteE9tTW0zak9vd2Y1Umo5THBHOEZzenJQenFXVzJjYk9hdk9EbjRjc01QZHVJRExvN0RGNWk1Rm5CQXZQdU1icTFrcDB4X1Z4NDFINGo3TA?oc=5"
+},
+{
+"name": "Washington Post (subscription)",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQclN3eW9ySGZlSzduLVEwMTJ6bE9YNnU0WHZRdXB4RkVFNG0tRG5kLTBGSm1lZEx5Umx4Nm1NRUl2MUxULUFSZ1dqY0FyUDlXRk9vc2FtN05DdEViZHFIeDA0QjJ4eEFKYldoNEpsWDlkOEQ2SDBZeUZZYzZVN19yUGp4b3N6eEN3TGdLeUhyZEJMTl9kbGI1ZXBobnFOdS1qZlZpVmpHSWlOOTFIeTJOVjlXcHFLeGsxWklN?oc=5"
+}
+],
+"top": true
+},
+{
+"id": "national-senate-unanimously-passes-ai-chip-control-laws-a",
+"section": "national",
+"topics": [
+"politics",
+"business",
+"tech"
+],
+"date": "Dec 20",
+"noRight": true,
+"headline": "Senate unanimously passes AI chip control laws amid Nvidia scandal",
+"summary": "The U.S. Senate on Sunday unanimously passed a series of measure seeking to crack down on the smuggling of advanced AI chips to the Chinese military. (UPI)",
+"sources": [
+{
+"name": "UPI",
+"lean": "wire",
+"url": "https://www.upi.com/Top_News/US/2026/12/20/Senate-unanimously-passes-AI-chip-control-laws-amid-Nvidia-scandal/8441797804090/"
+},
+{
+"name": "AFP",
+"lean": "wire",
+"url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PaXh3bWYxT252M1o2dmJEZzZNTFhoaEVhalZIbWtrQ1ZGX1Y3OENOX080d1hkVXNLeGNobW1PdHNaQ2x1Z21Bc2pfcw?oc=5"
+},
+{
+"name": "The Hill",
+"lean": "mainstream",
+"url": "https://thehill.com/policy/technology/6293375-senate-passes-ai-chip-export-controls/"
+},
+{
+"name": "The Guardian",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMUt2VEpWMUllLXNPSXFCck5HV1BDWXljMGJmWlNobjZwUDMxODdoSENKc0FtYXo1cUpFOV9taHRUZ1BQdjVmVTVCVGRfN1YxeEYzVkNKTFM1b3U2elhFbl96YnhPYUZWNGhVUDV4NExiTjctLU1iQ3pQU3pkT2hOV1J6TWVvSmxuM1kyamxjU3ZOTjJ6azlGbg?oc=5"
+},
+{
+"name": "Euronews",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUWJRY09uTGtESFhRd19wWDNMdDctN3pLR3N4TFVDbmlrTEJncXB4SEFoRExDTmFDb2xkTExlU1ZreEdES3NFWlZoejdKbkZMWVRDeDhaVTc2Tlp4bl9LVWxma0hfUktsc1BsWVZRZl91UlB1VE15MXdLV3Y1TGdVLVdMZmdXd2RSczZuSDZKTHZrMEpFRDhjLXBLcHhTVXd4Rjg2NFVR?oc=5"
+},
+{
+"name": "Yahoo Finance",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNV29pd1JSUmxXUHhtUThoTWVqVnZVMXJpSEdMRDRKTFlvSnY3cGtjSkp1V3NreTMxYy1iekRlb3lxcVJYaWlMMTNIVndkb21tbWpUblRTMkI5VGp2dWUxOFV0VjJ0azN2TFg5b2RpSWtEZlR2Z3NNWEpVN0liamNsUkxaTm9MRXRJWnZiOUhPWVhFVkU4THc?oc=5"
+},
+{
+"name": "CNBC",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSlBMeVdRTERMd1AtVnJTMEFlSHJ3Z0JwOFo2bGhMby11V0xtUWtzSzZ3UGxiT0pBVVlfc045d19sakEtaVZXb2RKNDIwcmFIVVpZZE9XRjFuVXo0QzJzaDZPUzRnMzdQaThyeHAwUFRncUZNNWkycjJXT0x6dkxhQ21QYVU1ZFlPaTR5ckFvRWlWNkkydEt1a01HRmphZ9IBowFBVV95cUxORGNHUkhkZXl1aWZzYW9WNFlIdlF0bGwtMFQwT1Q2OUp5R3RLQjk1WUtxck9fcG85enA1UFpPRUJYM2pSOW9fSzdpbDhYWU5tQ0lQc08xVzEwOEF6eDZLTHQzekJoZXE4a0RhOFZSZWNHTEN1RGFQVXNYUXphQzJxRHFRbmx2eGZHTFhybE84YmhadHlPWGZkSEZJemVPUDFxRjVn?oc=5"
+},
+{
+"name": "South China Morning Post",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZmRnTFp2RW1wZ3h0bmsxNEZOUmlCYUJwRmdYYnNKRDZITjRicmlBb1FFY1dKUUQtTWd4OElxMTBYQkkxb1h3REFqTXhJRTFOUmlpWXE2SUs4VE5MbTZuVnFFeEt3RzZ0Nm1hYlVzVExwRGNOeHlnSjhXT1kxOGg0aVdVTnZJb2FRMU5QMDNoTzRmRmtXQjlSbXdFTWJTdHY4eU5kM1F1NndTSTh2eUhSODRtOEpIX2Rnc2c1c3FBeUtQZFdfcm43MFdB0gHKAUFVX3lxTE5TaHFMYTNtOHUzZ2VDQk1qblh1TlpvRGlZZVY1SDNVRXRkZmRBVEYwT3pqdTROOFFUaVlrY1F2WUl1MEIxNkMxSFhTMmlaYXBHWlMzdWdjQWl1ODlwYWVLUEhySzRiUnFacGFla0xiVTZFczQ0aExQVE16bDR6Z3FLY2MyS1NEdUpvd0JsOE0yS1FsOEs0VHpZUkk1NW9UMEdUVWlWd081X0V6TlY1dUhYLVV6VTgxNHRrcXhucXk1Y1VSTV9YRkFQeHc?oc=5"
+}
+],
+"top": true
+},
+{
+"id": "national-us-house-speaker-mike-johnson-backs-epstein-file",
+"section": "national",
+"topics": [
+"politics"
+],
+"date": "Dec 20",
+"noRight": false,
+"headline": "US House speaker Mike Johnson backs Epstein files release, calls for ‘full transparency’ after Trump’s ve",
+"summary": "Also reported as “Mike Johnson defends decision to override Trump veto of Epstein files bill” (The Guardian).",
+"sources": [
+{
+"name": "Washington Times",
+"lean": "right",
+"url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ2pVYjJDODFMMW9tODVGYXpoZGo5UURxR2NRQmlHbEg2bzV5anRkVWJQQ3dKck5zN29TXzF1MG9TV0NJXzZtNUZkc3c2RVl3WjlPd2NXdlJjY2FOV1o1OWdEbUllQUQzVkN5UmJyNkxrMVlRNVIzTnNmLXdFRFBJNGpMckJkVHJPNGY0ZlkyLXRoWFhQYjV6TTE1d19EWEZBWTdKYnFJYlJLUmxGajlsQQ?oc=5"
+},
+{
+"name": "Fox News",
+"lean": "right",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44TVVlbGY2TmJxNkEwNE1qNjJVaXNKcXE3eEpBWmszU05qSXJrOG0xTlBDejgtUVc3c1d0akNPNFlFX3RGaC1EOUtZSWd6d3ZkZHVXSXh3?oc=5"
+},
+{
+"name": "Wall Street Journal (subscription)",
+"lean": "right",
+"url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeHJPTVF6cFdDbWUyaGVKZUlEVlJidWJ0ZjlMZDRfWHdCZHJqQm1SWkdxUWlYMVNWMndFNkFfRlpVRzQ1cXRvZzIxMlRNNWI0cFBoSG9Kb2RfS2FrWUFVRURqLW5PN1JzVDJoUkJXXzJlVEZVblZNZHlCT3FELVlkWWctcEttQUNSdFJRSERhaFRJTE1QRHZ1bzJsTTNZTVI4QzVqdXFXVmpINWxQRU9MZWd0Zmo?oc=5"
+},
+{
+"name": "NewsNation",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOGVORTRwcGVlT3lWMEpJTXVYOEoxSV9wSXAxdlN0WXgxMjByUmoyWERRSV9oT3dOZFBoMHd5OEo0czJ0Z0JEQ3ZNdVVaR2dPZXdMR0IzOEpsTHpmcFNhWkluM2RaanpXZXFUalVaSUN1VzZYZFJ2WWhDNjJqYWVHSkFudkJkRjZyeVBEZ1ZYaHgxY2V1MUdKaWhoQjR4Vk5GVlJQUEdGRVLSAa4BQVVfeXFMTWxaalF2Q3VOdU02Y1lTSXB6ajByM2tReG5xM3drRnMyVWJUOHd3Q3VHWlktQkpudzFpbXNwTW5PU3EzeHZpbl9aV294bFZkaWNmTDAzZFZXV3FzY1M4T3hkWE1YTXo4blRBLTFGX3ExQmc2dzAtQnVsbzhTUlB4SVItXzRMdzA3Z0drRGNjbjlYUXdNcTN5M3Q1TkM1alNQalFuYkF3NjFUdl80X1F3?oc=5"
+},
+{
+"name": "The Guardian",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRy05b0Y2N1N3T0Q3akI0ZGJTWW96MnhYVjVXMTRUdV9MdGxhME1ISUlqTGRrU0QxN3JrTGZ0S2RTMGNoSEFNVjY3UThWWENETWVJaENPMHp3VHdZZlBmcExxMTVMdUNMVnkwaDBjNWFaLXBWYk5ONG9IYTJ1cy1MSE9tYzFjZkhJZVU0aWV1VTZ1RXNHSEFXUFdOYnBBWUJj?oc=5"
+},
+{
+"name": "MS NOW",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkZ09acWtVMk0yclNUVjR0SUwyaHkyWWI0UldwUkY2ZFJpQ0RrNnUzTVhtQjZFUTFEQmpOcGh3R2RrbzNHYXJyVG9oNE4zWVpkenRsRjRpSHFvblAxRXdmTEh3N1Z5bTBCRVJMd1ZfU2tTcTNsZXc?oc=5"
+},
+{
+"name": "Politico",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWk9KV1FVdlNyUmVqTGpRak95X0o5X29qbHVGa1FlMElrbi15NThzWEx5dmdZd045S1lDNXEtemt5Uld0MVpyQlBOa2NoNnlaOThQcVBZZjNRV09QdWhLX0ZXbER5c2FiSkFRUHVIVVl3Mlh1MTVNOUpsN3J2SUprUHl1V1ZMcU1Td1A4YjRub2tOS0FHWVE?oc=5"
+},
+{
+"name": "The Times of India",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOck51SE92b3BEWW84Y3dRbEFvSEROQmgyNkh6VW5pdmdCNG1ROXhscUVoVlVScjNPc21xanJmTEFMWGx4UlJKOEg4UzBTa1haV1h1R0VZeFJlUjk4d3BWMTRCbk9DR19tdDM0emdWbHVkcVh3b0g1T0lZRndmWEJnaC1TLTBpU0lhclJiR1ZJb1RlS3JZbXItUFF4UUJZeDJxWDFmZjN3em50TVl1dm9nS29DaGtvS1ItUk9vZWdHQTNzQ3paTVlnZUFYUklXTnBqZzdXd0FSeXRSUXFqbjdNWGlBUUQxZDQxeVNQY1dFXy1FSEIzMzZMam41QzluVXZNazJpOdIBigJBVV95cUxQbE9TeVZnMjYxdXhTNHc5NC1QZHZCVDVFNXBLa2tnQkdhZm5wQzh3aDJ3SUVBUjJOVlE3RzhwbGY3dWdld3VUYmViWmxzOHY1YVB2OHYyLWh1NU44dTNaM240RWVsd2ZCMTBmZjRYSXUxcE9aNll1eHplMzktUTRsSDhVNDRHY0MyR056bTJqSHp5b0ZPVHZNWmZoNHYtMFUzVlJkaDFmZ1ZCVmU5MVZjUFlvN2tUV1luVXVudFUxU2d0R09CTVhFOE1uZ0xZbm04dllxSGpmN2FPQ3F5cjVpRU5kajZXQ2RWbTBjVUw2VzFMZTh5b3l4LVJ3SktialNObWtJdHpCWWQ0dw?oc=5"
+}
+],
+"top": true
+},
+{
+"id": "state-big-ten-ohio-state-back-protect-college-sports-a",
+"section": "state",
+"topics": [
+"politics"
+],
+"date": "Dec 20",
+"noRight": false,
+"headline": "Big Ten, Ohio State back Protect College Sports Act after Senate approval",
+"summary": "Also reported as “Coaches coast to coast react to the Protect College Sports Act, which reshapes governance” (WDIV ClickOnDetroit).",
+"sources": [
+{
+"name": "ABC6 Columbus (WSYX)",
+"lean": "right",
+"url": "https://abc6onyourside.com/news/local/big-ten-ohio-state-back-protect-college-sports-act-after-senate-approval-congress-legislation-stability-consistent-rules-athletics-conference-institutions-nationwide-impact-nil-name-image-likeness-deals-transfers-settlement-recruiting-roster-compensation"
+},
+{
+"name": "The Japan Times",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMlhhR3Z0NkdPUmtoR1NDZE5oeFNQVHdvR21SdmxHWjNua280bXV0eWxndklWM0lsNDJQMjYwak14Y0VXd3BUdVNpWUR3MWpVampHd2hpS1V5dExWWUU3b1B1Z2FDRTVRUzdTbnIyZC0zRC1RRUUxQjdneDhwSGtySnNZNkZZdmJHTW5HaUZFVTRzZw?oc=5"
+},
+{
+"name": "Star Tribune",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTFozWjlqSnFPaHhjdmNRUl9FMjdDZ3FhaF9vUC1fSmJKSXlEaTVwRDdoaEp3a0ZMeHRJcFVkSDVMaV9uX2dmRWZYb0FBNFluQUhSejd1UER0RXR5UWo1RDBEOXlmWVdXRGhFeWt2MWtXcTl0Wl9Qb1VKWm5aQ0pWZGhhSHdxakt3aUNFREk5aUFYeU5xY3RuOUVzQmRYWjEwWmg4UHl2QzlUQ0lDSVFFMm04NjE2RGFFbHI1bFRUdEs1X25MSjhXc0Jmaks4Nmo0dDBF?oc=5"
+},
+{
+"name": "WDIV ClickOnDetroit",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNa3RYNEdhRWhXMU5kVlEwQWZRazNac1hEbjRqcXpsZk56T0VTcllBUmdFd3JBZlk1X1dYS3EtWm15LUFYeHJwaEltVmc2VVZCdGwtSnlrcnBiWTVySkQ3ckNHMXZ6dmpLZ0YydHVhdi1jWk95OU4xYnhmZjlMSXhyU2o1WnhYdjV1WUpWTW81Uml4cVVYaHZYQk5KeDVqUVI4bFpPMGc0cm10NU44NGQtOUJNMHlsR09UajFWQVZ1cm1CTDluclBMbElZTjdIdEI4ay1TOA?oc=5"
+},
+{
+"name": "New York Times (subscription)",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQWt0RVVjaW1OdnNibksxOHJyRHRuYVIzemtFTDc0T1Fkb3N1V3phSXhnRWlYWmpkYThsRGNGWXNDZFV3Z0FZc3FtNUNOdmwtX054RHhXcUlVVDBEcHNPN3RvdGdqajctOWowMXJBc21rLWhqamZwT0RMTk9hMmd2NEFJSkZNYU5IOC00X2RzOXhuRWU4VkI2QQ?oc=5"
+}
+],
+"top": true
+},
+{
+"id": "hemisphere-u-s-military-strike-kills-4-on-suspected-drug-bo",
+"section": "hemisphere",
+"topics": [
+"defense",
+"health",
+"courts",
+"world"
+],
+"date": "Dec 20",
+"noRight": false,
+"headline": "U.S. military strike kills 4 on suspected drug boat in Caribbean",
+"summary": "The U.S. military killed four people in a strike on a suspected drug-trafficking vessel in the Caribbean Sea, U.S. Southern Command announced. (UPI)",
+"sources": [
+{
+"name": "Washington Examiner",
+"lean": "right",
+"url": "https://www.washingtonexaminer.com/policy/defense/4840954/us-strike-kills-four-suspected-drug-boat-caribbean/"
+},
+{
+"name": "Fox News",
+"lean": "right",
+"url": "https://www.foxnews.com/us/three-narco-terrorists-survive-us-military-strike-suspected-drug-boat-rare-rescue"
+},
+{
+"name": "Just the News",
+"lean": "right",
+"url": "https://justthenews.com/government/congress/us-military-strike-caribbean-kills-four-suspected-drug-traffickers-southcom?utm_source=justthenews.com&utm_medium=feed&utm_campaign=external-news-aggregators"
+},
+{
+"name": "UPI",
+"lean": "wire",
+"url": "https://www.upi.com/Top_News/US/2026/12/20/4-killed-caribbean-boat/3201797778468/"
+},
+{
+"name": "Associated Press",
+"lean": "wire",
+"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU2RYVU9QMU96TWN3OVB5eUVIMTdmT0FrNEpIS0pBZzMzMVdQWHN6QkVUeml6M3hfSmk0SGFoQVcyNVFncnczaEhkTE16dGczLW5TZ3k3ckJqR1R4YnctTjZvdGgwOVJPMzBTT0lGU201RnRZREE5TTRPUGpWWmt5dzRlM195S2pOY0x0UE5jX3BjRzB4ak95WmNyQzZxcGZrTHZxa2VaZHROelU?oc=5"
+},
+{
+"name": "Reuters",
+"lean": "wire",
+"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWG5Vbko1LVJnRXhmUU5ORjVRblVLMzdtYS12QnVkYjZ3MktHcUEtT09Rc09hZHRRdG03YW5fNTVkZkNKY3dUTEFfR2ROWm10XzlWZzAtdHBWVkU1WnJteC1QeXdSNGZiMU1veEgyaVVxbGJ5NWhJSnBWZDZfc0FTWWllNW9vcnEwdlZGWHBWVkhwNWk1?oc=5"
+},
+{
+"name": "The Hill",
+"lean": "mainstream",
+"url": "https://thehill.com/policy/defense/6293173-us-military-strike-drug-boat/"
+},
+{
+"name": "CBS News",
+"lean": "mainstream",
+"url": "https://www.cbsnews.com/news/4-killed-u-s-strike-alleged-drug-boat-caribbean-pentagon/"
+}
+],
+"top": true
+},
+{
+"id": "local-bath-township-police-arrest-woman-in-connection",
+"section": "local",
+"topics": [
+"local",
+"courts"
+],
+"date": "Dec 20",
+"noRight": true,
+"headline": "Bath Township police arrest woman in connection with road rage shooting",
+"summary": "No injuries were reported after a woman fired shots from a vehicle Saturday while in a parking lot on Cleveland Massillon Road, near Ira Road in Bath Township. (cleveland.com)",
+"sources": [
+{
+"name": "cleveland.com",
+"lean": "mainstream",
+"url": "https://www.cleveland.com/crime/2026/12/bath-township-police-arrest-woman-in-connection-with-road-rage-shooting.html"
+},
+{
+"name": "NBC4 Columbus (WCMH)",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcEZXRzBqTU9hTXdVMVROZHl2dG1sWTdWYVp6OFplYXhCUzlmZ05MTXdfZFhBX1Y1SGZOS3lNenFKWGxOZGVuUmxvQ2llc0drZlE3YU1ZVEtURnREc2FHQW1GalJvNmFvR3htTEdxRmdkZWZQZGxxdm5XZ1hSUk5JYjhmaUlVelktUW9IcWNwTDlkQW0wejNUeG1nQ3RQRGFRWDZydnpzSHhDYjUtcmN6andHQ0l2NG9Gdmtn0gHAAUFVX3lxTE1pWFo3Zk5JOElYaTF0dEtUdlBxQ1lnRlIzcXlJNzdVU1FPeHpkUEVGdkc0bWl4S2NJTHNHRENCSVVfUlBlUWFOR2l6WUVNOUlHdEN4M3Z6WlZzbGpqdl9vR3U4ellfNG1WeDJGWWpJTDIxZUVGZ0RCWjVJSC1EZHUyOWgxeFZMVDU3VEtINzdWUnZnR0g2U3BhZ2hZZzU4ZGctYlVTZHZsZG9WOHE1bUZzMG1jU3MzY1Rkei1oekVrag?oc=5"
+},
+{
+"name": "Mahoning Matters",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpRnY4S1RjSFJrbzhEUGpSWEdrUDdVRVVUWUN1aWZpY1dDdVRBNWMwdl83WmhQMDh1S0JRa3ZlUUJmOXNhVDE5MFdpQVk0eUtISTBjZ1ZEdXZuYUdPLVpXNFp5TEp6alNwU2RuT0hEMzA2MTVTcW4zOA?oc=5"
+},
+{
+"name": "Cleveland 19",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSExuSWtiMFdDWXdKLWFQLWpOTmlYR29tcXdCMDdJTlVSU2hZOC1kU0x0YzY0b0xkVzF3cFNSVkpVbksxazRTSW5aN0VPeS1EY0lCbkhwYWZwakxmQkJhWU5jQ1pEVmVzS2JDeHVHa2wxWlM1SUgwMDBIQ3k3b1pqeVdtcXJrcmdPZHdHQQ?oc=5"
+},
+{
+"name": "WKYC",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYXNsUDhzZnNlNmE0N0lwUlRfVGt3Tk5aZERsUzZRd3Q2ZnZPdWx6YVFaR2VNREFTUlNVdnZES0Exc3ROdVBOb2Q0WHcxaWd2SHNfOHd2SmdnN3JOWjFMYXhnWUJtc0RSemJQYzNvQVdaRGZHTmJxZ2x0NDV5aGNqNFVreFFzbEMtaUhsWl9GRWpOZ1A2eTNwS0VRSXozQ2lUMDhFMkM3eldCR3d2SWpKSVMyV29vMmRtWXhwQjlwZGxHamVnMFhDTFA0ZnY5S2dqYWkzZ1R0SQ?oc=5"
+}
+],
+"top": true
+},
+{
+"id": "local-sheriff-suspect-found-dead-after-woman-killed-at",
+"section": "local",
+"topics": [
+"local",
+"courts"
+],
+"date": "Dec 20",
+"noRight": false,
+"headline": "Sheriff: Suspect found dead after woman killed at southern Ohio salon",
+"summary": "According to the Scioto County Sheriff's Office, the victim had an active protection order against the suspect. (10TV Columbus (WBNS))",
+"sources": [
+{
+"name": "ABC6 Columbus (WSYX)",
+"lean": "right",
+"url": "https://abc6onyourside.com/news/local/woman-found-dead-at-ohio-salon-estranged-husband-identified-as-alleged-suspect-also-dead-daniel-patricia-kleinke-fire-suicide-simply-the-best-hair-west-portsmouth-sister-called-sheriff-scioto-county-david-thoroughman-gun-electronic-monitor-warrant"
+},
+{
+"name": "10TV Columbus (WBNS)",
+"lean": "mainstream",
+"url": "https://www.10tv.com/article/news/local/ohio/suspect-found-dead-woman-killed-scioto-county-salon/530-6ea8d695-0c67-428e-ba44-091d6380710d"
+}
+]
+},
+{
+"id": "local-bicyclist-critically-injured-after-crash-involvi",
+"section": "local",
+"topics": [
+"local"
+],
+"date": "Dec 20",
+"noRight": true,
+"headline": "Bicyclist critically injured after crash involving suspected impaired driver in Whitehall",
+"summary": "Also reported as “Bicyclist critically injured after crash involving suspected impaired driver” (WHIO).",
+"sources": [
+{
+"name": "WHIO",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQV01DZWVDSEduSXVObEJ0U3NkcGwtQkJfVlp5NEVHbVB1aGVlNHVNZ2Z4bHo4dlBkTGRpbDlacTRzUS1oYzYtTEhzbnBiN1M1X3NuM1RxRzdWR3RWMFQ2MnF3MFdWalY2QWtucTBEX3RBM0FSeVZScVlCNjhlYXdCTG5hamVIX3JqYmFnYW4xVjlNa0tsR2JYUU4wV0tCTW1nWG5QajJlR2d5ci1CSFdDa1k0by1hekl5WkNTclQtUmJHejlHYVZ5c2hMZ0x5bjgwbEHSAeYBQVVfeXFMTUxjUUVwclVoR1Y5Q3QxRHg1NnZRR21nZ2VlOE9ZOFUxbV90N0hxa1lLSGpWY2hxN3ZITlJnR19wajFmQThtb1VUd0JRQ0lwcHRnQzMwM3NIc3ZrRlk2QWpHOXd0SktSb1FHYk1sV191d0VyZmdabGgxeEJjYWhJdkh4dkV1X1pSWElMaTg4MXRVR3o5MzFfWkhyS2tRdEtBVkdnZEt4R0ZDQ2U4WWZ2Uy1mZzh5OWhrN0w1TXVHSlEtLXUwVHUwWTduMEpuTnZiblNBVTV4R25Kak1vckYtVHpzSGk1X0E?oc=5"
+},
+{
+"name": "10TV Columbus (WBNS)",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPeUJlTV9PcFlHUGZ6YW5hS3p6LVI2c2w4QVdGNXgycTludWNSWWNYTU9HNk1FcEVPLVR1TkFVNk1Zek55cEdoaEpkLUhPcVN3S3hJRmNVN2ZiQl8wLTBwak1PX3N0dTRUNnE5UFlfT0xYWWRhYTJZRGFzRHBzcDVFWnUtT1NJNWxiLURmczVsT3p1cEstT2ZINTNRTzYyRHdVcWhWNVBmNC0tNzJHZ1ZVMHgxOTRiNm1nMDJLLWFOdUx0S2tsa0VabmlpQkw2MVlaN1RZalVPSGxjYkQ5dkw5VERKZTAxZXNVOUtYNGdJNUEtRFFmQ0QyMWx2cng?oc=5"
+}
+]
+},
+{
+"id": "state-it-s-disgusting-congress-fails-to-pass-defense-b",
+"section": "state",
+"topics": [
+"politics",
+"business",
+"defense"
+],
+"date": "Dec 20",
+"noRight": true,
+"headline": "‘It’s disgusting’: Congress fails to pass defense bill with pay raises for troops for first time in 65 years",
+"summary": "Also reported as “For the first time, Congress may fail to pass a defense bill—stalling Hegseth's $1 trillion budget” (Fortune).",
+"sources": [
+{
+"name": "Dayton Daily News",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdjFOTWxXa0Z4ZzZhbkdCN1FmRkJLVmxwSmN1YU1Ea2FRNTdvU0l6cUx3bnlkb3RZUzRyUFhrb2xsNnlqN2Q2N050dnB1TlpIS2NPS1d5X3dzcjJpLTRMVzB0RXJacnU4NUZVamNTUE13OV9RdE5SVHc3UTcxZFBpN2NncXhpR0N1TTZZM1FXUzdDU180?oc=5"
+},
+{
+"name": "CBS News",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdzYtYnlGUFNZWXlpTHVCaVNteHFBWWwwV0tiTnFmZWc0UjFSUnJRRmRtNnhnOGFBZUdqWDAydFNpMU8tanBRN0lJUTJiWWJhV015OXA1SlQwTDBNMnNrWk15ZU53ZUg0OUR2eFQ4bFYtOXdMSWVudHI0NTVLS0h6NGtGTS1TVU1LWG9J?oc=5"
+},
+{
+"name": "Fortune",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbi1WejNSMkdDLUI0OTdHUVlOLVR1V2FoYkpUdjVLM2hfTFkyNnYwM1BhYWdxc2w5RkNkOENIekFXYmc4TzZJTTc5aDFSa25jdklaLUNLdTRGZFhubHppbnltbnJSRXdJV0FGWnRfTlBsUG0tMGE1ZmFXNldaNHc3V2I4SHdTYkpWX3VYQ1ZmYVBsS2VScVNSZWxsMlJxUlVqR1cwYmd2dURBVjZfUVd6SXBuYlk2ejdzT3hPWGhvMUJuTS1Sb1ZMNzVRN1pwaHRiZUFF?oc=5"
+},
+{
+"name": "CNBC",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaU83d2x1XzZkalE3d0NSOURvS0dUOEwyUGs4c0NLN0ZnSy1TSnVEeW9TZDRSclJOUFVtVWFnMEtIZi1mR0lMWlJmYklhcllUSGF2UVdkQTRmWXV6M0xnSGFTandLWUlOSEtBUWFJVjRzQi1iVUhDblJhb3l0V0ZRWnkyZ3rSAYoBQVVfeXFMTktybmZMdzFCaktyMXhsaFhrYlkxeUYybE1HZktVckRQWTVvMjRsVGJrVjlzNkRMR0RRcUh2SlhCTzhncmR0djhHQTNpb1B0UjRGUDdDMTQwOTJMSEVQLXpic0NqRVF5VTJJQjcxakhjbWYwcnV0Rm9PWTNIUU1zVmpZX2JrQVNHdkRn?oc=5"
+}
+]
+},
+{
+"id": "state-ohio-supreme-court-upholds-death-sentence-for-we",
+"section": "state",
+"topics": [
+"courts"
+],
+"date": "Dec 20",
+"noRight": false,
+"headline": "Ohio Supreme Court upholds death sentence for West Chester man convicted of killing 4 family members",
+"summary": "The Ohio Supreme Court has upheld the death sentence of Gurpreet Singh. (WLWT)",
+"sources": [
+{
+"name": "Local 12 Cincinnati (WKRC)",
+"lean": "right",
+"url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQN3hiaFV3N25UNVhXcFAyaE5aa1M5Y2pRSmFDbVFMU1AtM3JCZk5xbnBZYzhCUWZLVm9PdHN1Q0F6Ui1tQ21VamxicDFvVFhvamNHMlk2MENyUXhjZUxiX0FVclZ5MFdqNlZsbVFRb0tRd2NZLUlnZlpESWRZU0RxZ05FWmFrczNjTE5RczNIc2V1akxHNGhoMnVhNXd5Y2FPcFRmMHFwbTNrNk1ENmhKeXBJZkdCa3F1S1hvdlVXOWlwcDBfZVZhRy11aTdLenhSU3dLTjJpbmxsbUFkTEx0NzBR?oc=5"
+},
+{
+"name": "WLWT",
+"lean": "mainstream",
+"url": "https://www.wlwt.com/article/ohio-supreme-court-upholds-death-sentence-for-gupreet-singh/74752850"
+},
+{
+"name": "Mahoning Matters",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9KT0FxNk9YTER0dlNpV3A1Q2F2V0JwRXFYejczbTgtZ05oMTNuWkhiWnVIMGl5eFRsR0pmcVV6U2s4LWlhaFlGdWpvM1pXempBRF9NV29DWTVtVG5DNFd2SDZ4Q0RCMEE1NjBxQlNKY19ZMXNRd3BLeQ?oc=5"
+}
+]
+},
+{
+"id": "regional-cross-country-storm-threatens-holiday-travel-ahe",
+"section": "regional",
+"topics": [
+"weather"
+],
+"date": "Dec 20",
+"noRight": false,
+"headline": "Cross-country storm threatens holiday travel ahead of Christmas",
+"summary": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system could bring rain and snow throughout the country. (CBS News)",
+"sources": [
+{
+"name": "Fox News",
+"lean": "right",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDN0ZhT2p6cE02aGdCYmVUSXNqeWx1YUs4UE9SRDg2MlVoYWJlY0FYRnhiWHN5UHNodDI5Rk5oTkRweFVyaDBYVnoydWNfU0NQM1Q3a0NR?oc=5"
+},
+{
+"name": "CBS News",
+"lean": "mainstream",
+"url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/"
+},
+{
+"name": "NBC News",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS2xnb2FnZVVXZlI1M2RPcHgwMmNqUDZQaFk4cmdpN2RLSi14WHlORnpqNjhCRFMxZjFiNE83TS1GUW44bWlwOGVqcGpHYXFCZkdjalFEXzhSMURuRThiNGJpcXFna0hRUkZ1d1N2WmZ3MzdzNDdsNVFReDR1T09Rc3JBMWJFMjhQdklOYWJEdGRGcnprM1pkeHB5c3M0RlBnMFpocjhhUEJjUQ?oc=5"
+},
+{
+"name": "ABC News",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWU12MWZTZFduN2NCcnRDSlhLUno5VzBCZmtsWEVvYklVRDJ3VlFBQnBaeVlKTTVNTnVXaHU4YThHSHRJU09HTUpuSkM1Z2tNSjg3b2ExT01Ca2pTQUR0MndFYTBkTHNqYnhZSkUxSGo1c01QdkFNTmpoRTlEcFA0XzNNbm5pdnVXbngzT3kzVzBieWlRbFpHZm1wd0NIU0N4dWlz0gGoAUFVX3lxTE4xaWdBSERFcTFaQWktSXhVbjQwQ0habXJCbHNiY01XRHJSMVVyU1J5QjZHcnl1b0NXdlpzaGU3UGN4OTFDc29rSzJMbHpWU01HMHlLYjA2ODRaWlllQ1V2NXNGZUZjYjZzZXZFMkFHR3pIVFR1WG5QZEozdzU2OUFTekRucHpodXZVTGtQZDdMdWJKQ0dfU3MwT29zQm1xNUFWYS1CS2x4eQ?oc=5"
+},
+{
+"name": "The Weather Channel",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjcGZYQXVYS2FlMDUtc1VPRTVEdHB6bTh0bklERW5OMkRBQWJUdXhJTS1UbHk3RUJPYmdNVTVEemZqVnpuc25ZWUlVa1VabTBDWk5fNXpEdGdLaG1HX19FMEJ2NDVYRXJiaFpFYy1xQ29ZUkdjMlFKUA?oc=5"
+},
+{
+"name": "CNN",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWFp3Uzh2QVpERkt6NG80bzUzcmM0WUE2bWVfT0RxcTQxNmpnSmRqRjZsMnVWTVR0SVhSUnp6dUtOUTlBemxyaHJzT1NVUWs2NFpLbmJlenBDX3cxYlUxYTVRX0ZKdHBfbjgtOGtwVVFaVGR4WkJUZ1VyZGp3azR5WjctTGpjR0hZdUx1TmtSUURKZERORHJLRVRJTWV3ZW8ydDZhdzV6a2VfZw?oc=5"
+},
+{
+"name": "WISN",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdDBCLTJ6LUxPY0Zab1ZETjNzMmJkNGgzMEFYTHFNc0MwSlVsdWg4WEg3ejkySHA4bDZvbXZBRTh4bjJveG9wN2pmd19uT1ByMHBUTFFWekFOeEVtaWcwcXRYUmhnRG9GSGdDTEZ2dFMzUXRzQkYxZ3Y1WGRES0w2Y2ZsTWFxSGFh?oc=5"
+}
+]
+},
+{
+"id": "regional-beshear-to-set-up-presidential-campaign-hq-in-lo",
+"section": "regional",
+"topics": [
+"politics"
+],
+"date": "Dec 20",
+"noRight": true,
+"headline": "Beshear to set up presidential campaign HQ in Louisville: Report",
+"summary": "Also reported as “Beshear to set up presidential campaign HQ in Louisville: Report” (Courier Journal).",
+"sources": [
+{
+"name": "Lexington Herald-Leader",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9OMEtRYk42UUJLNm5SeWdmWkdOUFZUNXpFMk11WUR2NW0za3VlVUZ0LWNhcHdoTDlQaTRuWkQyUVpWTjNZUlpTWUVseXhydWV2VXQxeU5makg1NTNYV3l2bWpJaUNyVFJ0a0VhYkFJS1RzWnFRcWZJVHJSZGowZw?oc=5"
+},
+{
+"name": "Courier Journal",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNZkJvTFBxTF82OV84dzNfMTBxZDgtV3VmYkVsbVBBdXZKVEViVlZzdzNORVR6ZTd4YnVUWnlwMmxWbU1uaW1PSm9sM2h2TmR6VWRXSW9uYldMRHF0RENKQUI4cmVBWi1zbEgtakhCbng5WW5mNkxQaHROS19UdWcxUUJlVWtlYzJHajJlM1BsRk55a2ZqSmhDRzlkSDJEdWNKclg1UWRUejFWeFR3eE1ZUWFWVzEybXZEQXJ0WExpMkRVaUhlX1c4dGliOW9fTFBRUEE0aE00LXF5OU9iWVM0N1dkVDJWSGw0al9KVWFpOWQ?oc=5"
+}
+]
+},
+{
+"id": "regional-klobuchar-resistance-to-operation-metro-surge-am",
+"section": "regional",
+"topics": [],
+"date": "Dec 20",
+"noRight": false,
+"headline": "Klobuchar: Resistance to Operation Metro Surge among ‘top civil rights movements of our century’",
+"summary": "Minnesota Gov.-elect Amy Klobuchar (D) stated she believed that the local resistance to the Trump administration’s Operation Metro Surge would be “one of the top civil rights moments of our century.” “They looked at each other. They brought food to strangers. (The Hill)",
+"sources": [
+{
+"name": "Fox News",
+"lean": "right",
+"url": "https://www.foxnews.com/media/klobuchar-says-minnesota-ice-resistance-one-top-civil-rights-movements-our-century"
+},
+{
+"name": "The Hill",
+"lean": "mainstream",
+"url": "https://thehill.com/homenews/state-watch/6293860-amy-klobuchar-operation-metro-surge-resistance-civil-rights-movements/"
+}
+]
+},
+{
+"id": "national-u-s-spy-powers-set-for-temporary-extension-but-d",
+"section": "national",
+"topics": [
+"politics",
+"defense"
+],
+"date": "Dec 20",
+"noRight": false,
+"headline": "U.S. spy powers set for temporary extension, but defense bill fails to advance",
+"summary": "The Senate approved a short-term renewal of a divisive national security surveillance tool, known as FISA, sending a bill authorizing the program that supporters say is vital to preventing terrorism and catching spies to President Donald Trump’s desk. (NBC News)",
+"sources": [
+{
+"name": "Deseret News",
+"lean": "right",
+"url": "https://www.deseret.com/politics/2026/12/20/congress-renews-fisa-temporary/"
+},
+{
+"name": "Associated Press",
+"lean": "wire",
+"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObmZEQUZSUmxKNThTNHVKR25oelgzV1c4dUg1b2g2bGlHLWhxaUZnS3g2UXY1SXF2Vnl3NzlyQWtPN2tiUWZNQzNITEVVV1pvazVTbEdMQmdib01vNnhzY0ZZeVJZLXE3Y205YlNWVHNDaGlEZnhrMDQzTlBVZUhtRGRCRU1zV09Yc1dlMXpaLS1nRF95VzFIbXFfbzhxS1lrUHRKWkdB?oc=5"
+},
+{
+"name": "Fox 8 Cleveland",
+"lean": "mainstream",
+"url": "https://fox8.com/news/nexstar-media-wire/congress-approves-temporary-extensions-for-us-spy-powers/"
+},
+{
+"name": "Politico",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSjBCakllSWVzZkdLY3VfamVnQ2VJR2M3d2VwWnlDWl9oakNDQll6RVJ1Q3VtT2dFX0UzV1NQcjZjRVVMTVdMRW9QQ0JNSmZ3QVNaY2Qwb2E4S1ZvS25VSUF3SERsbDRTdUFDSVJ4em84VGNBQnBxYkVaSjhUQ0tHWHFxT1IwSk5pR1laZDY5ZU81a3NzX2c?oc=5"
+},
+{
+"name": "NBC News",
+"lean": "mainstream",
+"url": "https://www.nbcnews.com/politics/congress/congress-fisa-spy-powers-trump-defense-bill-iran-rcna615594"
+}
+]
+},
+{
+"id": "national-senate-passes-export-control-legislation-as-scan",
+"section": "national",
+"topics": [
+"politics",
+"business",
+"tech"
+],
+"date": "Dec 20",
+"noRight": false,
+"headline": "Senate passes export-control legislation as scandal engulfs Nvidia over CEO, Chinese access",
+"summary": "The Senate-passed bill is set to be considered by the US House of Representatives on Monday. (New York Post)",
+"sources": [
+{
+"name": "New York Post",
+"lean": "right",
+"url": "https://nypost.com/2026/12/20/business/senate-passes-export-control-legislation-as-scandal-engulfs-nvidia-over-ceo-chinese-access/"
+},
+{
+"name": "Reuters",
+"lean": "wire",
+"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5"
+},
+{
+"name": "The Guardian",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMUt2VEpWMUllLXNPSXFCck5HV1BDWXljMGJmWlNobjZwUDMxODdoSENKc0FtYXo1cUpFOV9taHRUZ1BQdjVmVTVCVGRfN1YxeEYzVkNKTFM1b3U2elhFbl96YnhPYUZWNGhVUDV4NExiTjctLU1iQ3pQU3pkT2hOV1J6TWVvSmxuM1kyamxjU3ZOTjJ6azlGbg?oc=5"
+},
+{
+"name": "Nikkei Asia (subscription)",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTWFqb3VfdllXeFdQbkU4QmdPN0xVN0MwaGFDOVA2ZkZpLTZxWkhNdG45NURLcjVtZi1JVVB2a1NXbnk0dVBjZkxTclFrWFc5Z3hENjhvV1NYak90UXlrbDFCU1E5ZjNRT0s0SVRwX1hPUTFEN25XR0hWdGRkcTdBb2xHZEhxSk5wbGs4eGVIMnpSQjJQVDJiTUVmOWRpbnoxYS1OLUYwbVAydw?oc=5"
+}
+]
+},
+{
+"id": "national-senate-sinks-1-15-trillion-defense-bill",
+"section": "national",
+"topics": [
+"politics",
+"defense"
+],
+"date": "Dec 20",
+"noRight": false,
+"headline": "Senate sinks $1.15 trillion defense bill",
+"summary": "A procedural vote on the massive $1.15 trillion defense policy bill failed in the Senate on Sunday morning, marking the legislation’s near-certain death in Congress this year. (The Hill)",
+"sources": [
+{
+"name": "Just the News",
+"lean": "right",
+"url": "https://justthenews.com/government/congress/senate-blocks-annual-defense-policy-bill-65-year-streak-passage-risk?utm_source=justthenews.com&utm_medium=feed&utm_campaign=external-news-aggregators"
+},
+{
+"name": "New York Post",
+"lean": "right",
+"url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVlNDQV9LS0stNjRvSG05RE1ib2Npc2JzWFpJN1k0UFZJbDlkRkNZX2FSWnc0UDdEWGpzVUFYU1lsLVNFeEZxODJxVUMyZ3d0SHZoanQ2SXgxSDJoT1RZX0Njb3pLZDQyODJsREVsYktkZ1VVM1V6NXFMWWVoM0tJS0drRFpELVhHTElvZWNTY3lTMmwwN2lWWjNyTDdRQjVZd2w3eTQtVVdNZG9k?oc=5"
+},
+{
+"name": "ABC News",
+"lean": "mainstream",
+"url": "https://abcnews.com/Politics/sen-jack-reed-critical-issues-addressed-after-senate/story?id=139071938"
+},
+{
+"name": "The Hill",
+"lean": "mainstream",
+"url": "https://thehill.com/homenews/senate/6293035-senate-ndaa-defense-bill-vote-fails/"
+},
+{
+"name": "CNBC",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPLUcwMm9QR3JDYUs5TmVUWmphVVA1bGo5RGdPQy1IOExGQ0liVXFOc01GTVJydTVQS0syRGhaVU04dDd4SUhTbHAxMElXVGdqdk5vMlNLZXctUzlfRkk5em1xdmVsLXBOSjJJdjgzemhzdHY1MjgyZ24zLUxuQXhtOTNYZ0FiaGdtN2s3bHlHOF9tMWRFZGtR0gGcAUFVX3lxTFBtd2xNZ1g5UW9tTDFxYUJnaTR4Qll3M1ZqWExoazVjaFB4TTV0WThQa3g4c1k1RFRqVDRJWkcwQXJCWWtSQ0pKNlY2ZEtLZllaVUpSYVo0LVd5RFVEQ1hMN2JCQ1N0NG0yOTgxX25XM0g0N0NVb3RTMU1kdDIyLVZqQ1F5SFhMcmVnSFppemtsSmZ5UHU5TUh2cFlhRQ?oc=5"
+},
+{
+"name": "USA Today",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZnhlQnItQ0NkTHJmMjRhQTJfbUU4bkVFTlRSeXdCcnlnUFdESkNCZW9BSXgyWm5rY0k3QzBrclk4QjhoQ0xCbkZabWRsamNsVy1LVVJuZzd0WTZLYTFxVjNSVktNZUx4cFNYWTVMWDEyLThoTVB1cDZTdjRyN2dYN3h1UWNxZTh0eTBxSmFDOV8temNWUWR5WUZxT0JnWnh1R1dyeTNpZGRZLW9mSkhvcFgxQQ?oc=5"
+}
+]
+},
+{
+"id": "national-vance-confronts-hecklers-at-turning-point-usa-co",
+"section": "national",
+"topics": [
+"politics",
+"defense"
+],
+"date": "Dec 20",
+"noRight": false,
+"headline": "Vance confronts hecklers at Turning Point USA conference",
+"summary": "Vice President Vance confronted hecklers Saturday as he delivered remarks on the midterms, what’s next for the Republican Party and the legacy of the late Charlie Kirk at a conference for conservative youth organization Turning Point USA. (The Hill)",
+"sources": [
+{
+"name": "Fox News",
+"lean": "right",
+"url": "https://www.foxnews.com/politics/turning-point-usa-responds-after-vance-heckled-americafest-strips-19-adults-hotel-rooms"
+},
+{
+"name": "New York Post",
+"lean": "right",
+"url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdFBqM2l4OG9ya29nYmo5dGMwOS1ndEtydEVaY1l1Vl91U0NZa3Yycno0NHAtUTlxc2EtSUpIVVk5Q3RQamFNdDl1a1ZCYzMwU0RqRjNnMUhKOThrSFJFUWZ2bk5GaVZWc3V6bzdRemRvWVZGZ0lRSEtnZDR3NzVULWtfeXk1dHRXLWJxQWN4dnVhX0pIWmdWM1FzSHZ4clljMGh0S1BoRE1uc0s4MV9PbDFvMA?oc=5"
+},
+{
+"name": "CBS News",
+"lean": "mainstream",
+"url": "https://www.cbsnews.com/news/jd-vance-turning-point-usa-americafest/"
+},
+{
+"name": "The Hill",
+"lean": "mainstream",
+"url": "https://thehill.com/homenews/administration/6292811-vance-confronts-turning-point-usa-hecklers/"
+},
+{
+"name": "NewsNation",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbWVQaXZWcTJ3dEdNQTZxS25wS25YSklyWUhUY3FfdGdsZ2ZhVlZNQzlXdk5hSXBicWRkV0oxS0JWLVF0cUlMbUs4amEyM3FyRFMxTVNMbDBGejJ6VWludFJkeUtfZHBCOUlBcF80UFdicENMeFRiUklXbW1jM2RsSHJjZHowRlJ4bFRsSFp1MkNtLUxLU1JhdGN5aEhZVnRCQzBkWFE5N0VjREdIenc0MHBfQnZacUJnM1hlZ0ttNDF2bGkzcm5HSVN1ZnhoOWRLVWwwetIB2gFBVV95cUxNU281VnRRVUl4WjhhZEJlV1dWM1FRZUJKUGwwNHZLRl81NlRQRGUtemJIak9ndmR4UUFFTDNBbmV6aDFZUzRMYmxIM3l4dl9RVTlZTG9tYjNaSlpRV21ET0NSWlhndWtzNEN0U1VJdnV5WjY5T1NMY1dnVDE1cjF5cnd6QXAza1VHdGpWSjJNLVlfdHF2Y2tON0lXTUliTThtMWVydGQ3N3k0TGNUVEZrTkN2N3lWREJmS3l3dkY2cTBUNVZNWnAxa0w0ZUNBYlFvdzhQTXk0YjFNQQ?oc=5"
+},
+{
+"name": "New York Times (subscription)",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNWdLdlRBMVpWd2VFamk2dkwyYzZDdF9jaDdOdDNzU3JCMGlQSkI4YnRiM05GMXNGN09scWw2bkpEZ20tY1FJb25QS2h3T3ZYSFBlVUQ0Ry1iSUJpWTB0MmxVUVlPWmlMWWZibHhMZGlqa0JqM1o0a0haSjE1MmVPTGpiZ1lMSV81VmQ2RTZTcVJQYnlqcEVERllfbWJuU2VYTXgxblNPTE41cU0?oc=5"
+},
+{
+"name": "Washington Post (subscription)",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWjlpcmctT3hOTlloU0xqcnAxTXFVSXZxNmZuYWdSY0JmNncyX3l6YTdLdVZHN0VmeVVSemI2UnpZN0dfM0tELXgtUDRrN2pseERkREY5dTNZX0xEYUF6SFBBU3QtV01oRE84YWprU2hzQkVnQVlZdlNrMlV1ejRuMVVsbnBaa2lJWEFBTElod0l3U3JLckVhNzNhVEl4MTI3MlJKZmI2N3dOWlE1?oc=5"
+}
+]
+},
+{
+"id": "national-melania-trump-demands-apology-from-massie-over-e",
+"section": "national",
+"topics": [
+"politics"
+],
+"date": "Dec 20",
+"noRight": false,
+"headline": "Melania Trump demands apology from Massie over Epstein allegations",
+"summary": "First lady Melania Trump accused Rep. Thomas Massie, R-Ky., of spreading lies about her alleged connections to convicted sex offender Jeffrey Epstein. (UPI)",
+"sources": [
+{
+"name": "New York Post",
+"lean": "right",
+"url": "https://nypost.com/2026/12/20/us-news/epstein-files-contain-embarrassing-material-about-trump-melania-massie/"
+},
+{
+"name": "Daily Signal",
+"lean": "right",
+"url": "https://www.dailysignal.com/2026/12/20/melania-trump-rebukes-rep-massies-epstein-lies/"
+},
+{
+"name": "Fox News",
+"lean": "right",
+"url": "https://www.foxnews.com/politics/melania-demands-apology-massie-suggests-something-really-embarrassing-epstein-files"
+},
+{
+"name": "UPI",
+"lean": "wire",
+"url": "https://www.upi.com/Top_News/US/2026/12/19/melania-trump-apology-thomas-massie-jeffrey-epstein/8891797728555/"
+},
+{
+"name": "The Hill",
+"lean": "mainstream",
+"url": "https://thehill.com/homenews/administration/6292931-melania-trump-massie-epstein-files/"
+},
+{
+"name": "USA Today",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNmVLbXFnZDVhV19SdThRUHlvTU9jWU4tZEZkSzUtMTQzRTBEYUNWd1lxdzlxVmJ5S2xFYUN1X3J2emVyTGcwNzJkVGdkaS1HcXNnenVub1Z4T0NkTHdaNEtNa2RVWVktcnV4bUc4NnR6bDVSQVh3VmUxQ0VIemJPdXM0dTNrRUlzWE0xbEJMV0hGYm9zT3liZG1sU2Jtb3lyazZDWmJoY1BFdU0?oc=5"
+},
+{
+"name": "NBC News",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUXl2M21WN2lNbHRQYWFhd3p2SVV4ZXc5cFlzUTlEQW5pMkZvZ21WZWZ6Zkw1YkNQMHgtb280U2hZNWtkQjNmdUtIQkJfV1RzUFZtdkdndVpJb0tKTlV2NVZTNm9Md1JVY1ZPeU40eGNsNUhYR0VnZkd1Zjd0NHVKd3ZjM2FVeFNLQzNsN2RHcmc1eUd4SVh2YUZMTWJDWXpfWG9MWFM4MncyS1RqN3RmYUJBOU9Ba3laellsY3JfWGUweUxrcEptOHNtOHpzZkE1LXlIQ3JZczh2QnJLVlhJ?oc=5"
+},
+{
+"name": "BBC",
+"lean": "mainstream",
+"url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss"
+}
+]
+},
+{
+"id": "national-pete-davidson-returns-to-snl-to-mock-howard-lutn",
+"section": "national",
+"topics": [
+"politics",
+"business",
+"tech"
+],
+"date": "Dec 20",
+"noRight": true,
+"headline": "Pete Davidson returns to ‘SNL’ to mock Howard Lutnick’s chip smuggling testimony",
+"summary": "Also reported as “Pete Davidson makes surprise return to SNL to mock Trump with Epstein files joke” (The Independent).",
+"sources": [
+{
+"name": "USA Today",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTmJRUUdZWUYyUHZ5TUZxanpBcEJXQmFhQXR1c0owTTdoMnI3Sy1KSG5wWEM5eFZid3UxZElZbFhHbERCTnBVZVJCbExnRXdSaUkxeE9FdmtoSkNtRnFGa1dudDl5Y2pVcGpPQVd2bHZWdEZrRzd1NDJZdFFxVTRickpUUkUwWXdaU1h0eEVBWmgtVVNIVlEwOVRyeHNnbi1yejJOWnZ4SkNwajFqYnhMY0p6dm1RRTF5dHZJ?oc=5"
+},
+{
+"name": "The Independent",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVWVMTFExdEptZ3BPcjhBbkpMMXVNMWkyOG5PRGNpelpVRVVUekR0dEg4R0Q4T1ZraWtZajR6NFo5UnF4dnJpeTNRYWJ5cmNjUW9nTFE4d0N0aXU3WU5VLUpYN0s4Qi1xQ3BFTjg0LUJ2TkprOGE4MXZwbGVTTDF5dHhQZFdxSElKenduWGRZLVBaYmZiZ0o4YnVOWklBNTA?oc=5"
+},
+{
+"name": "Business Insider",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORmIwQzFnU1JWa2x6Z3gyYi1ycHVwZUFNd0FaQmZsUVlqSXB2bExjb2s3WDl0RDBlMmdxcW16ektTc1FmV1l6X0hNMndhX3RNOEdYS0NfSGhQN3BZNkRuRzF0R1FKRU9ySC0tQUhrSHIxVUhvMjhUUWpPS1p5a041a3ZET0htNkk3WWN2TW85SW9rSXE0TWZ3M1BvMXVPOFpRNXdnNk0tczc?oc=5"
+},
+{
+"name": "Newsweek",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMmdIbjRwN1pjd05vUFd3ckVEdndVdjhKSDdhRWdsV2hUXzFEbHBYVEozdEY5NFNQUmg2dVlQVHZqR2RmVTBuODZSNlowTEFZUGdmRFRFX3p1N0J0cU9uUXNVUDFUbXMxWUMydzItNlhpdlBiY3hfMzVmVFpLMmdhN1JUa1R1NDJOUjhhVFMwcUFCRXc5Q0FF?oc=5"
+}
+]
+},
+{
+"id": "national-vance-hecklers-at-turning-point-were-coordinated",
+"section": "national",
+"topics": [
+"politics"
+],
+"date": "Dec 20",
+"noRight": true,
+"headline": "Vance hecklers at Turning Point were coordinated by Nick Fuentes: Report",
+"summary": "White nationalist figure Nick Fuentes was behind some hecklers who went after Vice President Vance during a Turning Point USA event in Phoenix, Ariz., over the weekend, according to a new report. (The Hill)",
+"sources": [
+{
+"name": "The Hill",
+"lean": "mainstream",
+"url": "https://thehill.com/homenews/administration/6293781-fuentes-backed-vance-hecklers/"
+},
+{
+"name": "ABC News",
+"lean": "mainstream",
+"url": "https://abcnews.com/Politics/vance-spars-hecklers-addresses-turning-point-usa-crowd/story?id=139065474"
+},
+{
+"name": "WKYC",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdk5jYXdvXzBpbGVzNjVITmR5aUtjTndhNk55UHdKT3hPbGtYTGRKQVdTMFk2Y0FQQWFFTThaNV85bjg5eVBxdHdJZEJyRHNNYktZUUU1WU9FSXl1dThiSHhhQzNQcVhlREF6akNjQjR0aGEzU1lvYWFKM0ZTSDlTbVVkd1o3RWFxVVRKYVJHRHhtOFd2RWttUVZrdXR6UlpHeGZqcV9BY1dRaEpMT3RzSlVSd1I3T2ZSSnFldThPLVRjVWwwOTQyRmVEVDFoSzU0SXdxU2lLVFBfb3dTN08w?oc=5"
+},
+{
+"name": "MS NOW",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWkEyNVhDQ1F4V2RUaFZHUEJobG5meTZKS1JuS1ZKSE1pRnhXVEh6UXJHU3RrUXFNNEF5LUVxVW11MDBQLXFhY1pJb2E5NWJnaHhEdTZhMGxyV21SdVRUdWpPTXhwdm9KUGdhNGNmc2MyQ0ZyUWJIVC1VQU1jX3lOVVlkZkxQRzk0VE5OYkM0S0tuN0NqRGhJWnRnVkhKV1VtZlktb1FYZmJmcnN0SHVpUzNaRTVBSVhlaGc?oc=5"
+},
+{
+"name": "New York Times (subscription)",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUFJqRG5oUk95Z1h2T2dxRWtCVzQtZ0VSY3dxSjdHRHFkR0szNWNWTkVNR3JvZ1B6ejlyRzBtU3IxaWdSUGltc0RYMkF5anppUk4zYTZQM0FKOHRmVFMwcGRYQ1VBWGlHbEJFVi1neGpybGM0RUpPbDQ3NjllWjF6djlMaHhPU1BQc1dxRmZpdWd0TTU3?oc=5"
+},
+{
+"name": "The Economist (subscription)",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWUFRSHNFZVI4VW5SYjdyMlVBLWVkem9sSzNyRF9kZUh4SGE5ZVZqejhRZ2tBdHlqYXVrTDNPZHJfZkxHM0JpMklCUlFMTWgyZzVyTmdJWjdLZ2dQVWt3ZTlsVVZIZWxTZGN3UjBkQ1M3TENILVJIOV9GZExUNjM3NUVJbHQtaU5WTmUtQWdkV191Rk9NdkE?oc=5"
+}
+]
+},
+{
+"id": "national-defense-bill-fails-to-advance-despite-a-6-decade",
+"section": "national",
+"topics": [
+"politics",
+"defense"
+],
+"date": "Dec 20",
+"noRight": true,
+"headline": "Defense bill fails to advance despite a 6-decade streak of passage in Congress",
+"summary": "Also reported as “Defence bill fails to advance despite a 6-decade streak of passage in U.S. Congress” (CTV News).",
+"sources": [
+{
+"name": "Associated Press",
+"lean": "wire",
+"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMkhZZ1BXYXpSYlRQMnRwNndPWWd6MUFtSXZxalJoR3FIQ3NxbGhpd1c4SnBGdGJYS3MzYjZqUFpvamxSZWd1QUhsODB2R2ZyNVF1RnFYMU1CMGlEa0VOOVFGeWctODJRLWlfXzh5eUhERlV0dEYyVnlOZ2FfYUlvT3FSZ2VzV19qZC1DSG41UzFKS29xRzhVckNyLXRra1U4X0d3?oc=5"
+},
+{
+"name": "CTV News",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYXNnQkN6dW52Q0dKNl9hdWtyNThReWxvWWJJZ2hZTWJyMXQ5RXR5bUgzNmJGWURtTXBGWUVibmQ2VDZJbmV0cmFXT25TcXdDVUxLNC1qc1A4eHhxdVR1U1VxM3ZZd0dkN0xUa01acU1RV0VGUEJTWl82ZHRWZHV6b1VlV1BDNTd1amoyaERoR0VyYlREcGxDMEpxb2wyUms3OXVwV2Q1TThUNUtuWWdnVFp5bDlXMzkzN053?oc=5"
+},
+{
+"name": "PBS NewsHour",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN0R0VnpVLXZMaDdYVGdsTndqdUhtQm4wNUhKSm9BZGllZUxNWlFxaC0ybmZYdTN3aW10aU5oOXd4b2IzcVNSOTVDX0hnMEJMazV4emtqdFNtc1RBek9MX21OYWFaV3Nab2otVkJkem1QRUtBWkJST3NTeGMtYWd3LW5YQjJ0aExIZkRlX3VYaUpXVHZTTURqVXVPdGlnSE9XUXNqNXhLLTRmN1hyMFdQM2xZX0ZBTHoyM1E?oc=5"
+}
+]
+},
+{
+"id": "national-pentagon-was-reluctant-to-meet-with-democrats-on",
+"section": "national",
+"topics": [
+"politics",
+"defense"
+],
+"date": "Dec 20",
+"noRight": false,
+"headline": "Pentagon was ‘reluctant’ to meet with Democrats on failed defense bill, Kennedy says",
+"summary": "Sen. John Kennedy (R-LA) said Sunday that the Pentagon was reluctant to meet with Democratic lawmakers during negotiations over the annual defense policy bill, arguing the lack of communication may have contributed to the legislation’s failure to advance in… (Washington Examiner)",
+"sources": [
+{
+"name": "Washington Examiner",
+"lean": "right",
+"url": "https://www.washingtonexaminer.com/news/senate/4840965/pentagon-reluctant-meet-democrats-defense-bill-kennedy/"
+},
+{
+"name": "The Hill",
+"lean": "mainstream",
+"url": "https://thehill.com/homenews/senate/6293323-kennedy-ndaa-iran-dispute/"
+}
+]
+},
+{
+"id": "national-kim-accuses-lutnick-of-selling-out-our-national",
+"section": "national",
+"topics": [
+"politics",
+"tech"
+],
+"date": "Dec 20",
+"noRight": true,
+"headline": "Kim accuses Lutnick of ‘selling out our national security’ in Nvidia scandal",
+"summary": "Sen. Andy Kim (D-N.J.) went after Commerce Secretary Howard Lutnick on Sunday over the Nvidia scandal, saying he hopes Lutnick is “out of a job” by the new year. (The Hill)",
+"sources": [
+{
+"name": "The Hill",
+"lean": "mainstream",
+"url": "https://thehill.com/policy/technology/6293412-senator-kim-calls-lutnick-resignation/"
+},
+{
+"name": "NewsNation",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY0oyV0x0NTVubkZScmRkQjJpTHpuOXFxSk8yOU84ejgwSi1Hd1l0Q29oUGJucDVpUzQ5ejQ1Z1o2TEV0bGFmYTZVdlhhdkI1aHRfR0h6THNuYjRUeGp3SVBTUVYxQVEyWWRBanpFa2VMalhrWkhJNEhIV1ZWWjUzLUJsYVZkdGdYREx1M1RLa2J4ZUdlRUN5WEZZZnVZcDk2YUxyM0V3Mm8teC1xSkhOdmdwSG1mZ9IBuwFBVV95cUxPcEE4VDN2WG9WbHJLcFo3bF91SWVvZk8wd1AtYW4tMDN0WGJEZXphN2NvZ1plMW9sOFNXWjZXcmdDNm9RRnZ1dlVndXhfVkViUFRfUENEZDFmUThOMW5MMVlBT1BtdzR2bFNUb2xqTVY2am5nZEZnamR2bmh2N2tGMmJqOHR5aFU4MDlBS2Z5MDJZLVBuZHpLbjBNYjFKRXNLWk1rRXI5WUJoRnJreGZQVm5wWDhtZ0NVZzVN?oc=5"
+}
+]
+},
+{
+"id": "national-congress-rushes-to-tighten-ai-export-controls-in",
+"section": "national",
+"topics": [
+"politics",
+"tech"
+],
+"date": "Dec 20",
+"noRight": true,
+"headline": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+"summary": "Also reported as “Congress rushes to tighten AI export controls in aftermath of Nvidia investigations” (Los Angeles Times).",
+"sources": [
+{
+"name": "Associated Press",
+"lean": "wire",
+"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNW5VN3ZqeTdXMGRSVzBwMV94VG55ZVVpWEZJZ3MxajZ1c2NmcjlVOVFzWktCb241Vm5UbXJZREk1aXhidWEwM29GRFAydUlZSVZvQzk3aUhMeklldjNabkZWRWZod1lhTlE2aHdWbF9oQzRxdTBZQVdLQktwdjUzR2dDUWItSlhhQ3FLM3RzUEZGRjVua1NWbnRVc3BYX1o0Y2loS1otVHc?oc=5"
+},
+{
+"name": "Los Angeles Times",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYlpONmNlSWE0eFp3eFpENTZSSllnb2tEZmxlcmdqUG01Y2V6bjhQVzFBX00xLUdxMUxOQTVXTVk0bTVVN05XZElvcHY2MVRZOW9ydEF2STBZZWxwQnFsUkt2dmJYaGNBd1NmRXJLUExkMHBMQkJuX2ZpVE5NNlpwWU9jNE52ZWRucGtoNzlKUXQya2lrSnBnckh0VUx5SjVsVTdHYzVVcjg0R2gyYlFCLWVMSzhBNDRhRXNhRnNfOWU1cVprSXdKOENwbnpMalFsNndZ?oc=5"
+}
+]
+},
+{
+"id": "national-senate-confirms-trump-s-pick-as-surgeon-general",
+"section": "national",
+"topics": [
+"politics"
+],
+"date": "Dec 20",
+"noRight": false,
+"headline": "Senate confirms Trump’s pick as surgeon general after nearly two-year vacancy",
+"summary": "The Senate confirmed President Trump’s pick for surgeon general, Nicole Saphier, on Sunday in a 50-47 vote, ending a nearly two-year vacancy after the upper chamber rejected previous nominees. (The Hill)",
+"sources": [
+{
+"name": "Just the News",
+"lean": "right",
+"url": "https://justthenews.com/government/congress/senate-confirms-nicole-saphier-surgeon-general?utm_source=justthenews.com&utm_medium=feed&utm_campaign=external-news-aggregators"
+},
+{
+"name": "Fox News",
+"lean": "right",
+"url": "https://www.foxnews.com/politics/nicole-saphier-confirmed-us-surgeon-general-republicans-race-clear-trump-picks"
+},
+{
+"name": "The Hill",
+"lean": "mainstream",
+"url": "https://thehill.com/homenews/senate/6293707-senate-confirms-nicole-saphier-surgeon-general/"
+},
+{
+"name": "Politico",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1RTa3JRODEzUnlrbXpzTl9WUGtGdkg2OVU4VUZMdWV2NnQzejZRc3pnQ2xfNDRYSzVZMnZfTmdSR3pYUjVrM19KRmZkYVdNdDNTVV9uWU1wS0ZfRHFxRHU3UXAzQS0xOUFjMjJVaGN5bHZZZmZsNllXVGZlWG01eklUUXFzSHdSSVIxc29IRU9VTUU1OHVEWXQ3TEM?oc=5"
+}
+]
+},
+{
+"id": "national-senate-passes-bipartisan-ai-chip-export-controls",
+"section": "national",
+"topics": [
+"politics",
+"tech"
+],
+"date": "Dec 20",
+"noRight": false,
+"headline": "Senate passes bipartisan AI chip export controls targeting China, sends package to House",
+"summary": "After Jensen Huang drew heat over chip-smuggling questions on Capitol Hill, the Senate passed AI chip export curbs now headed to a fast-track House vote. (Fox Business)",
+"sources": [
+{
+"name": "Fox Business",
+"lean": "right",
+"url": "https://www.foxbusiness.com/politics/senate-passes-bipartisan-ai-chip-export-controls-targeting-china-sends-package-house"
+},
+{
+"name": "Newsweek",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZUZHVk5nUktVUWZ0QWpyWV82cFphUEJZbldKM3lXUTVjakl4RFJKSnhiRHBVaHRvZ1llQVhZTzVPelhGWTlPSGRqbkdGTXdFRjdvdFJ3ZU92NHlFcWNETy1pcnZvd05LSGh3NVc0azUwSFB6QkxDVnpKek5QVTI0dEhGZlRJbjRz?oc=5"
+},
+{
+"name": "Bloomberg (subscription)",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORHV4bTJ3dm9mZ0oyYnV1a19jRUVRaTJMcTE0VGVILTJWcnJsYjlfb0RZbGg5TndIVDFRSFhpNHg3SnR5MnJ2a2VJLUM1cUo5MlF0aXJIeVdCV3ZoNHROdFozVnZqWmFwMFRuS3hCem1HbGJHbWFKNUEycUx1Q3ZZZENIX24yOHNMVlFNRnhhZlZ4R0kza055QmxRU3hiaEwyRkhUdDU2MTVpNno2Z3MxbQ?oc=5"
+}
+]
+},
+{
+"id": "national-tpusa-crowd-roars-as-ex-trump-aide-john-mcentee",
+"section": "national",
+"topics": [
+"politics",
+"defense"
+],
+"date": "Dec 20",
+"noRight": true,
+"headline": "TPUSA crowd roars as ex-Trump aide John McEntee blasts Iran war as ‘mistake’",
+"summary": "The crowd at Turning Point USA’s annual conference in Phoenix erupted in cheers when former Trump White House aide John McEntee slammed the Iran war as a “mistake,” comments which came as some Republicans break from the Trump administration over the… (The Hill)",
+"sources": [
+{
+"name": "The Hill",
+"lean": "mainstream",
+"url": "https://thehill.com/homenews/administration/6292792-john-mcentee-trump-iran-war-mistake/"
+},
+{
+"name": "NewsNation",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcUllMG5LcFd4cXl1SVN3X2lSVXNPeHlRbjFmZE51eFZ5SkdEekdNbnRqZ0tabjBCOXVPU3J4VHZ1WXB4WnkxeHJiUnZTSnNrMXp3R2ptUDcyZXBwbWVxTkgzeHZ3QmpQMGFsTXZYSkdvSFJseTVWOWsyYXc0NDhEMVVvZ2ZQWGctTVNYY1h30gGTAUFVX3lxTE5rR0o0VElHM0lVOHg1RVlaSlR3ME9tUVBBcWR2UTFyRkU4aFB6dkFXUU16RXVKS1JCWmNWcGdUOXFHLXlnZlJOSEtfcm1QWlc1RDNNRHJUU3hNRUtobGt2ck5pUVZWQktLMjhpVWp2dmJzUHNnUzQtTG41SmJ3dlFIV0g2M05ZMXFaeVVaOHk3N0x5QQ?oc=5"
+}
+]
+},
+{
+"id": "national-sen-kennedy-says-lutnick-is-good-at-dodging-on-n",
+"section": "national",
+"topics": [
+"tech"
+],
+"date": "Dec 20",
+"noRight": false,
+"headline": "Sen. Kennedy says Lutnick is \"good at dodging\" on Nvidia",
+"summary": "GOP Sen. John Kennedy of Louisiana said that lawmakers need answers from Commerce Secretary Howard Lutnick after his Senate hearing last week. (CBS News)",
+"sources": [
+{
+"name": "Fox News",
+"lean": "right",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hcExWU3BWUktSaGtqeEVENTBxdVY3cDFMbUJTTkpOM0lrQmlVZHZLaUJ4ajkzYXQ3MFZ6dTYyajhPRlZXcmxGM3RMVVpPeFJSZTJCNG1B?oc=5"
+},
+{
+"name": "CBS News",
+"lean": "mainstream",
+"url": "https://www.cbsnews.com/news/john-kennedy-nividia-howard-lutnick-testimony-senate/"
+}
+]
+},
+{
+"id": "national-us-senate-fails-to-pass-defence-policy-budget-ma",
+"section": "national",
+"topics": [
+"politics",
+"business",
+"defense"
+],
+"date": "Dec 20",
+"noRight": false,
+"headline": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
+"summary": "Lawmakers rejected the $1.15 trillion defence bill, marking its fourth congressional defeat this month. (Al Jazeera)",
+"sources": [
+{
+"name": "New York Post",
+"lean": "right",
+"url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMXVlWThRQU84THNoQmxyNDN1c0lrOEZicEZlbVlZN0dGS0ZQLVp3QkFRZERMTnJvZFRfaF9mS3BjOFhjRzB3QVpSWGZVb1dYYUhsaWZjRGVhUzYzLUQycE9URGVxblZjS19ReVM5Rl9UQ09hZTY1MTRES1VLV2h5UW5lQXJFRGpGaTdNZGI1eUl4UXZaWFdBWl9mQ2FGQnM1Nll6UDdRaTVyRVdUTUFOcks1c3ZsUGpud21Z?oc=5"
+},
+{
+"name": "Al Jazeera",
+"lean": "mainstream",
+"url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss"
+}
+]
+},
+{
+"id": "national-rfk-jr-has-no-plan-to-run-for-us-president-in-20",
+"section": "national",
+"topics": [
+"politics"
+],
+"date": "Dec 20",
+"noRight": false,
+"headline": "RFK Jr. has no plan to run for US president in 2028, signals support for Vance, WSJ says",
+"summary": "Also reported as “Exclusive | RFK Jr. Is Lining Up Behind JD Vance for 2028” (Wall Street Journal).",
+"sources": [
+{
+"name": "Wall Street Journal (subscription)",
+"lean": "right",
+"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOb2FrRXF1UGxCRkhsaE5RUi1SRVZZUVg3SldTV0libzdxVndmQmI5N2hyQmZtQ20wSzhMMjVfdVk1WDF0TDFMck4wQlk0YUVHVHF4dnNSQUVXMHFQdC1LWldpZnhmbEJlRTJ4TFNYbURqcGk3TWJsdzQ0N2NVb0xRTUdPemhKUE4yaVE?oc=5"
+},
+{
+"name": "Reuters",
+"lean": "wire",
+"url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYzN3MWF3WVZaVmY3TFhBVzM2UmRXM29Uak01czhJSnpSdFZoajJvajk1UEg1MlpPS3ZoeUZrX0JQRUFyWWtSa0l5NkN1cjN4b01hdkx2Z00zUGgxUnEwUEN6UDAxWC1vWVNQV2RyV3VKMmh4eXdhSUZpNUlPYWxsQ1QxbXRZWFdaTEhzNzBXNFFPTldYNVRPRUtLYWNSZWVSQ1M4N1M5X3lXNkw5M2hwaUcya0N5cjQ?oc=5"
+}
+]
+},
+{
+"id": "national-newsom-doesn-t-understand-politics-and-hasn-t-im",
+"section": "national",
+"topics": [
+"politics"
+],
+"date": "Dec 20",
+"noRight": false,
+"headline": "Newsom ‘doesn’t understand’ politics and hasn’t impressed voters nationwide, Dingell says",
+"summary": "Rep. Debbie Dingell (D-MI) signaled coolness toward a potential Gov. Gavin Newsom (D-CA) presidential run days after he clashed with fellow Californian Rep. Ro Khanna (D-CA). (Washington Examiner)",
+"sources": [
+{
+"name": "Washington Examiner",
+"lean": "right",
+"url": "https://www.washingtonexaminer.com/news/campaigns/presidential/4841013/newsom-doesnt-understand-politics-hasnt-impressed-voters-dingell/"
+},
+{
+"name": "The Hill",
+"lean": "mainstream",
+"url": "https://thehill.com/homenews/house/6293756-debbie-dingell-criticizes-gavin-newsom-presidential-run/"
+}
+]
+},
+{
+"id": "national-boxship-rescues-three-survivors-after-latest-u-s",
+"section": "national",
+"topics": [
+"health"
+],
+"date": "Dec 20",
+"noRight": false,
+"headline": "Boxship Rescues Three Survivors After Latest U.S. Drug Boat Strike",
+"summary": "Also reported as “Three People Survive US Strike On Suspected Drug-Smuggling Boat” (gCaptain).",
+"sources": [
+{
+"name": "Wall Street Journal (subscription)",
+"lean": "right",
+"url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOXJwV1IwRFdZSEI2SlBKVE5MTmlsa1lLNHJrNjZHYnNGTEREOHV2TEZKQ3luMjAxcWsycjc5NXN5dGtPcmVEanR6cC1Da2xSb3EzZUFNTTVnZWJQa1R0YUloT2hEaTAyNDRsOHBmTzVjRDUzY2ZNWkdCQWV1aGpud3NSc252VFF6MmM3YUgydmdESXBTeTVIV3hnR1VBVmNqREN3T3ZDbTlmb1AwTnYw?oc=5"
+},
+{
+"name": "The Maritime Executive",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOamxlSUVKVHVyeFRoeFZGZ2diNUlsREtEeFN0QUtyWGtvSmttdUZKbm9rN2hDbjJiNVA2MFFWbEZ5RTlhYXNtZ2c3eEQ4MFQ2bV92UXQzRDJyWnNjTEhlTWhxVmE5NlUzY1BoaUNnRHdlQ0FTeHdCZ1h4X2RsQjdEeEJHRThJY0RhXzRqbkVIc2U3VUJBT25QNDlrTldqMFF0dW0ybDFSVQ?oc=5"
+},
+{
+"name": "gCaptain",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOGZ1MXRZZUFWaXVnNklvN2VOdTRRalNMVjlCTzM3aXhHNjZQSHhOVExhdm51eHNjM0pTYkk4ZmNseDUtTU42SkpCRDljUHdWLXFSYkp2MlZIVTJYaGIzdzlNZUlVRDF0N2RycEpXZWwtalJ1ejFnRXF2Y0lhQV9kTGRfOVVGX244TnN1QUFR?oc=5"
+}
+]
+},
+{
+"id": "national-us-strikes-alleged-drug-smuggling-vessel-three-s",
+"section": "national",
+"topics": [
+"defense",
+"health"
+],
+"date": "Dec 20",
+"noRight": true,
+"headline": "US strikes alleged drug-smuggling vessel, three survive",
+"summary": "Also reported as “3 people survive U.S. military strike on alleged drug-smuggling vessel in eastern Pacific” (NBC News).",
+"sources": [
+{
+"name": "Taipei Times",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE82YnBJUUxYSmdfWUFGd0ZKVmFFd0VjOWRlbmhwQm1hME52NENTWWpIME1Ed0xDTlBST1lWaUE4bFdBZU5EUHhHUkc0VEV3TmpjT3lIRnlDckozSllBNEpKeFNRYTVLckQtSmlNUmVfUHQ5MEVwWlJpNw?oc=5"
+},
+{
+"name": "NBC News",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNWw0V0JldlprSmM2QzJWUUJsMzRib0k0cHhYQjZBdkpJVG1kN1hmWml3Mk56ZXNpMUZUYzNDRGhrWEhOMy1STl9ZNzRXc3Z3YVhTcmpUVFFLY0tjUzgyY2hRZzFwcU5pOF9RZW5ZYy1KNTVTRllKMXgzMTJxOHhrRmJhOWlpVWlubHJCbm9BV0pha3lOT0puUTFOamtvQWF3TnBFZ0RmblNoUnhuNlN0QWZ1RQ?oc=5"
+}
+]
+},
+{
+"id": "national-stock-market-news-dec-17-2026-nasdaq-exits-corre",
+"section": "national",
+"topics": [
+"business"
+],
+"date": "Dec 20",
+"noRight": true,
+"headline": "Stock Market News Dec. 17, 2026: Nasdaq exits correction territory, Dow and S&P 500 climb as stocks stage best 3-day rally since April 2025",
+"summary": "Also reported as “Stock Futures Drift Higher After Best Market Rally Since April 2025” (Barron's).",
+"sources": [
+{
+"name": "MarketWatch",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTGRMYkdVQnF4S1VfNTNFUy1jcWhONWdsNE83anJrY3Z0Q0hMTEMzcGhHbExuS0pjVkplWGlUdWlONUV5OEp3VTFFcDJ0Mk1kU0o4TW5Ha0lteTRkT0xpX0hyc1BuQmN4UG5heHkwODZiY0JkVjg1LU4tSnZIeVQ3XzUzeXZMOUVVYWZjdzRfeVd2dHl3OHZCT1BRb0U1TmRPX2wyMUU3dUE0YjRvTU1ZTm5uWF9aQ2NmbHhyZU1n?oc=5"
+},
+{
+"name": "Barron's (subscription)",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9IVjZyemEzZi03U3NkbnE4WUZMQlA5Ym5LLWVlV3ZKMWVPRS0xM1hpblhGREljbmZ1N2ktR0l4QktMS09pejFBcXFqR3JuX3ZCcUg3dWc2LTZLTmZxOGJ1RENYaXF4WEZsbGZEalRTV2VkZ0xyRjVwQ0pR?oc=5"
+}
+]
+},
+{
+"id": "national-second-google-engineer-resigns-publicly-amid-ai",
+"section": "national",
+"topics": [
+"tech"
+],
+"date": "Dec 20",
+"noRight": false,
+"headline": "Second Google engineer resigns publicly amid AI concerns",
+"summary": "Also reported as “Google engineer second in days to resign with dire warning about the dangers of AI” (New York Post).",
+"sources": [
+{
+"name": "New York Post",
+"lean": "right",
+"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQUxULTdsRTd1Q2NpZHhFWmVEU2E3QTJ2LXgzNUZWVEhGZlJJVXRReEtaZmFBZ3RraGR5OWJBbFREcnNXMXBGS3R3RU5kT1JhekFmOUw3TGV0eW5kdDE3TW1yaWFydGRDdEpTRHpOTld5aUI2WU9aS0ZUei1uR0xhaGRQVzlmd2FFRVVhVzFjV1BMZw?oc=5"
+},
+{
+"name": "Associated Press",
+"lean": "wire",
+"url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy?oc=5"
+},
+{
+"name": "Taipei Times",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zZEN4MzVmZ21ZcDlVN2JLR3ZwMHpXdnVWWGl3UW5JTFFMbERFeERmc2NmUU0zRUJlWUMyWEJnaExnVHJmUDdaMG13T3hPX09VODVvWGtrS0hIYzN6MDlPeUNuZlBzMkJDRnZVZURxd296cjJSQ1E?oc=5"
+}
+]
+},
+{
+"id": "national-senate-declines-to-vote-on-trump-nominee-who-sti",
+"section": "national",
+"topics": [
+"politics"
+],
+"date": "Dec 20",
+"noRight": true,
+"headline": "Senate declines to vote on Trump nominee who stirred controversy over pregnancy rights",
+"summary": "The candidate stirred controversy by refusing to say whether it is illegal to fire a woman for getting pregnant. (WLWT)",
+"sources": [
+{
+"name": "WLWT",
+"lean": "mainstream",
+"url": "https://www.wlwt.com/article/senate-declines-vote-matt-zandi-pregnancy-rights/74753406"
+},
+{
+"name": "New York Times (subscription)",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HbFp0a3lsTXBLQW1Va0RXNGxxbDUwU2J5UGpKYzR3Nkt4Rks1ZVo2Q1otTklndXFveVYwQXBITkZZUFM3RlRpd1dNYldMVXFyeHBjd3JhVDJ6SHZLamFKYjJSZGlPZnAyRG92Y3FpNktUQVJPai1fM0xYWWYtZ2c?oc=5"
+}
+]
+},
+{
+"id": "national-hundreds-gather-at-southwest-virginia-veterans-c",
+"section": "national",
+"topics": [
+"defense"
+],
+"date": "Dec 20",
+"noRight": true,
+"headline": "Hundreds Gather at Southwest Virginia Veterans Cemetery for National Wreaths Across America Day",
+"summary": "Also reported as “Volunteers honor veterans during Wreaths Across America” (Spectrum News 1 Ohio).",
+"sources": [
+{
+"name": "Spectrum News 1 Ohio",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTktGNzUxR1F6UlRCMFhlWE0xWWRHNlUzSTlJY1hLanRkNXRNYTd4LUlObzFuTzA5Qi1SZHdORW5HX2diMTc4N0FoUmlaQ2VuUzF6VGs5NTBySl9TaTNQSlRtMTE0TGJxTkZSWHNCSzc0WGJBTXlqdXFoWGtnbkUyT1lqTE1IUQ?oc=5"
+},
+{
+"name": "WTVG",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY2lZbmo4ZGMzU05YZDVYQVJJQWk0MUVRTmVmS2U3SmUwWjZ6UVhLX2hCYXVDWUNkelZlMFF6SXZkNzBsa1FTd2xrNFl1cHRZa212bzB6UEx3M2I2VExiNFRZQUxDVVdTeHZKTXZBcFdfTkpONGl6Z0dTOVktNmJ4Unp4TVN5ZU1fZGRpMEdQRkFTZWVvODF4c1ZzejBTUVRadXQ4ZmdrN3VNZ0xnMFd0a0w5aFVDX2pfQ0ZrUHU5VVN4b2k3TWNV?oc=5"
+}
+]
+},
+{
+"id": "national-elon-musk-joins-trump-s-former-ai-czar-in-slammi",
+"section": "national",
+"topics": [
+"politics",
+"tech"
+],
+"date": "Dec 20",
+"noRight": true,
+"headline": "Elon Musk joins Trump's former AI czar in slamming Warren Buffett's will. His wife and kids got 0.1% of his $160B riches",
+"summary": "Also reported as “Why Warren Buffett's will irked Elon Musk and caused an online uproar” (Business Insider).",
+"sources": [
+{
+"name": "Yahoo Finance",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcXpIWHhVWHRRa0xmcjVHb2ZNdzFqSVp6S0UzbUtnUVNTUjBLeTM5SDRPeEZVR29NaW1EZUZWZ2ExS2JiZ1Z0VFkwSGI4OTh0YlhGamFvTVNPanVaSFg1Y0tmRjVBWlB0RmpwQ0N5cHd1SnNJT0FRWThfNlNMUmZtcENwT2hLN25MdVRiVlppTjV2R1dWV0ZYYw?oc=5"
+},
+{
+"name": "Business Insider",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNamtrLTVPSlB5ZHptM29iZDBFcUllS2dVV011ZzJPTmt3R21CTUlsLU9uSHliTFhNZlh3bGU0alJmVjE0Vk9lWGZuWVFsenp5Y2t6dUZFQ1VvS1d0Nm5BbnRyWkN4bDQxR1BFX05GRXNROF96SGdQdnpJSUoxM2tSUzRUazNuM3E1RWpsRlJIUGFVWjRmVWRia2pCeE9oNUR4UURPdjR1OGR3QVIzbDBOWjB0TQ?oc=5"
+}
+]
+},
+{
+"id": "national-haley-stevens-says-she-would-consider-working-fo",
+"section": "national",
+"topics": [
+"politics"
+],
+"date": "Dec 20",
+"noRight": true,
+"headline": "Haley Stevens says she would consider working for Trump despite being a Democrat",
+"summary": "Also reported as “Haley Stevens says she’d consider White House role despite being a Democrat” (NewsNation).",
+"sources": [
+{
+"name": "The Guardian",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOd0hzSVZDcTh6M0ZDZjhYWWo0eE5jVGNLOXgyRnZSRDY1QWJhQXlKSlY3SEMtbklQTEZsWFRfZzc0bGE4eE9iQ1hFaTdKckFqbmJzNkQ0cl9yVVFVSFlYLWpMNGxHQUtlOFVtdlRSZkJCNXV1TXhoV21oRk1JekZfbnZTVGI5OG9ldGRMM1hGNlVlZ2JhMnNlVDYxSUU?oc=5"
+},
+{
+"name": "NewsNation",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc3lTZHR6TEd6Z2ttNDZPbFhzWmRTdnFZTVBLUG1JMFRoV0Rubk9TOEZjMEVySWNMNFhSVXJHWTZkNXF5OTQ0NDdTemZ3RjJxd3l0OGo3MmlUN0Q5Z1d3bjJFNW1JYkxta2dZOUVtMm1EdGdlM29CeGhSNm44R1c4eNIBhgFBVV95cUxPSzE5SkNuaUFIUHFnZnVxOWxNdlBrTERMa0dUVUE4Z1ZSR19qTjJJWkMtYktMOGg2VnpNX1duM3VCTmhnakRoSUZfeGNlRFBneUVHX2UyTC1lbjlFTzE2MktwU2tZcnFYSDFGXzg1RWJBYzJ2Q1prVjFfV0ZhXzBUMklfcF95dw?oc=5"
+}
+]
+},
+{
+"id": "national-the-136th-general-assembly-2025-26-has-been-one",
+"section": "national",
+"topics": [
+"politics"
+],
+"date": "Dec 20",
+"noRight": true,
+"headline": "The 136th General Assembly (2025-26) has been one sorry excuse for a state legislature",
+"summary": "Also reported as “Democrats react to the 136th General Assembly” (Spectrum News 1 Ohio).",
+"sources": [
+{
+"name": "Spectrum News 1 Ohio",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY0JxazVJMHZSeF9Jd3FPd1BhY2QxVm81SHRXdjdTdHRUaXljYXlTYWN4akF0VlhwX3NzRXZpREtzV2NMVGNwQWo4ZGNIM3pSM3QtYkZOWUlGX3ZmeWlnNjVIb1Ztb3laOGF6Sk1QUWJLS1hSZGFhZ3EwMzVxZEZQNUk2NlZ0QTk1SDNwUG1URU16bDMtZHcwSVNYSFdJemtrRDNEXzhB?oc=5"
+},
+{
+"name": "cleveland.com",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNa1J6SGtsbENnY01ob2dhTjhKb3ptQ1VacWRxRXdSc2JuaXBUSnBvZFNscjdqYnA1MnJWVFh6UmUzT2djSHNycUJkSHBNbDRLWTZINURjUGM3cGc0RjlaNmpxWlpaemI3RnJZa3lxTGg4YmpYb3ozN1FjUVRmN0cxWk1YdlNEa1RqaWk4TEI0R1BTN2JtWko0X05BWVBBWEZsNGZ6Qk8xZlI2RGJFQlBkRTZEeVJ2eWFIRktVODZpOGZNQ3h1VkFuN0tnbGNkYnZiTUM3QlEwUHkycHgtekd5aUw2RG1iWHc?oc=5"
+}
+]
+},
+{
+"id": "national-timoth-e-chalamet-drops-f-bomb-in-off-script-ran",
+"section": "national",
+"topics": [
+"tech"
+],
+"date": "Dec 20",
+"noRight": false,
+"headline": "Timothée Chalamet drops F-bomb in off-script rant as he pleads for AI regulation during ‘SNL’ sign-off",
+"summary": "Also reported as “Timothée Chalamet drops F-bomb in plea for AI guardrails during SNL closing monologue” (CBC).",
+"sources": [
+{
+"name": "New York Post",
+"lean": "right",
+"url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbTlGdkhmeGlwVHB2V3JZc2xueHFWbkRRdFJ4Z0lHZ1JfWDNNSC1LTGlWVjY3X050NEZJc0E2SzR2UW42ekx2LVBWbG5mM1BQb2pxaFJ3dTJZRFRnc3VmbV9rdERWNk9VajYxR2w3b3VteHI1Vlo3LUFWeEVUWlJjX0J2MHNOUDhuTGFoMmZrZkprY0taTUJiSE5uTnZjYjZtcUVwQlpMNnEyYjdfcHVfTklhS1dsb3ZxeGQwRTVvbDZ6M05aczZCZzVybzFwQQ?oc=5"
+},
+{
+"name": "CBC",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQVE4eC1ZLUJWRllMUnNucndteEVVazBxQWNtR2doM0RpSHM3ZUR5eG0tZDJZdHdBYmpLYTllZmZXMm9aWktUczlzLXFsM1ZiOFM4bXJZVERFSDRDLTRqYWgxZjVUeVFtcGItNGFNR2ZkeG5ka1lzeWY0S0l2TUNrTmdWYXNiNTJ3eUlGS1ZlMXNkS3R3OGc?oc=5"
+}
+]
+},
+{
+"id": "continental-local-governments-in-upstate-new-york-sue-trump",
+"section": "continental",
+"topics": [
+"politics",
+"courts",
+"world"
+],
+"date": "Dec 20",
+"noRight": false,
+"headline": "Local governments in Upstate New York sue Trump over Lake Ontario name change",
+"summary": "The City of Rochester and Monroe County in Upstate New York sued U.S. President Donald Trump on Friday over his decision to change the name of Lake Ontario to Lake America, alleging the move has harmed the region financially and is a sign of \"blatant… (CBC)",
+"sources": [
+{
+"name": "Fox News",
+"lean": "right",
+"url": "https://www.foxnews.com/politics/trump-faces-new-lawsuit-renaming-lake-ontario-lake-america"
+},
+{
+"name": "Associated Press",
+"lean": "wire",
+"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ0puMG5WWlp3SkZLeGYtakhENEFRUnNpVGpwdEVtRjRmSjNFZjRwM0JmRzlMNzVxS01HUzlYRUQzYVZCYzlPUEw2VjE4WmZiTm05ZlAyRUgzSmd3Vm5qZjZNZzFmWm13YlM5MDVwNXpXVGlTSEdxeWtvSUN1WmtTZzFhd0trcExNZ0QwbElldW8xalJSMlMwNnFB?oc=5"
+},
+{
+"name": "cleveland.com",
+"lean": "mainstream",
+"url": "https://www.cleveland.com/native-american-news/2026/12/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario.html"
+},
+{
+"name": "Al Jazeera",
+"lean": "mainstream",
+"url": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss"
+},
+{
+"name": "CBC",
+"lean": "mainstream",
+"url": "https://www.cbc.ca/news/world/rochester-monroe-county-sue-trump-lake-ontario-9.7469589?cmp=rss"
+},
+{
+"name": "The Guardian",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSnh6WTI4V1N3c1Z3U1RnZ2tBZGc2MFNJRmFKVGVsQVRqYVhVNzhpaXFWZl9JVW4wU1ZXb2J2M1k1WF90MFBJWHdDUlRsVGNVR1BCSUhvS1piYmI4MEdNaTUwQ1AxMDBHelMxT2w1MlVZbkZRc1BPYW56THEtWmd2bnlWY0x1NkkxME0teV9NOUl4UTRIaVBnX08wbGI1R2hNUVZueXVPVQ?oc=5"
+},
+{
+"name": "New York Times (subscription)",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObXJTM21VVXEtMFdSdTNSS1BqcWxGamdiUzNEWXlQc3hmb0xFVWdBTjdJeU9udDJCQU4yd2w3MDRyN1VQZlFwZkxNeE10MXhIdmx3X0loQk40bld6d2E0a2FjWHNxZ2JDMUxfOXQwSnVFNWU1NlR4NjYtQnJTYngzbmM5U1FQeWp2UnY4SGJB?oc=5"
+}
+]
+},
+{
+"id": "hemisphere-incoming-senate-armed-services-chair-says-trump",
+"section": "hemisphere",
+"topics": [
+"politics",
+"defense",
+"world"
+],
+"date": "Dec 20",
+"noRight": true,
+"headline": "Incoming Senate Armed Services chair says Trump must consult Congress before any military action in Cuba",
+"summary": "Also reported as “Incoming House Armed Services Chair: Trump, Hegseth aim to ‘dominate the world’ with military” (MS NOW).",
+"sources": [
+{
+"name": "MS NOW",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSEdTd0QwOVNaWGFtd0RDdTF4cVhlT2MyMUNScGFvenU2TVBtRnZKQS0ybl9sWjhaR1dCZVViTmJOM0VUWVp0VkRDLUtJeFoxTm5ucmVZUlRIMlF2ZGZzZmgzMENEa3RFd2wwSVBMakF4T2YtRk10bmF4MHRwRms4Ym5aTElBVVdTRGlLZi14X1B0VXE4bmNLWTRtVkMwMkY3UHZkZ0xDakpYRWdmNFcyckhsSU5xZ3NTcG44c3YyMVBFUGhCcjhrUWxLMllYYXZVa1Y0V0E1SlZHc00?oc=5"
+},
+{
+"name": "CNN",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMFVqTDBkNC1KdUh0alhKWGRybm9KUk0wX0stRHRJNTJmWmNaUzJxNmNjSWFjS3doUG1pWXdSWWZXOERoZklUSEpkZkdZWXZnT3NPa3JFMDYtcnhPX0puZHJZRWVHZkFLdkFWZU1tcm81R3V6VW4waG82U1JCZDhlc1VBSnM?oc=5"
+}
+]
+},
+{
+"id": "hemisphere-humanitarian-disaster-jack-reed-warns-trump-agai",
+"section": "hemisphere",
+"topics": [
+"politics",
+"defense",
+"world"
+],
+"date": "Dec 20",
+"noRight": true,
+"headline": "'Humanitarian Disaster!’ Jack Reed Warns Trump Against Military Intervention In Cuba",
+"summary": "Also reported as “'Humanitarian Disaster': US Senator Jack Reed Warns Trump Against Cuba Military Intervention” (NDTV).",
+"sources": [
+{
+"name": "The Times of India",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPajBNaHpUSUNQdUxoUzVhTWFrd1B4d1NmU0swdndmWkpCbE5nbDA4cklXRlpBUzNVYkJDM2FSVGk5bGR1T2Rrcm44eG1fSkVhc0IyT1k4Nl81M09rRGdhM3M0ejlTZnA5TVpzSy1VWU5VLWd3bnloYTBweGF4dFBDbkotakpuZWoyT2RQcm8yc0VkVVEyTHMzd3ljcXpZdE1KdS1kNTdrNVhUYjZQX2Rvd0s0MFYxSW5IWEtHbjBOQjVtejJDLVZwdC1ndDRGSzNLRDBrR1ZaS2NZS3NkMWlfRzNoZkx0MUtWcUlNOUxWNlJOdzNz0gH6AUFVX3lxTE9UNUhTeUVqcEhYVUdyRHdZOUtBWDQyOXZHUEp4OUJkM3RxbUhPUS1vemVmazQ2MTgwa3pEQjdzQ1RRWkpqaVZzcFFfUWRPVlZ6bVhHZkl2ajliVndXZ19YNTVrbDBjbmd2SE5LWWpCTEdDT2ZSMHhRLUtXX0NvWHgwSWxaNWlDV3htN2RTV3VnN0JZdkVOenVCVXluRUpqTVM3U3BUeGZzS3JkZklnVnF3Q3UxdkFRVW01YzVtMnNKVjhhYXktLUdieks3bmhKQVZFVDlGOEI0Z1N1NEEzNjRuOXdqbTN2NXhXcC1SSy1McDRNc0FBR2g1V0E?oc=5"
+},
+{
+"name": "Al Arabiya",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTzVrQlhFcWdPaFJnYnZUbGxfbm55ZDFBVUNCWnJ1ZGs5MlhHUHg2LXVIdFY1cmtPUDdqQWI4M2haaTJCd2hhaHpHMUFVSU1jVjU2MmhYYVZyeU1ESU1peFBGVEg4RFhPYU1Bd1pUbjJhZER5b21VVk9xVEpXUEZrN0Nnd1VMdkVUQjV1WW9VSF9XenJjZkI3VWc1c3JJUnM2UE4yNXlnU3E3OVpQUDUwYzFNYXdGYmZvTHZWUmZqT3pUdkxfMndj0gHMAUFVX3lxTE5CekR4OWFjZ1FKTTgzZUQyTVhlUllSb0dXN0NZUkZtVWd2MHdZQXItcUpiQXJnUmhYT0xMYjdnWVpZWW5pT0ZZbEM1cjBkWXNrcXlfTzB1aFp4a01KY3ZqWkN5bDJLTHlpZHZfRloxaWVVcm56MVFQS1IwdEs4aGszZUhaa3BwN1VrdG5TR1pwZ19jRWk4WENmbzEzQlBfVVVUSm9WZ3pGcXVBREZwbTJDSVBLU2ZzM09mT3QteS05X0hlRU1aMnJvbk5Fcg?oc=5"
+},
+{
+"name": "NDTV",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdm9QVm1YM1haOEhrSmdmM2FyU1RWcDVuYmJoSjFkQzBQQk04X1NEeldLTVEyNk5lUUtuSEcxb3ZFcXQ5NFA1SU5RU1ExRkwxNmo3YXRlQmZzelNwdUVLS3VhZlczMFRnTExyanBwZk1qSlZaZmdrUzBMWDdDTmZSVWpLbGVQVkJtekM0N2ktS1VkQTBxWEhpWGpDUFU5QklDbEt5YWdBaWtQMjRrSHBMN29WTjBoYXh3RTBEbm1hNExlQQ?oc=5"
+},
+{
+"name": "CBS News",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOc08tXzVZM0NPNE13SkJjYTZlWnMzdEVpSXN5N2xwT3ZZeVI3MUJ1Z0pyS3dQSWFpSF9DQVFIZE51YlNnQWRPZjRuaGlPcVRPQ2ZyVk5obEs5Z0lsWEhEdmFoT0Z2RXkwZHdPUGplb0tuU2tXVVN6NXBqcnMtXzZ2Xy1FVXlkSnBWaVdCUWxYMnFNS2M?oc=5"
+}
+]
+},
+{
+"id": "hemisphere-rubio-calls-cuba-a-failed-state-says-trump-admin",
+"section": "hemisphere",
+"topics": [
+"politics",
+"world"
+],
+"date": "Dec 20",
+"noRight": false,
+"headline": "Rubio calls Cuba a 'failed state,' says Trump administration will push to 'accelerate' change",
+"summary": "Also reported as “Rubio brands Cuba a failed state, says U.S. will accelerate change” (Washington Post).",
+"sources": [
+{
+"name": "Fox News",
+"lean": "right",
+"url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaWk4cGZvVi11T2RtSk1fQWFpM0tGYmVULXh3SloybGRRcHNXQWc3MWRuWXdtQnlUZm5TMjNqM09ON1JPcl9qWlBsTE1jeTFZQWJqdU5WV21fNHJ6U0tiVmFWY2N6UEdBMGV2aUwxNXdiMDljNk9aektCUWttOFlkbWFEM3ZGa3NNX010WG12bEpZQ0FaOVFWRy1mdjI5dnhoLVpJSVItbDBnM1Ff0gGyAUFVX3lxTE1OSmwtc3UwM3l6UHJUSHdaenJVR1NGT3N0M1ZUVlVfVzNHXzc5QnY4NExTYi10RS1JYm5UeFY3WW5PNEwxSXZtNVhJbTRZUU5aTmVRd0t0eTZnOGlBM1JxaWRUd1BKMmZQZGFWNElRVlcxYktBVVF3TlZRbV9feTBJc2t2d1RVdVdqMlAwQVR3X0xKVUhHWGNJM1dTalNwNmZQRDFXQWRyUWlZbVFkVUNjNlE?oc=5"
+},
+{
+"name": "Washington Post (subscription)",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbUtIdXlQRVpOS1o3ZzRxR25GckFYb3NHNmIzTDl2QzJIcXhEYkpxbkZnVmFMdWJVLWlEZ0FfM21XY21ZbHpnb2hrMXNSQXF4cUo3dS1tcFBITTVXYWM2YXBYMFRXazU0LWdZTTFnZE5CZEZBWDlmSl9tVmpMSU85cnlwQ1FsMkxXSV9vWkdGRXZ2aVZ1V29JUVZkUmo0WFlKUFYzcmh6UXo1bVN3WkR2RFllZw?oc=5"
+}
+]
+},
+{
+"id": "hemisphere-lula-names-close-adviser-audo-faleiro-as-brazil",
+"section": "hemisphere",
+"topics": [
+"politics",
+"world"
+],
+"date": "Dec 20",
+"noRight": true,
+"headline": "Lula names close adviser Audo Faleiro as Brazil’s next foreign minister",
+"summary": "Re-elected Brazilian president appoints three other cabinet members, all of whom are current ministers. (Al Jazeera)",
+"sources": [
+{
+"name": "Reuters",
+"lean": "wire",
+"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQWlnckZYWmtVeWk1UVVDMjRLZWZrRzgzdnhFVkV2R2Q0dGxNNzFueVBwNkZVd3JXQTZSNkhVWkVJdldHYk1kMHdYcmVHVjZWWkZpTjZGalBycVNrVy1IWG9ZX1F2aHhMYVBUWjVPM0tTTndRVVBMT0xPZEtqNTNxMlVRLU5aSTg2d1g2aGtVRUNSRHlvcmxHXzdlbmZCd2x1WjFhdFRPOXg5bnM?oc=5"
+},
+{
+"name": "Al Jazeera",
+"lean": "mainstream",
+"url": "https://www.aljazeera.com/news/2026/12/20/lula-names-close-adviser-audo-faleiro-as-brazils-next-foreign-minister?traffic_source=rss"
+}
+]
+},
+{
+"id": "hemisphere-senate-rejects-confirmation-of-nate-morris-as-us",
+"section": "hemisphere",
+"topics": [
+"politics",
+"world"
+],
+"date": "Dec 20",
+"noRight": true,
+"headline": "Senate rejects confirmation of Nate Morris as US ambassador to Colombia",
+"summary": "Also reported as “Senate rejects Nate Morris as ambassador to Colombia; McConnell does not vote” (WLKY).",
+"sources": [
+{
+"name": "WLKY",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaUIxLURjdExkT2k5ZUVtRUI0cmtPT0xLdTE3SjJxUzNoazgyajduem96RUY1R2JBMHBIY2kxd04tN1NxdkVmOTNGZHJaRXpONFpmc0prSDFUVDU1Y3BUS3ZhMXRmSEdDbVRRYjE3eGZhTnNjNk5CSTJWOV9PeUVIdFFhUWFOcW1BR2hna0VTbjNzQjNVWmNEQ2tB?oc=5"
+},
+{
+"name": "Lexington Herald-Leader",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBfcmVPeXVsSUN3SEdzV0o4TUJHOV9MTjVJLWw4OTNNZW9pWUVlYkpXdzFHUnBESHJNcHhQdWlkb3A0bFRMZUZEUWg0Q3RpQkJfNUlkT0FRbWVIb3hYXzVSTHlaZF9QQ2JHWTFNMG0yNFFBWWpQ?oc=5"
+}
+]
+},
+{
+"id": "hemisphere-us-soldier-who-bet-400k-on-maduro-s-capture-foun",
+"section": "hemisphere",
+"topics": [
+"defense",
+"courts",
+"world"
+],
+"date": "Dec 19",
+"noRight": true,
+"headline": "US soldier who bet $400K on Maduro’s capture found guilty of wire fraud",
+"summary": "Also reported as “Soldier Who Bet on Maduro Is Guilty of Wire Fraud, but Acquitted of Most Charges” (New York Times).",
+"sources": [
+{
+"name": "The Hill",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVFRneC1aVEZDcFBDUzcyUzNHaXZhWXRDT0h5ZWtaUUZIM2g2Zy00RE83RE02d2xfQnc0Y3d2b2R0ZUN1aDMtdEhvTWxRM3NzMUtLSU9OaC1RS0x4T1RnZUtfXzA4QU5VSzJWcWUwYTVfVUQyTzBYSFFlNHBKQlBRa1EzeDVjQdIBiwFBVV95cUxOdnFtWDdkZ3lOdkpDbzJZeEl5LTVwNV80UTU1d1Y3M1UzSWR6dmt3MWVyRjVoSzJPRGc3SGowUG9mU2NkOVhHOXJRWFNsYllnUE9wQnlUYjNUVkVEUHpnT3J6b1pfWVhudVItRTZvRzh4a0lDcDhKUldvV1NKVnJ4dDhkLVRtZ3g4bWE0?oc=5"
+},
+{
+"name": "New York Times (subscription)",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbjQ4b21ja2pHbXhUZ0lweFZ3aGJMczZVY0pic2hGdUpmUm9wNUdYOGRWaW1HNmxVMU5PVHozZ3lWMlFYcUs2bnFjYTRHNWp6b1pldUtIY0M5enQ0UXBtSUhQNkIySzFVWlJtd0lCR3owSU1GVTJZR1JCNmkwbjVwVm5uM1lMRl9GUGNLdWJaRQ?oc=5"
+}
+]
+},
+{
+"id": "global-saudi-led-coalition-says-houthi-drone-struck-gas",
+"section": "global",
+"topics": [
+"defense",
+"world"
+],
+"date": "Dec 20",
+"noRight": true,
+"headline": "Saudi-led coalition says Houthi drone struck gas company in Red Sea city of Jeddah",
+"summary": "Also reported as “Houthi drone attack targets gas company in Saudi Arabia’s Jeddah, coalition says” (Al Arabiya).",
+"sources": [
+{
+"name": "Jerusalem Post",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1xeU9nUWFBc052VGxWaXlualZHOFRjSEJ1TmVwbzZtWWZhaTJNSGxGVlJjd190R1dXVDVwMDJjQlRLSUZHUEZxbWRpbzZiLWxvMTBuTHA3N1g0NlRt?oc=5"
+},
+{
+"name": "CNBC",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rMlRUNENkZ01YaXFCenUyWDMyeUp1d29Bdk80dkFuMGdtZVNBWlVRZTRZZUt5S0ExMFE1VGk2TXZGajhXVndkd2NuLVhmckZSRVRhQXlfYlVJdnJKY2N4ZFlUSE5aV3VaVzdIcU1RVkttQWNneHNIUNIBfkFVX3lxTE1HZGdtRzYwOW5CZVQxclpSbGM5aG9QNXNxQXNiOWZSNXp3cmRMVDY3WDFuc0o1Tkt4VVR6Z2hnZ3ZwaVdTT3k2WGNLUlhEc295b05ua0NMWmlNYTJsNjN4eHlJcDI1TjE3MUE0cHgwQ0RzRXJEM3R4blNfWFhMUQ?oc=5"
+},
+{
+"name": "The Defense Post",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZEtpVkZxZVA0M1pPeWdOZXJ2M1JBdVFhQVhod0VrekxxcnhETGdoVnV0eEVkS1cyS0NrSjZMaHZRVVZJQ3V1QTBVa3FTOUVqdDVKc3p3MWllWHkyVjJMNXBUcUtyT2xrU3A5VmpraVBNUzZoeHp1NDF0TlZPY2Y4d1JuTjJWWlpudUhveERaaUdpelZaU0JPczNPSHpJMmFuSlE?oc=5"
+},
+{
+"name": "Al Jazeera",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVnFmb2ZhSnljX3pESVoyZExXTTdlbUwwZWpseXJGM1FHS0lQa2RRUHJwRVFSaGFybG4wS25rT1BJQ0RiQXlzNWJsMk9kdFJLMzl3NnJ0bW1UZndDd1ZsT3ZlTnJkNW5QQV9GMHJBNlh2SGczc3FTc1JuckVwVTlETU92LUpEbzFzQWhQeUhyRkZTZGZHeGpNRXNtZDBvcG1ySnRfbkhjc9IBrAFBVV95cUxPa3FpZm8tdERfakdRbE1abFNpdG1TbjUybXJ4c205R1ItWkxMT3REVXR4Y29aSU5yeUd0YXBGYVd5eHpzem5PdHpVbWhXelhGcllqdmw3dk9GUEZXbmZBNEJwNERHZW85X2tYVEdPSHRYV1Awck1lbGZ2WkhwWnFLZXhuNkdkb3Buc3F3czVid25aYVl6T01VN3hhdUx2SmlMckpvaUZLVDZrTE9R?oc=5"
+},
+{
+"name": "NDTV",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPamE3cDdPVkZicS1LNHE5ZmdKSDNpUlBCLTVxcUFHUm82ZHM3eExsaXNXLVBDRXpySHRVWTFkRFFEczlRYlZOR1BKbm53TXcxWTJLYUVPaUxROVZLN0xCQVVLQlBCSktGNzRHUDhNR0hUQ3lNNUhiQjVob3g3cVBqV3RvSEFMTTc3SlI2a0xyYm5wLUJMTGNJYnpCcnB6WURNLVFWd2NaVWNEd3kzVTFpcFdPanlzd9IBvgFBVV95cUxNVUVOMHNiZ3psa1RkTVNjX09tTVJCVDlOZzlKR3hzYllLYldsaEVraks4SkRMUTl6ZWgyTTVNd0ZhRkxDbHpwNFRUMEVab29weFdZQ2lHNWdzTFdsV3huaXVnclc3WXBya282c0tyQWwzWVlNMV8wQkFLU1VUMjJDQjBmbjhjc3h5SVQ0ZlpSbmlsSU5nRGhDdGZvaGlaNHZMOEl3UFdXaEh2ZjRJU3NjYXpER0FVQmJLU1FZSURR?oc=5"
+},
+{
+"name": "Al Arabiya",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOR1hsdGpTY0Rrd2ZDWXZIMEd5S3JjRk5jVlkwRnAwemhmWS1qNERpb0htS0xYQmxzNFVWVTJKeXg1ZksyUUNPTkxoR1IyRUZoTmEwMXMwYjBod2RPQ0s0UG1uNUE4RlZoSG5fRGI4ajl3U2ktcFlWTWhkU2NIdER4UENmdUtUSnZIT1NfdFNmSFNTODk3TWljYnNGekRSMGJrbjBEeFB4MmpuclgyUi14SUR0ZndoSjJlMGNwMGhTZ01XM000alI5UUlKa3RDUnRkWE840gHYAUFVX3lxTE10Umt4Y251a3hqQXc1TWg5SWQ0NXY5bllNUjNiaFlUTjlURXp5LUFjTnR0Mmc3dHloYl9XajRWTGNVNVNqZWpmTWdzMUNYdHdBQkNqeGZjTWhLcVFnRHNjT2x5cFdfa1g2cXZNTkVYUlFyVndsNmpIdzJVTHBDUWdZRVV3WVBfeFJNSnVtcTF6Y3Qxa2dPSnZmQXBHUVBtS0tiUUprNzhLNThKcDlxaFdsVGYyTkpuUHlOWkJUTDI2cFdZSDVUNTR2M1hkZi1hVzdxQXZCRmFlOQ?oc=5"
+},
+{
+"name": "Iran International",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ibXk5NThrRWhGTnRzMHotVlEzNm1YLWxRNmw3ZVRWZS1uaGhiN185eUlfV2w0Q1ZSLTZ1aW9KTEhRdlg0MEx2bHZnSHdLb2JBVUE?oc=5"
+}
+]
+},
+{
+"id": "global-top-iranian-missile-scientist-killed-by-car-bomb",
+"section": "global",
+"topics": [
+"defense",
+"tech",
+"health",
+"courts",
+"world"
+],
+"date": "Dec 20",
+"noRight": false,
+"headline": "Top Iranian missile scientist killed by car bomb: Tehran state media",
+"summary": "\"If the enemy harms our scientists, the country's talented people and scientists will continue on their path with even greater determination,\" said Hossein Taieb, senior Iranian cleric and member of the Islamic Revolutionary Guard Corps. (New York Post)",
+"sources": [
+{
+"name": "New York Post",
+"lean": "right",
+"url": "https://nypost.com/2026/12/20/world-news/top-iranian-missile-scientist-killed-by-car-bomb-tehran-state-media/"
+},
+{
+"name": "CNN",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSWJ1YUZoSzJCZnBKdDM5SlA2U1dSbXB0V1N0ZnN3ei1TSkxzNFJQdkl6SXZFVGpjbGtBdzlTdV9ENzRpajZlVlNoX05iUnFZeTZvOEQtRDJxNGd3bTJqTTFidkgyRjZqRklkTnpOVTRBRl9xTzRwZ1k2OFR5UnE2Sy1nbw?oc=5"
+},
+{
+"name": "Jerusalem Post",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VRGZXN3J1S09aczdRUzNTUGlWWUxNMTItc2RpQ0NrQUdLdjlzUTVuQTU2R1RFRnQyb2NUWGhOckdZRVZqSmd5UGxVd2hZWUdObENoMFNReng2MzZBZE5iOTBMaUFQbllfMEE?oc=5"
+},
+{
+"name": "Al Jazeera",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOalM0OXNHMzNhQVoxRFNRaGttd19WUE9FYmpuTTBIdGxPb2VVZkJKREp6QTVlQ2pEZ2trTllXNWZBcEF4Q2xZaERRUEQ1UHJxWV9kWVNTRzZWWFVSbFdmbDlmT01TY2dOX2hhZ1RwUUZmSGI4dGcyTUdFQndpTjdUYVBsdnI5Yk9lbkJCZFJLWS0yTnBRcko4YXNVdnBKdTktbWfSAacBQVVfeXFMT1ZYNlFyLUxEdXhkTXVUVVIyendYUlU4NnBpN1NYY0preUJWVmloNkk0M0tzR1RuWjdrZlZFWlZQQ25LU2RpUExZTXBzRjJkeUdhZmFiRTR5N09WSEF1WGlnWnhpbHpHVnFxNlNyUWhIZlJwQVBRQ0FOcXA3YXhDbmJmM3pIZzBTTVl3VVlSOWtwVnZKYkVSVWhrRVVScmdPXy1VWEFvY3c?oc=5"
+},
+{
+"name": "Iran International",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzbF80WG1iWDZqS0ZRU0RvdGNSM2J6QlJtcWhWTUJmUTBWS3dPdVhiZWtaQlhuT01Oc1pZa1hSX2JIVi1Xcl8yWkIteXQxT2o1VkE?oc=5"
+},
+{
+"name": "Times of Israel",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSVJtLUVIZjFHWDNCYVc2UFl2RXlaNER4WmM3LUMyRHBGWnI1c1l4NlhRUnptc01UM1k2dU91SXJNc1c4NnZJMURmS01BLUJETkQ1bEx2YmZ2WnFHbEpXRnhRVFRhdUUyM1dmQkd2R3NsVHZra3RXck0zbURTXzZlcWJFcmpfQnJxNlBMZ1pnYXI5SDBESl9MQnBHdU5ubEdieUNGcENQMmgtSWhjUnFzTGVWeGPSAboBQVVfeXFMUG1tNUlycWZ6eEpIa25IcW9RV0pFMkVnOFI3bndWOFM1ejFjSXBLLTZFTEdPdUxOa2JDT1RKU3pUbFd2Q1FtZ2ZsWkkyX1NOaTJNVFByaWJGRlhBOEJ2c2pXdWpYbzZ2OUgtZmUwMU9HLW9feTdNMkV6QkF6ZERlV1YyN29QN05tNXNIQVBNWHU0TG5pN2g2OUNnaE9XeVBMYUNBbXlPd01XcTFvWGtHV28wUG9NT2Z1OEN3?oc=5"
+}
+]
+},
+{
+"id": "global-romanian-president-blames-russia-for-drone-attac",
+"section": "global",
+"topics": [
+"politics",
+"defense",
+"world"
+],
+"date": "Dec 20",
+"noRight": true,
+"headline": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+"summary": "Romanian President Nicusor Dan said Saturday that Russia was responsible for drone attacks on three commercial vessels in the Black Sea, as concerns grow that Moscow might seek escalation with Europe to undermine its support for Ukraine. (AFP)",
+"sources": [
+{
+"name": "AFP",
+"lean": "wire",
+"url": "https://www.france24.com/en/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea"
+},
+{
+"name": "Global News",
+"lean": "mainstream",
+"url": "https://globalnews.ca/news/12200408/romania-russia-drone-attacks-reaction/"
+},
+{
+"name": "Al Jazeera",
+"lean": "mainstream",
+"url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss"
+},
+{
+"name": "The Guardian",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa1otVVZfaHV2cVpHdjNlRm1OVHh4TGZMd1VPNDFBMDhVV2NsOEp6cUlsQTBTSGtOeUdCV1Q3MUk3eDdFaG1UQnF3NEM4X0M5S09HY1RYdlZWeWtianpJUkp1WHZOR1YxT1VlZUQ5ZW1BUHRLZ21lYzI5VUhSaGlGX1NKaXdKemxfd3UzWVl1Y0x2U0ZPUmtYR3JCbkc4STROOFJZdndic0oxQ25vX0RSNXpOZmw5emNFTkpjVVNfSlcyTDFZdVRiLUVNR2hGVGhQUGhMSV9CTQ?oc=5"
+}
+]
+},
+{
+"id": "global-iran-orders-one-day-government-shutdown-to-conse",
+"section": "global",
+"topics": [
+"politics",
+"defense",
+"energy",
+"world"
+],
+"date": "Dec 20",
+"noRight": false,
+"headline": "Iran orders one-day government shutdown to conserve fuel amid US blockade",
+"summary": "Iran will close its government offices nationwide on Tuesday as a U.S. naval blockade and natural gas shortages strain the country’s energy supply heading into winter. (Washington Examiner)",
+"sources": [
+{
+"name": "Washington Examiner",
+"lean": "right",
+"url": "https://www.washingtonexaminer.com/news/world/4840975/iran-government-shutdown-fuel-us-blockade/"
+},
+{
+"name": "CBS News",
+"lean": "mainstream",
+"url": "https://www.cbsnews.com/news/iran-government-shutdown-save-energy-us-sanctions/"
+},
+{
+"name": "Iran International",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9nc09HQ19iMG43dExiWjJCdnMtamVldzNFdUNOWHNXRVVac3c2al9iOF9BWVJ5X285RG5sMHRSbG5lZjIzS2tET2pyNmcxT3ZjbVE?oc=5"
+}
+]
+},
+{
+"id": "global-eisenkot-condemns-violent-protests-that-injured",
+"section": "global",
+"topics": [
+"courts",
+"world"
+],
+"date": "Dec 20",
+"noRight": false,
+"headline": "Eisenkot condemns violent protests that injured 43 police officers",
+"summary": "Israeli Prime Minister Gadi Eisenkot on Sunday condemned violence at mass protests against his government the night before, which left 43 police officers injured. (UPI)",
+"sources": [
+{
+"name": "Washington Examiner",
+"lean": "right",
+"url": "https://www.washingtonexaminer.com/news/world/4840980/israel-eisenkot-violent-netanyahu-protests/"
+},
+{
+"name": "New York Post",
+"lean": "right",
+"url": "https://nypost.com/2026/12/20/world-news/israel-pm-gadi-eisenkot-condemns-protests-by-netanyahu-supporters/"
+},
+{
+"name": "UPI",
+"lean": "wire",
+"url": "https://www.upi.com/Top_News/World-News/2026/12/20/palestine-protests/3001797792440/"
+},
+{
+"name": "Reuters",
+"lean": "wire",
+"url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5"
+},
+{
+"name": "The Guardian",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTHhZSHhpX1dXZGFUejM4MTkwbWlSNFZRM2pZLVdlQlBVMXJZbzR3Yy04Tnl0QThzY3hELXRIN1pvdHVKQzNnbVlPMGtDckNoUl9xSy1hNDlEYjdtMjlLSm52a0UtUDVxc0htdE5zMktXU2V0ZHdTTWRHdWt4STd1eEJ0TGtRUGczY2JKQlc0dWhsRlBpTzd4NzFEb084ZXJNUGtNbUJBNnZ3WUdneEdmQzF3Z0l2Yy0xMFE?oc=5"
+},
+{
+"name": "BBC",
+"lean": "mainstream",
+"url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+},
+{
+"name": "New York Times (subscription)",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQczRaS3lOTzNNUVFISHhaOXl3T2pPV3pDdENaZW9COTRvRGZMWHdqQUs3MU1wem8ydTd6TzF1a0tRVzRtN0ZFVm45Mjg1UXlJemg4a05Mc2twRUtrdTZISnhfcEZ5VjFWNFB4SzVUNjBqRTJDa2JPcGhSMVA4U21Fc1NkNEJGNkc4Tm01VU1taEdhaHNNNnFN?oc=5"
+}
+]
+},
+{
+"id": "global-ukraine-secures-3-15-billion-from-canada-for-202",
+"section": "global",
+"topics": [
+"business",
+"world"
+],
+"date": "Dec 20",
+"noRight": true,
+"headline": "Ukraine secures $3.15 billion from Canada for 2027 budget, Zelenskiy says",
+"summary": "Also reported as “Canada to provide $3.15 billion to help support Ukraine's 2027 budget, Zelensky says” (Kyiv Independent).",
+"sources": [
+{
+"name": "Reuters",
+"lean": "wire",
+"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPREdqeWlsRi1XbGVkQTIxMlpNSGM0eFV5ZU9BbTdTakJZVnVsa093RDlBSFZETkdJRnQtSWpPajhFMXlIa1ExeVVOVDZGaUUxQnItWV92ZVMwcjhYWXNqeXVRUG1jNE1HSUR2SDZSTHhEZ2FjV09neWhBWWh5ajVPeGZwcnh2ZkRBei1GUTVLbE1LcENHV0d2NGROMUNpWTlkTHYyRkE0VHE3SFA2ZElLLUNOZWF5Unha?oc=5"
+},
+{
+"name": "Kyiv Independent",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORFQzelJjV3FlLXRpbFVGdXNaQlItdmQ5YkF4ZmFhNmF0TEY1eXdpbUtqeWtlNjVENV9jeUFIbGczd0l6Q2o1eWU4SUU3LXZTZFRULVlwVHpaclpCTGx5TjBVa0l5TWsyMEJmTmUyN1JlbmE0cjRydXg0SG9JU2Y2UHVUQ0l0RFNJOENMLUxXYmtXQ2lHaWdSM2J1V2VvbEMydWlxTTlybGpnUWoyaGx3?oc=5"
+}
+]
+},
+{
+"id": "global-pope-welcomes-christmas-ceasefires-for-ukraine-u",
+"section": "global",
+"topics": [
+"faith",
+"world"
+],
+"date": "Dec 20",
+"noRight": true,
+"headline": "Pope welcomes Christmas ceasefires for Ukraine, urges 'just and lasting peace'",
+"summary": "Also reported as “Pope welcomes Russia-Ukraine Christmas truce and urges lasting peace” (Vatican News).",
+"sources": [
+{
+"name": "Reuters",
+"lean": "wire",
+"url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRVAtWUw5VmJ4SlBhdmVMMFVZTmxwX1gzdTZ3U0pSRHhpMVB0ekw2cndYOWlKUVRjMmdTZXVQRWRJUWtnV3AtNlhtajl5MmdHSlVrZVBYTHRkZl8wOXQtTHk4czEza3liU0tWamVBbnBLZnpTT0xOUVlRX3pCdmhEM3RpRTd0eGxFRjNCNVVDbm4tMUswZW5qZWJuNlZZZGJheUl5NEhMbnRXVjIyMU1UQzhjZXdLc3loUnc?oc=5"
+},
+{
+"name": "Vatican News",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeEF2OTV6X2FmdVJfdklXdnVMcGJXWkhsQUNKVC1NLVJNMmttSWk3VHVFQ1cydF9wLW9KSDdFOFpIVkxpcWVISS1rUWtXNE1lZ1dNanluWlhSRjVqdVNxeVUxUENtX3pKb3lmYlAyNUxJOXZxZEQxXzNKZ09ld1VkdmE2U1owSWxKSjF5WWlBSkJSX2drZUk3WndaYnQ3NE16YVA2czNxYjlRU1ozdE1ya010bFRBZ0Z1?oc=5"
+}
+]
+},
+{
+"id": "global-massie-suggests-2028-gop-nominee-must-condemn-ir",
+"section": "global",
+"topics": [
+"politics",
+"defense",
+"world"
+],
+"date": "Dec 20",
+"noRight": true,
+"headline": "Massie suggests 2028 GOP nominee must condemn Iran war to win",
+"summary": "Rep. Thomas Massie (R-Ky.), who has been a staunch opponent of the war in Iran, suggested Sunday that the 2028 Republican presidential nominee has to denounce the conflict in order to clinch the White House. (The Hill)",
+"sources": [
+{
+"name": "The Hill",
+"lean": "mainstream",
+"url": "https://thehill.com/homenews/campaign/6293606-thomas-massie-gop-nominee-condemn-iran-war/"
+},
+{
+"name": "NBC News",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSEVoNW9lOVRyUHU4eldrUTVWb051cFlKZVdoanU5eHhKTmtsc0t5eDhlY3hjcFhLQWJKQjh3dV9RNDAyX0pndzVjRExCRkhQbnlabHZmMC04MVJUdXZjT2lORVpLUXdzUGVwRzktRUtHMzRkdDlobnRhTklKM1hySnNoUURPSEZEWUVYMWRvZEN3Q2l2TUpXZ1JTYTZVbjM4Z2o5aGtwUnNfSEY0aTZfck9vS2FzcGpVRmF1RS1vc0V3UU04aVAxX2hQSzJuVEdZYTctM1UzdE4zMG4zS181bkJENA?oc=5"
+}
+]
+},
+{
+"id": "global-drone-strikes-kill-dozens-in-sudan-displacement",
+"section": "global",
+"topics": [
+"defense",
+"world"
+],
+"date": "Dec 20",
+"noRight": true,
+"headline": "Drone strikes kill dozens in Sudan displacement camp, UN says",
+"summary": "Drone strikes on a displacement camp near the Sudanese city of Nyala reportedly killed dozens of people, including several children, the United Nations said on Sunday. (AFP)",
+"sources": [
+{
+"name": "AFP",
+"lean": "wire",
+"url": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says"
+},
+{
+"name": "WKYC",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96OTY5bng1VnRaRlRiajdnYW8tLTRIUUVKNzdMdzFJR1NFVmtiQXl1eV9ZNm8tUlRQNWpvc0JNeDF1TDg4ZFBvby1YN1dnZk81aWNKQ2tVTEk1NjQ4bU9PTzJnalF0bmxyZkd4QQ?oc=5"
+},
+{
+"name": "Al Jazeera",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaTRnaDAwbUtsVUJHblRSdV9GQzZkY21tV2R6RnNtTkdTQXU0NlBBMDV5SzFJTk5pVXpTTUlCWUluSDU1aVdnaTMtOTIwWk5fX00yVGViRm04cXpDQ2tYaFRwLU9nWTY3alB4RzR5VFpBWDhvanJwZTZaYXlxLV9EN2gxZWFjN09velhBY1U4S1ZtVURDdGxSblBiOVJ6NHJVblHSAacBQVVfeXFMTlUwYVBpTWxPT2RyOGowN1oyalpCQVFVT3RfVG1tUFVyYVVpVjFISDlrVWZqZmVUbndxd3JKLTE5M0x0XzBzTU1TYUdTb0hfNElwb3JRRmk3bGFqaVA1Wndia1dxN3o2RFBhZFNfR3c1LWxXVGNVQ1dESERzMk5EQjBYYVJ3a2FiX2JLS3A5Mk92M1p1UGp3anBNNTBESE0tRmstNk55Ujg?oc=5"
+},
+{
+"name": "Arab News",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSUlhdk8tbmh3S2cxN2h6dU9EN0hrZGhOYVpiTG5uc2J6VVpmZEt3Sk9sSWhDM2RWMktwb0EtRU1GZGJoSWs2a1VVeU5BU1RBcy1LQlpkU3h5cE1JeU00M0pMWUI3ODhMTjduVC02N2VhbE5zR3V2TEYyNzJuYVRsTlBVekhodUFIYkxxUHl1ZjAzd2ZfWjROck14UkplbXZBTjk2LTN1dmVXQQ?oc=5"
+}
+]
+},
+{
+"id": "global-from-a-secret-location-in-kyiv-this-unit-targets",
+"section": "global",
+"topics": [
+"defense",
+"world"
+],
+"date": "Dec 20",
+"noRight": true,
+"headline": "From a secret location in Kyiv, this unit targets Russian drones before they hit Ukrainian cities",
+"summary": "CBC News was given access this month to a secretive command centre in Kyiv, Ukraine, where dozens of drone pilots scan the skies for Russian threats. (CBC)",
+"sources": [
+{
+"name": "CBC",
+"lean": "mainstream",
+"url": "https://www.cbc.ca/news/world/drones-kyiv-russia-9.7467151?cmp=rss"
+},
+{
+"name": "CBS News",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTkJmVzh5cFozbDB5eHdDcUpmRUtZYi1KVkp1NVdZOUtGeVdTaml3bjgyVm4wNUhkTnkxT0FydC15T0N5UG5ZVmx3V2tBeFF0NVU4Wi1mWVUzWS1nbGRFWTctbFhSSnJ0djktdmMxME5IcG1YN1M1dFRxamVQeVg0MUx4cmNNdnhIaGZxR1RjN0tkYWlVVkFQS1VtUUhaTHVBal9pbzFRWTd2YmMzSGdZ?oc=5"
+}
+]
+},
+{
+"id": "global-settlers-raid-northern-west-bank-village-torch-h",
+"section": "global",
+"topics": [
+"business",
+"defense",
+"world"
+],
+"date": "Dec 20",
+"noRight": true,
+"headline": "Settlers raid northern West Bank village, torch home; 5 Palestinian said injured",
+"summary": "Also reported as “Israelis torch Palestinian homes in retaliation for arson attack on West Bank outpost” (Ynetnews).",
+"sources": [
+{
+"name": "Times of Israel",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeW1RUHQtZmFOVHlIUkJONTVQU2pEMEhLUGVqemdiME5Td2k4NTBRRTY3emgyUElnZG1naFRJLU9qS1hRMTBTRUlCRHZWU3ZTby1qZjN4RTJVOVV4aHFiSHJmYjNCRmRKWnBtQ05GZWdNcTBISzFpcWtZVmVER1laMGN4aXcxTFlMclJCMmc2S0ZEQU9NZjA3cmQ3VjJWNDVKT2RtQ1NCX2I4aGhmM0HSAbMBQVVfeXFMT081NG8wUkJVU3NESUtNeGFwMEJYd3ludFd1YUJPSzdpei1JSnVGVDZqWXo4bkN5R2ZmYVpHY2E2NWZ0Ni1KcEZfZ0RTZWd3aE5VdGNseGRybEhrckQwTmtjdV85Z3RLX0o4MGN4Wi1kVDVwVjJiaHluZnJ3azlxXzhkeGJjV3UyRnAtaENlVnlWLTNmdWRZNENjV2VobFV6RndxWnJfcHNZNmhpV19xWkw5bUk?oc=5"
+},
+{
+"name": "Ynetnews",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFByaTFQeHdEeVRjZEY2NTkwcV9WSllvdUZPRXFxYVp5T1RSQzItM2l4X1hmdzZUTmwxcDZnTTVLRlB3d1F2RkxJdlZwX1dYUnpYS3Q4bG1xQQ?oc=5"
+},
+{
+"name": "Jerusalem Post",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tT1dsODV4dzRyTktfemJLYXBrbVYyUUxxbUdkVW9xYklIcHcwMEhkVXVvbmx0Qml2bUN4U05wLUwtdmxqazhpYll0Rm1tbHFRdU82eDlaeXNLWVJW?oc=5"
+}
+]
+},
+{
+"id": "global-a-baby-dies-of-hypothermia-in-gaza-and-other-mid",
+"section": "global",
+"topics": [
+"faith",
+"health",
+"world"
+],
+"date": "Dec 20",
+"noRight": true,
+"headline": "A baby dies of hypothermia in Gaza, and other Mideast news",
+"summary": "Also reported as “Fourth baby dies from severe cold in Gaza” (Al Jazeera).",
+"sources": [
+{
+"name": "Associated Press",
+"lean": "wire",
+"url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQX1Nqb3VfOUw2YWppSS1mZ0l3aHZLNzdyZjRTRTZmSFV2UG8zTGZ3eHVhaFBNb2p0aVNZVjZqbWpBMXZtRGVObGxKNjkyV0gtUHE1cXR4cGp0TE1uMENjaTVQazh0RUk3emJOcDFRbGZlQmJaSU5ucTJmWVZ3Z3FHN21NNU5mTkxrdkE3Zl8teEM5WUtiWlI4QWJtWUIzdW5RWklJSXNKUE0wek5fLTJPODdMMnhHUzhsU3NiX0V0WmIxNzJv?oc=5"
+},
+{
+"name": "Al Jazeera",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOFBVLUVTbTB6a0NxdnVXTDR5SXBRMDF5N0gwbl9uZDd4Z2I1MnFROHFOblVLZVd6QVhUVTRrVDNJeC1xU1lxdDhvaG1sVGR3TDdsbzdIVkpQVUhucjRNWjVfT19iR3hIdHpnYWQtVEstWjkza0x3eC1nVDV2eXUwdjF0SzFBcm9RdjVfTDlR0gGTAUFVX3lxTE9tVXUtM0tUQkI1Y01DRGVjdWdLNDd1Zm1nc2ExbGhjVm5tNFotdXZ2bERWNnVodGhoTkxRYkJOQW9ndXVjVnkzdG1sNmJGNEpYeDd4MV9iTmpDSjdoMFF6alRNQnlPVG16MElrM09NRGNFRDBUeG1Md24wWDA2T0xGdHo4anktSlgwYmNJY1lQdGhYQQ?oc=5"
+},
+{
+"name": "Haaretz (subscription)",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPWUMtMWVWcHA5bEhGNWdFeWNRSkZGV3lPVFdYbHIwQXhnaFA1TkJjcmVKQXlUb1lrR2xVanRSUmlGS0JsU0hzMzZjLUhyYzkyX0hGc1NqalQwbFkwMFpZUmU1LVFNLTdLckhQXzZFNWVXb3BsMmxyWkhCMEoxa001NnB5MUd4eVI5WEd0bUJfenBEZFM2d0MzVUhQRzVycUQ5YUYzU1RWSXR4NktoSENCcG02b0xQdTVxcTAzLUZYbVI3a2hGbHdZUVMxWmdIQkdqcHUxRG9KSkxxR1NHcnh4QlBBR0x1ak5ETGJLaFVhZ2ZVcDhQNUx6ZzRLVHpSX1U3RWc?oc=5"
+}
+]
+},
+{
+"id": "global-cardinal-pizzaballa-calls-out-conditions-of-pale",
+"section": "global",
+"topics": [
+"faith",
+"world"
+],
+"date": "Dec 20",
+"noRight": true,
+"headline": "Cardinal Pizzaballa calls out conditions of Palestinians in Gaza Strip",
+"summary": "Also reported as “Cardinal Pizzaballa in Gaza: 'You have not been abandoned'” (Vatican News).",
+"sources": [
+{
+"name": "Jerusalem Post",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvdmVOS0xtUDF3TXd6WE92dU0xTGRURzItbnVPYUZEWk1aaUNXZ25wWFhBSlJGVDQ4cU1TY0NkUVg4dEJNdzFFWU9lVWZtc2JuMDdQQ2hLdDBEdHZyNHFJNg?oc=5"
+},
+{
+"name": "Vatican News",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRDlBaHZieU1sZmt4S3FDTzB6NnhMclF2bFdQZWJ1TW8ybmtyNU8wbU1haU9kTjg5VUh0RzRNTnY5TndMMnlKemVWZW5GSXRodDJvekRDUndDMlB2Z0dJc1Z0eUl4MGlWcGs3dHlWMDRwSW5vZ2VCd3Z5Y0ZyVGEtVlQwd1JPSU9Od2NhX18tbklIZ1VFVlVpaXlCQloyc09IZ0lKOUxaWkQweHQxVzJr?oc=5"
+}
+]
+},
+{
+"id": "global-more-than-60-palestinians-arrested-in-israeli-ra",
+"section": "global",
+"topics": [
+"business",
+"defense",
+"courts",
+"world"
+],
+"date": "Dec 20",
+"noRight": true,
+"headline": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
+"summary": "The arrests coincided with a string of settler attacks across the territory, as France condemns 'acts of terror'. (Al Jazeera)",
+"sources": [
+{
+"name": "Al Jazeera",
+"lean": "mainstream",
+"url": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss"
+},
+{
+"name": "Arab News",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSDZpZ3EzdUlwQ0hwUk5qX1dTSDAtVjc0b0g1ZVlJMmxtbDU1ZkpHbDluZXhpMFozVXN4Yk5OMnRCVkZ3aDE0SHdpdlo2WXh5YVYySXhJV0s2UWJ5X3R0Nk1iemQ2LU5Jd3lQa2xicUZmSzJVcGthSG5WS2RKWV9LeVNqV0Y2RHR3Z0dscjkwdEJoR294dEFSSDNLY1RzQmtNS0E?oc=5"
+}
+]
+},
+{
+"id": "global-israeli-strikes-on-gaza-kill-11-people-including",
+"section": "global",
+"topics": [
+"defense",
+"health",
+"world"
+],
+"date": "Dec 20",
+"noRight": true,
+"headline": "Israeli strikes on Gaza kill 11 people, including mother and daughter",
+"summary": "Also reported as “Israeli drone strikes kill three in Gaza: civil defense, hospital” (Arab News).",
+"sources": [
+{
+"name": "Arab News",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeW9fYjlIaVl3SGhBMEQtbnpTNUw2dnVJbWxaM3h2Tk5iM1Q5dVNmdmp3bHg5cUlsVXl4ZXAwRkM3dGdlN29ibW13MVhwOXZmdnhXR3pyZXNzQk9iNWZLN1FFcXFFd0twclpYVklscEVGMGtIUkVqUmJ6enVJVjVIbC1pT0o1MkduUm9WQUVQNEl1RGJSUTl1UmFFemlLb0Y5MkEyck43cG8wQmRk?oc=5"
+},
+{
+"name": "Al Jazeera",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYmV4a3JrM1k1eDByNlZnTUpnRzlSTVdLLTNFUXRoaER6dVh2ZVNsM0xnUnUwVkxNTnpzYlVjLTdRSmw2R3gzb184ZmdaaEdDLUFzcmNkalNUUHYzbnV4UUp2YUN3aHMxRndsOXY3eVI5S0wxMkJKU1BERFYtQlBFNWNwd29yaWktb29JQVE2Wm9aTExvdkFPMWtrbUQ5NnFSQlNwM3pOYzc0aHBlWXRMX1g1cVjSAboBQVVfeXFMTy1YUkszbTdVYVFCZGpVVG11ZjJpM1JZZ0FQWEh1TUhaSHZOYkMwTDcxMnBaZjRlUDNjMmlzeEtob3ZTNHg5NGZVMk91bXJSVks0dWJmSVJGQkZCWkwxRFVrbDk3M0RwbXJJX2pMVVltYUJLX3hfeGZnSkVWT0UyTlZsOU5pXy1vbDQzVS1OTzVnTUp0RUdOV2hwMnVJcnhaLVBwcmNBRER5MFdRdUFYZjFvY0ZSX1VsQVZn?oc=5"
+}
+]
+},
+{
+"id": "global-philippine-senate-has-removed-sara-duterte-as-vi",
+"section": "global",
+"topics": [
+"politics",
+"world"
+],
+"date": "Dec 20",
+"noRight": true,
+"headline": "Philippine Senate has removed Sara Duterte as vice president — what happens next?",
+"summary": "Also reported as “Philippine Vice President Sara Duterte is impeached and barred from running for president” (CNN).",
+"sources": [
+{
+"name": "Deutsche Welle",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR3JYOXV3eFZhUHZEWXJKODRVRG9GYzBuZkc5VkF6dXlUOV9vcWhRNFNJbmI3Wm5VWHVlaEQ5QjYydVNFQWFfSnFoM3Mybl93REp4NzlwTVZpcUs5ampUSGkxVnhvNjI1bFZUNFM5SlR0Q05PTkNfYnNvVWN6aUFKMFlHRW56bk5xMkdGSjhFVUFjUdIBkgFBVV95cUxNODItekdRTmxSemFKZ1BXeDBlT2FpbXhUZ00zdjJfQVVwMmxLM1VmOS1CYzdEMlFuNDBKY1FTeWhfbjNNZ2hXcl8zdDlCbS1CSmRfdW13aVRmOHRQUXdSaUtLQU1lRlc2b05NYWZpZjlzUW1xc3VaT0VNcEtvZzlvMjlGMzdreDdGeExnMXZPZ2FoUQ?oc=5"
+},
+{
+"name": "CNN",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONjYwWnE5WXhKZ2U5TGZzb29seUFJTjhBS1k4d1ZTSVE2NER2VktrajNfSFZqYi1tU3VyLVljSTlpNTNPUWZiWGhtaXJ4NzdRVlJ3ODJqQi1NS0NyMnBPcjJRRG54WjFub0FMVk1MTnM4ZjJZN1BVYXlmb1JBcm04LTdiZmVUaFBob2JR?oc=5"
+}
+]
+}
+],
+"held": [
+{
+"section": "national",
+"headline": "Shares rise in Asia, inflation and Nvidia remain a risk",
+"why": "Only Reuters so far",
+"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5"
+},
+{
+"section": "global",
+"headline": "Iran puts US Navy fleet on notice as chilling Strait of Hormuz mine-laying video drops",
+"why": "Only Fox News so far",
+"url": "https://www.foxnews.com/world/iran-threatens-us-navy-fleet-stark-warning-after-releasing-chilling-gulf-mine-video"
+},
+{
+"section": "global",
+"headline": "Iran releases video of IRGC laying mines in Strait of Hormuz",
+"why": "Only Fox News so far",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BZ2ppUDRlYlRZc082anc5aFJxcFA5cGxpM1AxR1NpbVFLVHV6THJ2ckFkRTAzekMxeTUxSUtEOGpDT2EwSHRSSFp3WEFrMHNqWHNCbGd3?oc=5"
+},
+{
+"section": "national",
+"headline": "COA Welcomes 2027 Medicare Physician Payment Relief, Presses Congress for Permanent Inflation-Based Updates",
+"why": "Only Detroit Free Press so far",
+"url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPQUlxVjd4RWhrTE5FUW9KeHo3d3VHVnFYaV9LREZUY0l0TEltSklpcFBiNVNyR1lxdE1ESUY0NlI4VWM2MF90a2gxckhaZzZIZUxSaVI0enhqVk5mRkdkLXVsN2gyZUFxZDF3V1A0TlByOVMyUzNneERReWlqcDV2eEcwdVd1dmtrNjdOSzhOWDNYZy1rbTN5N3pVemJ5cjNjSjRBZDFkOHhFUGg3Q2VKZUFZaVNTenMwLUNMNVpwcVYzNGtPOXhLb1NxU3RFd09mWm5WSlAtbEdScFdMalJqT091aXZGWkQ4QXlIRA?oc=5"
+},
+{
+"section": "local",
+"headline": "Columbus police ask public to help identify suspects in November homicide",
+"why": "Only ABC6 Columbus (WSYX) so far",
+"url": "https://abc6onyourside.com/news/local/columbus-police-ask-public-to-help-identify-suspects-in-november-homicide-rodney-giddings-sullivant-avenue-brehl-injuries-gunshot-wounds-multiple-alley-shooting-anonymous-tips-central-ohio-crime-stoppers"
+},
+{
+"section": "national",
+"headline": "US lawmakers move to stop China getting advanced AI chips after Nvidia scandal",
+"why": "Only The Independent so far",
+"url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZ25pYlFjQnZoZ0M2bmNxakpTUVk3OUdqamdGbEUtOE5xUUdlQlU5UExmX0R4MHVrOGc1NGxCVF9ibTZqMi01LTF1N3VVTWxoell2MEFPaF9BMDdUYlVMbUt1cUZDOUZTX3JUWWJsMk96OTgyblNPUkU5ZEpYalZfZmQ1UFFpdVVsajZLYmJTWGRqaldnaDY1OXIyRXUtdzVtMk5pR2JGU2hrbk1iRE1zbW9RRHROWFlWd1F1Vw?oc=5"
+},
+{
+"section": "global",
+"headline": "How Iran Defied Sanctions To Build A Secret Boeing Fleet",
+"why": "Only Simple Flying so far",
+"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRFRMUWpFdnNzaWFfYmJxV19aYTVMT3BmbjBhLUlLUElyNEZod2dabnJ4NEs5Y2NzQWI1OU9nTFYyMkdjWDZIMmFDNDJJczU0OG9MdDJMMWhQalI3MTIwUEhLT2JxRVFTc3oxMUtlTmlLdlBJQUdsRllONzZsUzdZbktxcw?oc=5"
+},
+{
+"section": "global",
+"headline": "Ukraine war latest: Ukraine claims destruction of Crimean Bridge rail line in overnight attack as blackout hits occupied peninsula",
+"why": "Only Kyiv Independent so far",
+"url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaFlQay1fbHpKS2dxWTdabWlhRkVBbGRGYkIxVXVtcjVTQXNMTk9vX19VS0R6N2wtNVNiY3pOZThLSm45RWVvQm1OV2JodHJKUmZzelFxTndYZU9rWnhOTFFDQTlzWUJhSF91WWZGZzFmUEEtVENlNXVEZTFwcTJrZzlaa295S1hHRGJ5U3BpS3NWd3pUS0FhdVNHQ0l1N3BEcFZVOEhrRmhOZ2dNRGxTWDVEOHVyei1iSjNCTTI0WHIySVRyaDRhSDBscXhFeVpCU3RGa1RQRVFoWEQ5VXJnZWRlMDQ3cTRGMDdYNDR4OA?oc=5"
+},
+{
+"section": "global",
+"headline": "7 countries where Christians faced severe persecution in 2026",
+"why": "Only Christian Post so far",
+"url": "https://www.christianpost.com/news/7-countries-where-christians-faced-severe-persecution-in-2026.html"
+},
+{
+"section": "global",
+"headline": "Pope Leo XIV calls for ‘intelligent and dynamic charity’",
+"why": "Only Catholic News Agency so far",
+"url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-calls-for-intelligent-and-dynamic-charity"
+},
+{
+"section": "global",
+"headline": "EU must step up on Iran and Ukraine, German lawmaker says",
+"why": "Only Deutsche Welle so far",
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdURfd2lGeThxVWVYZmstWHFHaDlfQXFzNzdQQmFKVDdtTGlRMTV2SXd1a1luM0lEaGJTWFRMWXFtVEZxWnJCTEQ1U2ZwSmxuZGNBS0NjZ2RKYUdQdWtUTGRKMVFWZTlCa0FTZVQ5TVZFaXVOWmFkd3Y4aWQxVGV3T0I1UHVBUE5ZT3FIUzBlaWJ5MDFvQTNJaQ?oc=5"
+},
+{
+"section": "global",
+"headline": "Iran ramps up tanker attacks in Strait of Hormuz as 8 vessels hit in 24 hours",
+"why": "Only Fox News so far",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xN3BWSGNxempYNjFyZzBZeGQ5TUZieHJwZEZ4dXlHdHFUcVpuZFBWX1RFbk9nNHJTNXVhUk9qQUw2QkJic3RRY2xLNmpzbldyVFZXczRB?oc=5"
+},
+{
+"section": "national",
+"headline": "House Panel Urges Criminal Probe Of Coast Guard Shipbuilder",
+"why": "Only gCaptain so far",
+"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTTVtWGVBa1BuVVhTSkJEczZMVXlmRHotLWhuVzB4OEEzNU9kSTVWM1pKU0RBY0NCbnFETW9zUFlET3FqUmgyalFhRDlLbklhZEtQRm83a3JCUVBiQ3Rxekg3ei1ob2Y2OS1hT3hIWU1HcFN6RUlLNDY0eWREdnpUZk9zYk1Pdm5z?oc=5"
+},
+{
+"section": "local",
+"headline": "18-year-old sentenced for killing man who tried to stop northeast Columbus car break-ins",
+"why": "Only 10TV Columbus (WBNS) so far",
+"url": "https://www.10tv.com/article/news/local/man-sentenced-deadly-northeast-columbus-shooting-vehicle-break-ins/530-bb5162bd-6754-4b22-bb2e-1030f1bc51c4"
+},
+{
+"section": "continental",
+"headline": "Seaspan Hosts Naming Ceremony for the Longest Naval Vessel Built in Canada",
+"why": "Only The Maritime Executive so far",
+"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVEVjR1pneko5aFBIZFdFYm1tTnQ3aXNJNm1fN3dKV01COWVadnBaakE5dVU5MUtLLWU4bkRYM3V5VThCSFVkcl9XNFliR0V0WGhxcFVKOGtYOTVGeGwyRVhXUXp0VjlYaktCZjJxaVJzR1MwVGg4bjhkQTBDNEpkR1k2SWFxbTV1bUlCTzFVcTZQZGl2YXZ2SmlsQjlKeTZhT041WDZLSTVGTlFza2dUTVdhdXBVZw?oc=5"
+}
+]
+}
