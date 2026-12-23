@@ -2,6 +2,12 @@
  "site": "S.U.N. Straight Up News",
  "editions": [
   {
+   "id": "2026-12-23-am",
+   "label": "Wednesday morning edition",
+   "generated": "2026-12-23T06:42:29-05:00",
+   "count": 75
+  },
+  {
    "id": "2026-12-22-pm",
    "label": "Tuesday night edition",
    "generated": "2026-12-22T20:00:34-05:00",
