@@ -1,0 +1,962 @@
+{
+"id": "2026-12-26-noon",
+"label": "Saturday noon edition",
+"generated": "2026-12-26T11:35:15-05:00",
+"stories": [
+{
+"id": "global-ukraine-several-russian-strikes-reported-after-c",
+"section": "global",
+"topics": [
+"defense",
+"world"
+],
+"date": "Dec 26",
+"noRight": false,
+"headline": "Ukraine: Several Russian strikes reported after Christmas truce ends",
+"summary": "Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired, killing at least one and wounding 13 people. (AFP)",
+"sources": [
+{
+"name": "Fox News",
+"lean": "right",
+"url": "https://www.foxnews.com/world/russia-launches-deadly-ballistic-missile-attack-ukraine-immediately-after-christmas-ceasefire-ends"
+},
+{
+"name": "Daily Wire",
+"lean": "right",
+"url": "https://www.dailywire.com/news/russia-renews-strikes-on-kyiv-immediately-after-christmas-truce-ends"
+},
+{
+"name": "UPI",
+"lean": "wire",
+"url": "https://www.upi.com/Top_News/World-News/2026/12/26/ukraine-4-dead-russia-attacks-christmas-truce/1901798301391/"
+},
+{
+"name": "AFP",
+"lean": "wire",
+"url": "https://www.france24.com/en/ukraine-several-russian-strikes-reported-after-christmas-truce-ends"
+},
+{
+"name": "Associated Press",
+"lean": "wire",
+"url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5"
+},
+{
+"name": "Reuters",
+"lean": "wire",
+"url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5"
+},
+{
+"name": "CNN",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRnFvSDVSZklyWUNJR3drbFowTWljWlZmX0dLYkpCVGhLd1NsQ2hlZXJMQ3dwZXpmaHE5eXU1YzkxU285YnRGMDRFMGFzdnhqQkJ5a0pRRGdiM1RvWlNVbkswMnE4SENoWXY4V3FjQ0FGNDRsbk56U3cwWFVSUlNhNVhJTnlQRW02Rk1nTjRkendrUDh2U2RPSTJWQ2FwRGMwUmczaVQ3a1pvOHc?oc=5"
+},
+{
+"name": "ABC News",
+"lean": "mainstream",
+"url": "https://abcnews.com/International/wireStory/russia-hits-kyiv-after-christmas-truce-ends-finland-139184061"
+}
+],
+"top": true
+},
+{
+"id": "global-russia-restarts-strikes-across-ukraine",
+"section": "global",
+"topics": [
+"defense",
+"world"
+],
+"date": "Dec 26",
+"noRight": false,
+"headline": "Russia restarts strikes across Ukraine",
+"summary": "The brief Christmas ceasefire between Russia and Ukraine has come to an end, with fresh Russian attacks reported on Kyiv. Ukrainian authorities say at least one person has been killed and 13 wounded in overnight strikes on the capital. (AFP)",
+"sources": [
+{
+"name": "New York Post",
+"lean": "right",
+"url": "https://nypost.com/2026/12/25/world-news/russia-and-ukraine-swap-accusations-over-christmas-cease-fire/"
+},
+{
+"name": "AFP",
+"lean": "wire",
+"url": "https://www.france24.com/en/russia-restarts-strikes-across-ukraine"
+},
+{
+"name": "BBC",
+"lean": "mainstream",
+"url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+},
+{
+"name": "CBS News",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaFlXREhDemhZMTFLRk81S3FCbTBhSVRkSVBxdVloZjhpcEplUHZnaVg0UENYSmhJYW1TSkJOWDFGWUhEc3plb2N1T2dpZ1pzeEZrRS0xNEdFYjVmYVJvZmp3YllfcGdXMXlTZDFFbzNrT0w4ZkxaQlhoazQ2ZDhKbGhzc0syY0FnVkVDZ1BRbw?oc=5"
+},
+{
+"name": "CBC",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16RW84cWp0bG5Ba3FnVGVxcGxFOVZTSnd4VFNIMElTdllqM05pQkZ3amNFR19wMHplQTRtT1JkMTJ3VzZYOWFyMFdoVTdEdWxyeTNfWS1MZDhzcDlOSjZlYUg4ZzRTbGJDUGszTFUtNmhSNklQXy1jWlJOSXlRd2M?oc=5"
+},
+{
+"name": "Financial Times (subscription)",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkUnRYRXdLbFF0R2VxcW1Yb1V6eXhSSjA1UFRreTlTV1ZkYjlWaHNHR2RQcHRKRDJDYWpBbThYSUdhMjZWUDhTMTFqUTN5OUd2NWRCYnU0c1VCLThWSmE5a3hoLXQ1Z3o2ay1kQmhVRGY?oc=5"
+}
+],
+"top": true
+},
+{
+"id": "hemisphere-us-navy-warship-spotted-off-cuba-on-christmas-ev",
+"section": "hemisphere",
+"topics": [
+"defense",
+"world"
+],
+"date": "Dec 26",
+"noRight": false,
+"headline": "US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount",
+"summary": "The USS Hershel \"Woody\" Williams was filmed off Cuba near Playa Covarrubias carrying at least four MH-60 helicopters, fueling invasion fears. (Fox News)",
+"sources": [
+{
+"name": "Fox News",
+"lean": "right",
+"url": "https://www.foxnews.com/world/us-navy-warship-spotted-cuba-christmas-eve-invasion-fears-mount"
+},
+{
+"name": "New York Post",
+"lean": "right",
+"url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSXF0TXFwSGxUNFBRaGFUYS02ek4wTmZsQ3lHQlM0cGx3VUlNaFFfWWxyUFJQZHYzeEFodmN1a1R1QUc4b2xMWWk5bGlWNlZNZlpnRWVLZ0hNT0lKaGJlQ3E5ZF91YTB2WWlDaUZzRHh3SnVtSUFSaThQVTRzVXlkc1pLWjZSc2NEaUdwNVgxaHhEYi1ReWUtM3VwN1hNLVF1UkhRRjZ4UTVIa3NvY1ZCTUlNbmVNcnpkY1JqREwtcUtBZUMzaGRxN2VVckxLMl9SM04yQUVfc3MtbzFTVEwyaFlUMHNicUpvTDln?oc=5"
+},
+{
+"name": "Reuters",
+"lean": "wire",
+"url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5"
+},
+{
+"name": "The Independent",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbmxncWtqNU9XbTJ6UTQ4OUFKcW9Cd1VDeXJjSEI2LVdmZzVNd1ZhR29NZWhscF9KY0tmWWRPajdUNVp4OWd5enJ2RWZZdGtjQ1RuQ0M4RFRpMTRUY1BOb2NTZEQwMHdZeHpGbUZGaENvMFVmSzNrVGRpVTFSRlAzU1d6OUlKUTNmUVRhci14RDBaMjJwVGw4OA?oc=5"
+},
+{
+"name": "CNN",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaVJZcEVGY0s2dmZOOVlVcVdMeGNxR042YmZGSkNrbGEtRlJYMnU5QzN6cUU4ODZ2ejZZbG9JYXExaHpPZmNSb0N0UDdrSkJZbFg5WHdZdDZNN3dQSmlpU3BVSE1CaklFOERvZmd0QTY1QXI4Wk1wRmk5cldKRzRYc0huZ0NKRnZITVpvRjdxQkVseW5QQzBQRXZQTEJ0M0pLY1h5ckk5STZRYV8tNm8zUVhR?oc=5"
+},
+{
+"name": "WKYC",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE41bWltdUhmTDJVdFVWVTF1NlF6ODNqbXhlSEk4Uk9aNUVtSW1iN3NVaXF1Y0FGN1JGZGZWTVJGOWdlSFdYUzRNOEpSV3JrbExsVnp5RG9FQmdMZEphSjE4UXJyTC11MDIzUzAydVV3Q3FkbnBNeFo1OU1B?oc=5"
+},
+{
+"name": "Times of Israel",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWng0c2d2aFhKa1FHU0lxaVQzMU5aU1ZleFRMZ2dHc19RMGhRVU5Jb0VVS1BQajFQS1hJMjFsTVBCYmpIWENtX1FXazFoUVhtazVZMVNTLTBHU3c4UXUwY2dEX3BLSDNJb1ZjYi1XRlZNWXUyVzRFM2FHT0NlWkpETmtEZjdwZ25BMGFLX3MzUklIZUdIS01ad2pBT09RazRUOUhtVVpGeE9VaFZLTnBYVkJYWdIBuAFBVV95cUxQTk96MmRiYndBcUVNMUMxaTltZUdMMkNlcW5zdi0wbkJ2T0N6MlQ3Ung3MlVVOHNjd1Jpamxpa1lEOExjYjBqVnFRZ0RJbzJNTjJRSndUeXJhQS1GQ2l0UEc1TjBaZmFSMDAxbXpOcXJrNjFLTXdUTnJfZU5ZT1ZmOE5USkJNeVRQbHpIcEo1SUY3aVM5TDhFS3M3RE01VU94MElFa2ZHd2xoTl9qcVlYNTVoZ0JveGJQ?oc=5"
+},
+{
+"name": "The Japan Times",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZG84Z182a3lUSWh3TGZuNFd0cHZhNXJlSDFpTXRyeVd2UGVEcTVWcUVhMHIwdVR4UWhSaUFDUEZpMmhwaTFjNEVEeWpub3h0ejN2SFJjbDlodjFnVmZpSnRtaUVzc0o0dk4tRnVCVTJoekFQc29HXzZXRW9UVVVnLUFNTXA2ZmUzQnh3?oc=5"
+}
+],
+"top": true
+},
+{
+"id": "global-cardinal-justin-rigali-former-philadelphia-archb",
+"section": "global",
+"topics": [
+"faith",
+"world"
+],
+"date": "Dec 26",
+"noRight": false,
+"headline": "Cardinal Justin Rigali, former Philadelphia archbishop, dies on Christmas Day at 91",
+"summary": "Cardinal Justin Francis Rigali, who served as a papal translator at the Vatican before leading the archdioceses of St. Louis and Philadelphia, died on Christmas Day. He was 91. (New York Post)",
+"sources": [
+{
+"name": "New York Post",
+"lean": "right",
+"url": "https://nypost.com/2026/12/26/us-news/cardinal-justin-rigali-former-archbishop-of-philadelphia-and-st-louis-dead-at-91/"
+},
+{
+"name": "Catholic News Agency",
+"lean": "right",
+"url": "https://www.ewtnnews.com/world/us/pope-leo-mourns-cardinal-rigali-philadelphia-archbishop-who-gave-years-of-service-to-church"
+},
+{
+"name": "NBC10 Philadelphia",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN3Y5YzVuWXlqM0dQQ2ktSzV5WDNpNERReklGVXV2bTdPa18xMjRZUFpEVFlSN3RqQmRhUGM4Wkh5U0tKUDNUREJTYnA0YTZrS2xNclNEVm5XV2JWbUIzRWwtRUFmamI4XzZLWUgyaXhKOVlxZllicXhIdjlKdk1PcE03WU9Ha0hLNE5pUUFLb1ZBcklfN3NneWhFU1BTM3NidzdTSmZLeGY2cERNeDg0ZTVXd0g3Z09sS1BV0gHDAUFVX3lxTFAtUG5CdTlXbUZWS1h1aVRMOTNKZTFXbUVrSE1jWlo5LVU4RzFjX2xHeG94bW9BdWJvdXpKRWJua2syLS1fb1RIalBnWGNJS3FIZkFNMEJMV0Q3MFZKcEU0eWY3MENVckl1eU00WWhmMjI4Q0dyMEtQeDZoR1lNSFFpYmxSOTVqOExGd2syZl9zWUxZc2lpT0xLUXJrVmdLTHlUVm5OT2d6azlrM0hfR3NodklzQzd0b0J3OXpkXzVUTWJoYw?oc=5"
+},
+{
+"name": "KSDK",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQVdPamJRV1ZGU01IMmk2SG5vZENPWW5xWnMzM1Mtd2xFUVFPYy1WQkd5NGttTUlSUXRRN3lMN1Btd0Z3ZDhwcko2dG0tNW9YSTNMSEZNQUhkRHJhc2tRNGJfVzFjelhab19VaEJaWlBTV05YdF9sVUJKeFRCZWphd1MwRFZtRXJmOWRBWGxLVHNqQmhuRnVtcUcwTTluR3o1SGVtSW5Nbmtpa042XzRXNGFrWDBtNm91V0lxb3J5SlNPZjY1eFlHUWdlbVhtRDEtRlU5TnVFeXdzT1Y1ZXUyeVliS2x0Zw?oc=5"
+},
+{
+"name": "Vatican News",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLWtNb0NzTVNTWXd1Ry1YV2hZX0JCUVF6UV9SMWoyNVU4ZTVGcERPNkFNdWJVZGczQnZqdzBBa3hReWNLUnRFQzNGbWpNOTVpeGs2WHpDdVBjQWd4RlBqRFpQYUVZUF8tYjdxX3pENEoyX0I4OHBmMXpuWUl3Q2VsM0lXd0RLcU5YNW1ieEM2QW41dmpWTlQxVEtxWXRQSVdGZk5B?oc=5"
+}
+],
+"top": true
+},
+{
+"id": "local-one-killed-four-injured-in-south-columbus-car-cr",
+"section": "local",
+"topics": [
+"local",
+"health",
+"courts"
+],
+"date": "Dec 26",
+"noRight": true,
+"headline": "One killed, four injured in south Columbus car crash",
+"summary": "COLUMBUS, Ohio (WCMH) - One person was killed and four others were injured in a vehicle crash in south Columbus Friday night. According to Columbus Police, a three-vehicle crash occurred at 8:24 p.m. at the intersection of Groveport Road and Watkins Road. (NBC4 Columbus (WCMH))",
+"sources": [
+{
+"name": "10TV Columbus (WBNS)",
+"lean": "mainstream",
+"url": "https://www.10tv.com/article/traffic/incidents/columbus-division-police-report-fatal-vehicle-accident-groveport-watkins-roads/530-5688a245-b6cd-458c-bb62-da5736d40fd4"
+},
+{
+"name": "NBC4 Columbus (WCMH)",
+"lean": "mainstream",
+"url": "https://www.nbc4i.com/news/local-news/columbus/one-dead-three-others-injured-in-south-columbus-crash/"
+},
+{
+"name": "Lexington Herald-Leader",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1TTENOVFVPTkMxTnVVbW8zS1p1a3ZoUTd5dzlNdXZya0NULXVJUkdrV0FtUmFMMXJpQWV1U2hNNDNkLXdqc0FfYUdURDZRa0RIai1RazV4aUdoNUNKdUJTWXJybEJ4alZ0RENtWWY0WnJsMTRMbURnZFUtNkNIQQ?oc=5"
+},
+{
+"name": "Columbus Dispatch (subscription)",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQS1hWMS1kcEhqT1E4ZnUybHZMQ1RpYTlLVGVvbjVSWFctV1ljUFhkcVhrT1BzdW1tNmRrRkg2UXRISFhXYkZmLXVkSFFoXzlPZjFGcHdjZDJsdFg1RGhybDNYNVhrWFpiN3ZaREJmcHp5b1VQcXlGb3I5dm1aaXlOZW5rMkxQYlZiUzhGVDA3dU5aOG9oaGJTeEQ2WmNmdXd1MzQxWHNJNkIxM29mSXN5bWNHQmozWS1YWU5LR0tGRnpnN3Z2UUdEMQ?oc=5"
+}
+],
+"top": true
+},
+{
+"id": "hemisphere-trinidad-and-tobago-recalls-its-diplomats-from-c",
+"section": "hemisphere",
+"topics": [
+"defense",
+"world"
+],
+"date": "Dec 25",
+"noRight": false,
+"headline": "Trinidad and Tobago recalls its diplomats from Cuba",
+"summary": "Trinidad and Tobago's government said it would withdraw diplomatic personnel from Havana as concerns about a potential U.S. military intervention in Cuba grow. (CBS News)",
+"sources": [
+{
+"name": "Just the News",
+"lean": "right",
+"url": "https://justthenews.com/world/latin-america/trinidad-and-tobago-yanks-diplomats-cuba-amid-us-pressure?utm_source=justthenews.com&utm_medium=feed&utm_campaign=external-news-aggregators"
+},
+{
+"name": "Associated Press",
+"lean": "wire",
+"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNODhRcEpDVjhrZU9CeFF5ampleDVpY2pTYzU0N19TMUktNnlKZVFUMWdPeUxKMzlkR0kxWW50UUQzRXRUZUVvTmRDczhLUmVzLXl2TmtHTnIzNVJlek94MjRQNGdRTUs3UVJIYU1pdlFYTGQyRGdleXZnTnJKZ1lvb1o0eUtaSUF2cVpqbU9ISktHblpsa29oNThDbVlUMVZiaWI0UFR2Wi0?oc=5"
+},
+{
+"name": "CBS News",
+"lean": "mainstream",
+"url": "https://www.cbsnews.com/news/trinidad-tobago-recalls-diplomats-cuba/"
+},
+{
+"name": "ABC News",
+"lean": "mainstream",
+"url": "https://abcnews.com/International/wireStory/trinidad-tobago-pulls-diplomats-cuba-amid-fears-us-139181507"
+},
+{
+"name": "Newsweek",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPR0lid2Y3dWlJSUFYRTIxWEtJek1uQWhhbGNwRS1SVTRFeE5saFg0X2tLVjFLbXV4cDM0YU1kSWhFcDRNSTIxZ1NYNE1NNS10Vjd4eDRrQ29aN3NoMWZaWmg5UEJvWEEzeGVEWEgtTUZBYzdoN2dfXzNERWU2ZlA5NUEydlhERlpVaUdKS0VYTVlwSzZZVzJrUzlwdmotQVBvVGc?oc=5"
+},
+{
+"name": "PBS NewsHour",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRTlvN1R4T29HbnJ3bmNJUFhCOWMxc0s4MmF2WnpSb1hmNGNCdGM4M0NOSEJfUG41QURkbWZmVlY1cW5rQ1I4ZXJKaHU1VmZjMHowVEZXVHFRN0NQUXJGYVJRQWE2ZDZNeEp0VTM0a0N5RzZobmxqWGlfbXJfNFNRS3FTbGFHaWoyc2dubjBON3BfYWI1UjRXWlJDbktuUkhpVjRJRmtNeXI0YmtheXFvSzRDTlItSWtIWkVpWVUxamhrcVR2?oc=5"
+}
+],
+"top": true
+},
+{
+"id": "local-columbus-weather-mild-saturday-before-rain-wintr",
+"section": "local",
+"topics": [
+"local",
+"weather"
+],
+"date": "Dec 26",
+"noRight": false,
+"headline": "Columbus Weather: Mild Saturday before rain, wintry mix returns Sunday",
+"summary": "Also reported as “Columbus weather: Blustery, cold Christmas, milder Saturday, wintry mix Sunday” (NBC4 Columbus (WCMH)).",
+"sources": [
+{
+"name": "ABC6 Columbus (WSYX)",
+"lean": "right",
+"url": "https://abc6onyourside.com/news/local/columbus-weather-mild-saturday-before-rain-wintry-mix-returns-sunday"
+},
+{
+"name": "NBC4 Columbus (WCMH)",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLVc0anllWUpxY1ViVVV6NTRkMXlMQ1QybU0wX05ybVJCMW5Ed1hHaTROWWNzWXk2LXEzeGpudTFaMF9YdDBiOTRJSkt0eG5jVk1qZ0RNWVBaVjJyNWpzby0ycG5vR0VVeUd6bU9BNTd6bzQxZ2ZOWDMxTW1TUWlWbjJ5NXNZajBVRU50SWE0TENxZjltMVRpb2gwa1BhNmp1OUdyelBWQktMX29rQ2diTnkxRdIBuAFBVV95cUxOdHBMdEV2aXZnN3BqSzZXQVp1UWtJU0lvSDRJaGRXTWl0YlVENzcyaVV1VjBKVjZWOVFQcU5qYTAzMnFGUmlkUE8xLTZtUzZ5MFFNR2E4QmlrZ0UySXo5Y2xfektQeGVkNl9mZFFDOWF3eUlnYTFIWlpQQjg1V3VyVFpVdm4xR0JMSHdEQWxkVlcydHZ4ekE0cnMzN1hfUEJOZi1ETXhLSFQ5LXlhX2lESW5mUlNKb044?oc=5"
+}
+]
+},
+{
+"id": "local-columbus-police-investigate-shooting-on-east-sid",
+"section": "local",
+"topics": [
+"local",
+"courts"
+],
+"date": "Dec 26",
+"noRight": true,
+"headline": "Columbus police investigate shooting on east side",
+"summary": "According to a Columbus Division of Police report, officers were dispatched to Madison Township Fire Station 183 for a shooting victim who walked to the property. (10TV Columbus (WBNS))",
+"sources": [
+{
+"name": "Global News",
+"lean": "mainstream",
+"url": "https://globalnews.ca/news/12207247/quebec-police-watchdog-fatal-shooting/"
+},
+{
+"name": "10TV Columbus (WBNS)",
+"lean": "mainstream",
+"url": "https://www.10tv.com/article/news/local/columbus-division-police-madison-township-fire-shooting-victim-walk-in/530-c173e10e-e06a-48b3-b8e9-f6c9d4e95b0d"
+}
+]
+},
+{
+"id": "local-crews-respond-to-fire-at-vacant-building-in-new",
+"section": "local",
+"topics": [
+"local"
+],
+"date": "Dec 26",
+"noRight": true,
+"headline": "Crews respond to fire at vacant building in New Albany on Christmas",
+"summary": "Also reported as “Fire crews respond to large fire in East Liberty on Christmas” (WTAE).",
+"sources": [
+{
+"name": "WLKY",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNM2lkdmRxQ3RJUnVBbnV5djhhSGM3S0Q5dWdKXzVadnVmZU1ZWERvM1hHRDVBQnpzLWsxVFJjZWROc1NmQi1oZjY0cnRwUWlyWmpFOUpYRHRLNGVjSFBldmxET09XN2JyQnBMaVNfZGc4cmlJa0dJcjhLQ0FqMFVyMVBHMGRmT1MwWXBQNi1aMWUtZw?oc=5"
+},
+{
+"name": "WTAE",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTG5UaE42Y1pPZENzTHZNaElzdlV4cUdBZjVCTW5hY2h4NEc4YlFna3BrZWVoQVVNWjU2S05wN3UxcWNOS0JJWk5pTE1GVUVLQVF4UVJjX1BKb1hrWFBQUkN5SXN1WDdzczZ0YmZZN1dnRWpud2FVTnRzOWlyV09EMzY3ZlZpVDZiVHAyY2VjVQ?oc=5"
+}
+]
+},
+{
+"id": "regional-debris-from-intercepted-missile-kills-2-women-in",
+"section": "regional",
+"topics": [
+"defense",
+"courts"
+],
+"date": "Dec 26",
+"noRight": true,
+"headline": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed",
+"summary": "Also reported as “2 women killed in Saudi capital by debris from an intercepted missile that is blamed on Houthis” (CTV News).",
+"sources": [
+{
+"name": "CTV News",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTm84VWlrRkRZSEIwRU1UNGJ1QURtQnZDMzVFWnJ3VktKbndMV1RPa3A4UGtockZWSHVtN0FrcTlXWnBiVnc2VGl1S1hHQkdDaDhzNjQ2MnVrMmlaSWhOcHNLV3RjcURNeDBCcVdRWjBOdkdpVzNyeXNEQlR2R0tIcWdUYXZMdjRLRkxXNExJNGxKY3B4VThfa0c5VzVQV1h4MDdGMlkzWTFXV2Z1VHhCTTh3ZkwtWUM4WFptUXMxYTVXSndhNFotSk5LTmpWUQ?oc=5"
+},
+{
+"name": "WDIV ClickOnDetroit",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdkR5VVRuMkdQa0hLTFBEM2NIMGVjQ3hieFZJRXpDdnAxb3ZEb09DVUw2YlhZOHlMbk10YW0yX0hVeUtldkpaT0Fpa2ZELUdxM0Q0V0h1RjJFWkE5NGV5dU1MMTViZ1VNenJwM1pIRjBiWkhPVDN5R2swRnBjUXlIckJFM1pwWG1nZmFHajBSNE9nalVNWVFFV2lrTDhvN3h3aUE4OXM0Y1ZvM1Vsd0NFaWJUa1JLbXF0X2RFRldkT045OHJNdUh2V1J0TGRpb0R0ZzBHRA?oc=5"
+}
+]
+},
+{
+"id": "national-west-bank-taybeh-s-christians-prepare-for-christ",
+"section": "national",
+"topics": [
+"faith",
+"business"
+],
+"date": "Dec 26",
+"noRight": true,
+"headline": "West Bank: Taybeh’s Christians prepare for Christmas rooted in hope",
+"summary": "Also reported as “West Bank Christians celebrate Christmas amid attacks” (PBS NewsHour).",
+"sources": [
+{
+"name": "Vatican News",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOTY0Mzh5d29HeUVKaVBZY3pwbkpVb1ctSWFqWU5pYV9VcnZJRFdKRUZMRHZPdV9hZ3MzT0E1UFNTaF9XaTVsVnB1RzM3TlFsak0yVmZRWkdxVkttajNVTDB0MmV0UE1EYW9lMjJ1VDk1c1cteHFxRFRrZENPS2wxeldpOW5lUWpvZ2RkUFczcUswbmVQUnZtSzFIbzZGZnVnYXRER2xZaHplZw?oc=5"
+},
+{
+"name": "PBS NewsHour",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9rRFZiRG5pQzFzcWtCc0dpWHR6TFhpTlJNeGpqSFZodVA2WXkzWjlhaTJlSWdCVkNVYnNDdGluLXBodUx5di1jQ3dCa21zLVZsY01WYm1NQUdab2ZtZElQaXZUVXJodmV1bGVOQ0FVaGhYUQ?oc=5"
+}
+]
+},
+{
+"id": "national-south-korean-president-says-nuclear-submarine-pl",
+"section": "national",
+"topics": [
+"politics",
+"defense",
+"energy"
+],
+"date": "Dec 26",
+"noRight": true,
+"headline": "South Korean president says nuclear submarine plan is advancing, but US fuel deal unresolved",
+"summary": "Also reported as “South Korean president says nuclear submarine plan is advancing, but U.S. fuel deal unresolved” (PBS NewsHour).",
+"sources": [
+{
+"name": "ABC News",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRGU0bGQ5eEdsQWlIU201dFJKbVQ4SlZmdnFvN3FuNk5jSWlXUWU5eURZRjF0U3ZSZEhka281WDhpNjZQazVRNVpqa01VdzFoUkQxOWsyV2U2VVJ0ak1ES3kxVEpUODZWUXFSR1lTUzYxQUlvNTZOczhmNGM3MFJnbzRPcG9ISFBERG5vbHdYNUdlWm9QbmNoSzBqeFN3dUdSU1dv0gGoAUFVX3lxTE52TU84cDVFVmthRUtoQzJnSVdrWVU5M2JuR09uLW95ek5uMl9yU3NZdEVONWYxcHMySDdGalhqbWF5ZnVjMGhfSm9QNUtMNDBkLVVfSGR3MTA1YmIzcVlTam9rcm5xaVZQMWFFNDQyNmE1aDJnWGc1Ul84b1d1UWUtQkpRRnJfZEM5Qkl2V3h3TU1pZUtvSG9WQmt1anM3V3lKZEdqZjNKZg?oc=5"
+},
+{
+"name": "PBS NewsHour",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdm1semxiYWhuRVVWSERCRlhGbkkwWFNnclM5ZlphMGlIVmNwbGloaUtZSVJhM3drTkpEYU1mMXA5b1hSVTZLRXhGbmJPY0lVVzA0blZfM19Cbk85RlVTSUI2WUFkWkNUcHJyb2FkVFZFUE1jUF9vc0NmUVA1VDIzcWhQZm1nR3ZlYml3cmg1R1YyazM5QWswQ0RrVmFqbzg4a1N6ekFzUjFWbFctczNBcjlfb3QxSjlwdDNWOTRRa3VfODZ1N1E?oc=5"
+}
+]
+},
+{
+"id": "national-federal-reserve-minutes-dominate-a-holiday-short",
+"section": "national",
+"topics": [
+"business"
+],
+"date": "Dec 26",
+"noRight": true,
+"headline": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
+"summary": "Also reported as “Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight” (WRAL).",
+"sources": [
+{
+"name": "Associated Press",
+"lean": "wire",
+"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWTltYVpidEhHVVVlSkFIZTdIRktDSkxBbUxnaFRfTWtabjVJTUxqX1hxMmNhcjM4QzJNQjVRMmpRVlBENEd0X0dVU1dfWTJMLWplMFF0bWVveUlHYk90NFlxNEJYemF4YXF1VHZuM1R2OVNreHdiVUpfSDNDT1FCX0VTenNMbndhX3pQRnFJQlFXMm9XNU94bUczQ0FpbnY5MEZTNUxoczM?oc=5"
+},
+{
+"name": "WRAL",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZWoyeHNJN2pHT3FKeXBjdWFydHhSeEpncjZ4NkhDTlNPTkY4V205OHVVZmxsVmdsb3hOWXN5dFNfVWVaN3dia2JQLTRiZVpLN1hYZmdMM0tFMWhHNG1GdDhXVTlhUjEyVlFsSXhTLXhCbzVaTzdZQ2c4X3RZMzdhSDV0eEFYbjFDd05HaXBJdkotMVhGdWJZS1MyWFUwbUZGYkNyMjg4ZXNDY2MtV1pNY1FEbklidTFQLWNVM2duckV4RzNFMDRGclF1dDU?oc=5"
+}
+]
+},
+{
+"id": "national-south-korea-to-begin-work-on-nuclear-powered-sub",
+"section": "national",
+"topics": [
+"defense",
+"energy"
+],
+"date": "Dec 25",
+"noRight": true,
+"headline": "South Korea to begin work on nuclear-powered submarine, seeks US fuel",
+"summary": "Also reported as “South Korea to begin work on nuclear-powered submarine, seeking U.S. fuel” (The Japan Times).",
+"sources": [
+{
+"name": "Reuters",
+"lean": "wire",
+"url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTHp0ektwNUlOOVVLSlNXYkd0NEVSR1E2VkRNMURHdEwwX0prNnFHbGxGWlh3Zk9IVXlQRU9wUGdJUzkzVEpnVndHQXRadkFHWHRDZlNuRnk5Z0pOR2k1S2d3Qzg3bHJtM3NOWDZsMnlPRE1pQjlydlhZUTlzTTNEZjAtQXFFdTFEbGk0bDNHQ1p6Qk82OE9ZZDdkSS1hY1pudUZ0REdFZGhmOXVaeENKaWZpaENaNjFBenlQVVFQVjl4Qm8?oc=5"
+},
+{
+"name": "The Japan Times",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcXpFR0FmNmRLY29SbWpSMWQwY3J4dTRQb0Z5eWRjVkdkWWJvQ2gwN21CSkNYSXp0aTFxY3dmUF92bXNJeHNsQTdPcWluemNCNzlWTEotR1psQXAxRGFqaXRlTlBEdVRYeDVjbXRnUUF2RnZiQzBkQ2plckRPM2V3dklPSU9yRS11UllKd1pjQ3ZfYW1yVnhYNg?oc=5"
+}
+]
+},
+{
+"id": "national-the-new-farm-bill-which-president-donald-trump-s",
+"section": "national",
+"topics": [
+"politics",
+"business",
+"tech"
+],
+"date": "Dec 26",
+"noRight": false,
+"headline": "The new Farm Bill, which President Donald Trump si",
+"summary": "Also reported as “Will the Stock Market Crash Under President Donald Trump in 2027? History Weighs In With an Unpleasant Answer.” (Globe and Mail).",
+"sources": [
+{
+"name": "Deseret News",
+"lean": "right",
+"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBlb2ZWSGY1NUU1RzgxbF9RV0J2RTFlN0hPS2dkaTZGc0xVcHp3c2pLSnRpS3lZTVNhcTdDZ2ItZzdYR2hHa1V4VXhYeFdMcW5PV0pybkFlaEpFVnYyZi05WjNlZTQzamhGbGctdUktU3g1cnc?oc=5"
+},
+{
+"name": "Globe and Mail (subscription)",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQU0Y1V0pUX2NXUkNvUmlIazEtblk2cm1xYzVuNEtCRE5tTVJlVVp2N0sxMlhnM1VPWlNMUXZKbkw2c1VTYlQxbHRlZWdmUzhjVnhnc202Z184UW95SFVMT1lVMnJBUmptblpHYVJRU0VpN3I1WVhDUHFVcExQN1E5UTNKek9JZ3RPYmwyVUR4bVZMS2V1ZTZDRTZyREVjVGhhcGRmOVZ0dWNxTk5SWUZnemZlSTdOdHBIcC1IdWZkXzJPQjk0VWVkZEV2U0VrVmE3alpvS0JtREtIUzRHTlI3NnBnemJmZjlBVnFrYUNNWDQ2SkdpVlNMY0o0dVlmN0xCNEJiSDJSUE16MjNObVdKZjM1eEx4V0QxY3pFOWFoM2M?oc=5"
+}
+]
+},
+{
+"id": "national-trump-and-federal-reserve-set-for-confrontation",
+"section": "national",
+"topics": [
+"politics",
+"business"
+],
+"date": "Dec 26",
+"noRight": true,
+"headline": "Trump and Federal Reserve set for confrontation in 2027",
+"summary": "President Trump and the Federal Reserve are on a collision course heading into 2027, as the central bank is likely to further hike interest rates despite the president’s opposition. (The Hill)",
+"sources": [
+{
+"name": "The Hill",
+"lean": "mainstream",
+"url": "https://thehill.com/business/6297114-trump-fed-interest-rate-collision/"
+},
+{
+"name": "Globe and Mail (subscription)",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNYWJIRDZ0SExpeFhqbFNJeEZQU21TaFF3SVdIX2FhQlB1Z18xdTlyZnJGNHRsc1dVeGQzNnZEc2VodGFrRml0N3NVY29FR3poY1gxenVKem1UVlN4S1J6WThGZnVOT0s4eWV3b0M1azhCTGE4UkprWjFiQ3hMMUJpak44c1VDWnFySVZGV1FMRGl5ZnRpRUVvSjhvcVBIVnZiMjd3WDFoLXl0aThuS2pKY2ZlSS1lVnFFVWFZd0FFN3NPY2dpeG5FYWdLRHFOVExaLXdRQV9STmdOX2xCRGx4VlBmRWpvUVdYNlQ4OFRkWGxnYUlXTjBkQXN2VmNZN2lOaGRaX3FSbE5XZ1RGb2djZWtTd01SSUR6X3MwclRMbTg?oc=5"
+}
+]
+},
+{
+"id": "hemisphere-waltz-says-cuba-s-regime-is-losing-its-footing-i",
+"section": "hemisphere",
+"topics": [
+"world"
+],
+"date": "Dec 26",
+"noRight": false,
+"headline": "Waltz says Cuba’s regime is ‘losing its footing, it’s shaky’",
+"summary": "U.S. Ambassador to the United Nations Mike Waltz criticized Cuba on Saturday amid escalating threats from the Trump administration to launch a military intervention in the country. (The Hill)",
+"sources": [
+{
+"name": "Fox News",
+"lean": "right",
+"url": "https://www.foxnews.com/politics/cuba-regime-shaky-losing-footing-un-ambassador-mike-waltz-says"
+},
+{
+"name": "The Hill",
+"lean": "mainstream",
+"url": "https://thehill.com/homenews/administration/6302649-waltz-criticized-cuba-regime/"
+}
+]
+},
+{
+"id": "global-iran-backed-iraq-militia-says-it-attacked-us-bas",
+"section": "global",
+"topics": [
+"defense",
+"world"
+],
+"date": "Dec 26",
+"noRight": true,
+"headline": "Iran-backed Iraq militia says it attacked US base in Kuwait",
+"summary": "Also reported as “An Iran-backed militia in Iraq claims it targeted a US base in Kuwait, and other Mideast news” (Associated Press).",
+"sources": [
+{
+"name": "Reuters",
+"lean": "wire",
+"url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5"
+},
+{
+"name": "Associated Press",
+"lean": "wire",
+"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXFlTDFXaEpXdzBEWUdXQkRGTHVRYjFNWDFqTUpNVldFbkwxNGQybVNBTnN5ZTNfSnBDV2lGSEFmalZ1TkprQ2k1bzRyMldQNTA4dkw2cl9sdi1ndEl0TDRWMXdfZjFMa2NxenE3b3VPWU91NzFQTzJfeU1NWENYQVZSMGNaX2ctalkzbFhVaUFqcFk0c2VOZUpDMlRhRW1y?oc=5"
+},
+{
+"name": "The Times of India",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQOUxMd19fZ1BvZGxPaHZxSmZWOEp5QXByM2JJUmJBVXlFVk5KUmo5NDR1WGw3M0xPZ05tcThiQnFoN2VRZC11dDN5R1NuaU1PVUd3dTROYWFOcjhEa3lvd3Q0NGJaeWhEWUJqODNTODVpSDJEN3UtOGt3Z3VVZFFTc3RUa2RXeEZOVFZ3cjRCUHRYT3FWN01xYjF1QjFob1JDTHN3TlZURm5fbzdycHpjWHFxa012c2lOYlRDQlNZcWQtZnQ1S3IzMnlZNU1Sa1hoNWpWejVTeEk3SERPbUV3NFBKdjI1SXktUHo4cVp2ZzY3WlZZcHRFeUR5MHFGLTJTTzNic9IBigJBVV95cUxOQW5LZjdlaUFJMEtWNzNxcWtDcmhqOXNRbzlWSmtyZWFsV2ZUZXJfUlhjSlROdnFEVl9XSlVtY3NDRktMU0g5NmR1YVh1bi1BX3YwVVFoZ1VOVDctOXpCbXJJWWM5eHh5a0hFRmJEMzMwYmctQ3RvUjFtclIyakNtS3N5ZmtERzV1dVNSYUx1UkFDRUVHZmRfWnZ2OWFGYnd6bUFGT2tuYjluX1pBVmFQVnlLN2x4bkJ5SUtjaFhFMmpoT09UWFlpQlpjbEJHeHU3QXpzVnM2QmFmN3V0YV9HRkJad3lJRC1oWXR1cmk1cWd3SlpKei15ZVBDR3ExZlVTMExRX09KNkZlZw?oc=5"
+},
+{
+"name": "Haaretz (subscription)",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPUS1jWi1oekFDNGZjRmctMTM2TmlnM1pDYTNIRWVzRXh2d25qcEE4SjNJcDExN1dDdzJMWUtEZHNrNkZ4aWRSY0N2c0Vib0h4aDdPUEh1RUUwc1BOV2JPR1pJX1hIN2p4S2tiX1pIRk56VWdiY19mcmNLLWNTY3pLenJEZ2JuVUdCSi1HTm5GTEVMNThUUmRDWC13VVRjMXB3Y1ZrU1BWb1VlUEpLYjNTa1cxVEhWSGFINjlzUTV5Sm0wbUFWRC1aRUxyNGtvZDVLdm53WDFCVF90NFFCNGhnNnZPWDllZVZ5cnpKVDhncFdwM1JnQ05wallkTlNJUEJncVFGVEJCMA?oc=5"
+}
+]
+},
+{
+"id": "global-suspected-russian-plane-near-porvoo",
+"section": "global",
+"topics": [
+"politics",
+"defense",
+"world"
+],
+"date": "Dec 26",
+"noRight": true,
+"headline": "Suspected Russian plane near Porvoo",
+"summary": "Finland has accused Russia of violating its airspace for the second time in a week. The Finnish Defence Ministry said a Russian military aircraft was detected over the Gulf of Finland, near the southern city of Porvoo. (AFP)",
+"sources": [
+{
+"name": "AFP",
+"lean": "wire",
+"url": "https://www.france24.com/en/suspected-russian-plane-near-porvoo"
+},
+{
+"name": "Taipei Times",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Jem9NczNFZEdRWjJya3BvM05DRlB5b1JZbzh0NV9FbXE3eE5uN0RuZkZDajZvR082bFBLX3luZUpQY3paamNhd3p2U0RFVEl2WkN4TURHMnh2ckhvdFhwZDBybVkwUWRfbVRDUkR2N29kZzU5MUgtWg?oc=5"
+},
+{
+"name": "Kyiv Independent",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTEVMdEtFUkN0TTEzTmQ1ZERRaTdwYlBwci1tZU9HbGQyT3E4X3FQSXhpRzNCRi05QkMtX0tlajk4aGhHV005V01nQlFucTQzWnQ3RjNxc1NKVWVzNHJfR0xUb2kwQUJZZHpscjZ1SzRPWTV3a3IzSHVHMXdDcXN5b3RqZUNwd0dnTk9UWmF6VmtOT2FuazRlTm5lVElWVmZYRXZqRjFOSTlZVzR0S3Ywak9DNXMtbGhkeV9LMjJB?oc=5"
+},
+{
+"name": "The Defense Post",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRmxuMGxIalU5UVJPMkpTSHAxT3Vka2xac01GZVdtVGVsS09oemFhWjlhU1FqX2dTOUppSVNXUmV5ZWlXQWhiVHdIZi05bmdXM09JMzhWNUt2UjhlVVNsR0VBY0N1SDBrcFJvb3ZHYWFNdXJ4b1o2ZWhqQnpYWFdBYWNhcFZudmEtZWJWNm9qMWlaZXpPQUVSeElLLVJ0dmxyWkFpa1V5eV9YUHRWcWtVZVgxUzZzeVVLNXpV?oc=5"
+},
+{
+"name": "Euronews",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQblNqTkdjd1FmaXRlbXNoZE43NEo5NFd0QXNvZTFfZk1CV2h1TEdZQmVFa3lacndFbHBfM3NsTlpWeUFWbEZLR2JRN2lnV2VBVU0xSnVXZGZpbTEwLXN0MGc1TzBSank3WlM0cW5XSTh0UzE3NlR6bXczNWE1TS1XOVJRRlhMWUxZalhjajNseGU3cG9odkRSTkVjNHpZZjlLbVBvUmZfRy0zMHFCQzJEMDhQekI1M3VvWUJKU1psamM?oc=5"
+},
+{
+"name": "The Guardian",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSWhEVUZiY3EtUk1yMDM1T0tVRnEyb21RajFXR1liVEY3ZC0wR0kwZHprYlc1WXNVRjFCNW12TTBObDVlRW1yUTNUZDl3SHhIbVZWNFNaLVNTZ1NETmFmYzFmMG9Qd2dSc3F6eUdjbXc2WXdNY2tRLW92ZnAyUlEycmxDc1FaVWpkd096Q19PR3h1VGYxZTI3OFBZRHFsRU1nd3VSQTlPUTcxVUU3Y29CeC1ENEkwMm1ELURnQ3p0V1M?oc=5"
+},
+{
+"name": "Kyiv Post",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1uUElNbzVJR3ZnSFd4M2xHTVFZRUFWM243SE14RXZlQTNxZTBWZDU3OU52TXNoYWE2QmxZQ1dMMTNMM1NHTVlNbWdMYw?oc=5"
+}
+]
+},
+{
+"id": "global-nigeria-stampede-leaves-20-women-dead-during-chr",
+"section": "global",
+"topics": [
+"courts",
+"world"
+],
+"date": "Dec 26",
+"noRight": false,
+"headline": "Nigeria stampede leaves 20 women dead during Christmas food distribution",
+"summary": "At least 20 women have been killed in a new stampede in the northeastern Nigerian state of Bauchi, the state governor and police said on Saturday. (Global News)",
+"sources": [
+{
+"name": "New York Post",
+"lean": "right",
+"url": "https://nypost.com/2026/12/25/world-news/a-crush-at-a-christmas-charity-event-in-southern-nigeria-leaves-at-least-19-dead/"
+},
+{
+"name": "Associated Press",
+"lean": "wire",
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaXJYUWxGeWhzRHVGNm5fVXVNVDdnZkdnR21kSmhjdmNCNFN3NHBQa09MZWVIaW56OEVCbUZlZDVkSW15SkVRQ184NVBDSjRNZWhjR185cnJnQWxBblQ5dmg5X0VwVU51MkQtVk5tek1BN3RRSGFrMVNRQWd5b3VQU05Md24yZUU1dV9BN0RObjBYd1RISGNhSg?oc=5"
+},
+{
+"name": "Reuters",
+"lean": "wire",
+"url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSm5ScldKSHRnRzVaLUZRV2MyQ2xXcHlMa2k5Y3p5YjE0TTg3UHVCcktzZm05SGNDX3lfVmZSYTExV2FKMkN3clJTcFBwZ0xJUTRBck40cGlqWHF6NVpQcDQ1M1RkOGRhaGlSQTNST3NxelRiSkJGX25SNXNzMjZHOW5zdVcxRGY4cUdVSUNyNG16MG5semQxVUUyMldnNzdGSl9peElVdVZ3WGZkV05iX01UbEQzd1E?oc=5"
+},
+{
+"name": "CBS News",
+"lean": "mainstream",
+"url": "https://www.cbsnews.com/news/women-killed-second-nigeria-stampede-christmas-food-distribution/"
+},
+{
+"name": "Global News",
+"lean": "mainstream",
+"url": "https://globalnews.ca/news/12207252/nigeria-stampede-leaves-20-dead/"
+},
+{
+"name": "The Times of India",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRTd0M01yaXo4Tzc0b2ZwckZpWW5DUlE0cHJFSE5xU0RIQnlxSU1lc1pNSk5XYnBDaVZqc2lFMVZEbkN3TUo5RGdSN010bm1TamFzNFV3cWJVM1BXSHlBa3NjODg0eTY0WHpxaGxVRXUxem5xRHk0S1RsZS04anJPMWFIMUF2UExNNjU0aVpUVnVFblE5aG1jWFNhS0NYTHJfUVYyc2M1cElVVDByVDdtSmY3bFl2Y0M3TC1uV21HQTl3V0pGSjA1Q1pIeXY2YzB6eHpSVEs3dWdBelY4dlZNLTlnY25CbFlCbHl6MDZ30gHzAUFVX3lxTE1Ocmx1TVd5WGNrTC1DWWVMeUJyeU5lMU53N1haNERNa0J5WWZJMG9nX0R2MTNabGNZNW90U0JneVV4dEk3X3Q5V3I0V0kwVkdzM3ZaZnZtdGdtN2pnejVScVVtc1cxcUI5bTRxT0hvck93R1pSVDZENWd5S2l6aFBYQlVQeEhOTDNOYmJKLVp1WEdMZUZYWW40bzhYeC11YTR0WUZtQWxvZ19SVDNpMFFrdEJhNnhWV2o5SXVMTldpdFFrQjZ6TVZZNk50R3Nqak9MQ2Z4MkNtTTdmLUFUQi1qMkRVbE10ZUtvMnFlazdkTXlvWQ?oc=5"
+},
+{
+"name": "Deutsche Welle",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxON1NoRHdHaGJleGZDS290VzVrN216MVJEN2xVcExrSXpfS3VPNVJhMnRlYUVwdTVMWXpHN3AxX043U3RiRjFOVTRtRzdVMEM4ZVZzdTdUZjVUa3M0Z0huSjk1WGh1S3oyT1EtQjUxaEhpZWI3ai0xbk1JMTA0TkFCNGlaT3h4YUXSAYcBQVVfeXFMUEM2Tjg2OXA1NDhlVW5DZUx0Q3I4T3dQVmt6OGg0LWJGeml6Q3djQ3JXd2hmQ1FQVFhkSUROazAxUXZBX3NaM1JCUzc0a0RHSDU5eGhJcWt5NFN4cWZWVldFMVBaSjFCQy03dHFnR2RUZWw5X0FYODRPU2ZhR1RHTHJ3WGpjN3Q0?oc=5"
+},
+{
+"name": "Al Jazeera",
+"lean": "mainstream",
+"url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss"
+}
+]
+},
+{
+"id": "global-thousands-protest-in-bangladesh-as-ousted-pm-has",
+"section": "global",
+"topics": [
+"world"
+],
+"date": "Dec 26",
+"noRight": false,
+"headline": "Thousands protest in Bangladesh as ousted PM Hasina set to return from exile",
+"summary": "Ousted Prime Minister Sheikh Hasina plans to return to Bangladesh on Monday via a land border despite facing a death sentence. (New York Post)",
+"sources": [
+{
+"name": "New York Post",
+"lean": "right",
+"url": "https://nypost.com/2026/12/26/world-news/bangladeshs-ousted-prime-minister-sheikh-hasina-to-return-after-exile/"
+},
+{
+"name": "Reuters",
+"lean": "wire",
+"url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNam9zTlNfWHExZy1HODQyR2Q4OGJVMThjRHVxeUp5Zk1xTGs4X21wbFdSSWoxVnhabU5ZNVdsTkxvLV9uT2FkMW9zaGRjbmktZ3VzNUV2enNQc1ZXeHRRYzFnR3pfblo2MXEzUFVhTVlMRjF4RnFqekY3cVlMOXJ0dUFHMXlfbWdUdVhaVEVPYmEtdXJBZlE3NzF2ZkJ4Nkh0eXdjQnFMMUpjMDZubnlIYUR0ako?oc=5"
+},
+{
+"name": "AFP",
+"lean": "wire",
+"url": "https://www.france24.com/en/asia-pacific/20261226-thousands-protest-in-bangladesh-as-ousted-pm-hasina-set-to-return-from-exile"
+},
+{
+"name": "Associated Press",
+"lean": "wire",
+"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObU52clE0eDVTQnRMYzB5cmhuVW9XU0xQdGtaMnFnbC13ZWhyQUNpUm1hMnFwcmJkQVJOZmdVSnN2V0NOMVdlcGVRaWhobWxaQUF2a2hyeTFHQ05wYXhHU2xzSy12M29FZjVqcDNRZzg0dWE3WWpqTXNDVGlwZXBKZVMxZ2JyZHlyby1pN1ZUSWlrZDVWazhxc1pDOEV6MUY3ZDNtWXZB?oc=5"
+},
+{
+"name": "BBC",
+"lean": "mainstream",
+"url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss"
+},
+{
+"name": "Deutsche Welle",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWE9yVG1ManZCR0xDWV84elRfZ2VOYWlvNmhTME9pNDMxUW8zOG5adlF5Mi1CVk1NVng0cm5ab2dHSGViUXdyNUpHWVZmMHV5S1ZPbUFvakZ6bUFyeURjSFVnWHFpMUcySUg4bkhuS25pbHFGZlZwWWNoNHVQMWM3SHVGRGd1alo5R201ajRxUU5aNXlJMUHSAZYBQVVfeXFMTldRS1NzelprMUtwUnhCZnlOWDlnQkQzODhPLVFCbDN1NUZXbTJMMWJLNndhX2plLXp0TG54UkFxWmVWMWNLRlIxSTJVUWJCekpZNE1Ca0dweHR3N3NFTHRVZUo5QWE5bjBvVE5lcG1XenozNV95NnNWOGVNM25YVWF4cmVkTnZxdWtmR1U0R1JNNk54bGdn?oc=5"
+},
+{
+"name": "NDTV",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbHZBb3hMT2J5dTMtdU80MFRuWm1XdmJ0MEtrVlB0UHlfVVJuMUljYWEtY2tpbS1LdUxuRGlENm5vSFkzcTllbkxTeTllOTREMF9iaFdEM3JUc1l6ZTBFb1A2RWtzR3JFZ3YwaWNPVnlQWm5YUWc0TUtxQm8wRDh1b1BBdzRJMnA1UU1GQ0ZCdGZhM1RhUTRkLXB6dkduZ2ZnWG93X0JXRGg5OHdRc3NUMzVwei1Fa1ZaVmxXTzlEb3hCVUlMc3hFbVQ5R3pfZ9IB1gFBVV95cUxNSlIyMzhXbFdIQ3owY3ZoMW8tMmtaS0ZsZmJLM0EtYi1nTTk4NzJ1di0tb3NMQ0dGVkEzbXBCdVFSQkp6amduU2dRV3FEVlJhNVBycldjTHlsLU5sUm9tTUJiZy1fM0VVbFY0Rll3VWxpdnZTSlBsNWNCSEw5eEpNNUdRc1NRb3RDQjYtbEt0MXNOb1ppWHRMcHotX19PUlVkalJUZHJVQS14MWQ1dVlEV1daSkd3MlZGS3N2SWx3VzdSOWhSb1NoTzIzS2JQbXRmSHd3ZnBn?oc=5"
+},
+{
+"name": "Al Jazeera",
+"lean": "mainstream",
+"url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss"
+}
+]
+},
+{
+"id": "global-pope-leo-king-charles-caution-against-rapidly-ad",
+"section": "global",
+"topics": [
+"faith",
+"politics",
+"tech",
+"world"
+],
+"date": "Dec 26",
+"noRight": true,
+"headline": "Pope Leo, King Charles caution against rapidly advancing technology in Christmas addresses",
+"summary": "Also reported as “Pope Leo and King Charles have the right idea about Trump and AI” (Taipei Times).",
+"sources": [
+{
+"name": "Taipei Times",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52NHR3bkVZRjludUV5ZHpnS3lWZG5IcjlOVENHNk1QLXp4MHQ0Q1cwcGFoMVhKY2c1NVlHWUJXQkR6T1NTTWJvYWh0X0RMMThmMnptVHZJal9DRjRVQmRpSFFaNU5IZ01KcU96QmE0Qy0zakxjY1hEZEZodlF0eDA?oc=5"
+},
+{
+"name": "CBS News",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVzE2NDNWLU94aVRVcXIyQWhhUUxCbVUtS3ItRlQzTG1pZ2VWaXBHQm5PYVNGNC02SG9ma1M2TjJKRlcxSHhKUWM2dFVwUS02NEtCcnZ5cXpVMGd2ZEp0UTh4emJTaUdlaDltODBmbHcxX2FudUc3ZjBjUnBhd2RvUE1fcXEtQmtwT01SSkRoeUx5Mm94UXQ2XzUwc0hjT1Z2UVh0VXRPeTlNTTFQVFlZUUIzQXI2WE9zRlptd1lfLTUxQnhuUHc?oc=5"
+}
+]
+},
+{
+"id": "global-sudan-says-ethiopia-s-aggression-through-rsf-is",
+"section": "global",
+"topics": [
+"defense",
+"world"
+],
+"date": "Dec 26",
+"noRight": true,
+"headline": "Sudan says Ethiopia’s ‘aggression’ through RSF is a ‘declaration of war’",
+"summary": "Ethiopia denies involvement in the war as fighting continues near the al-Qallabat border crossing in eastern Sudan. (Al Jazeera)",
+"sources": [
+{
+"name": "Al Jazeera",
+"lean": "mainstream",
+"url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss"
+},
+{
+"name": "The Defense Post",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeTRjbmNiVEhoM2IwS2JiWFM0X2xfR1ZjR0R3RFlnWm0wVE01b01JdTl2OG02dWE4blpwbTVmdlotcnpIUV9weG1PUWRjbnpPelRfUlFmVXVqaGpDWDFhZk0zcWJMbl9teVExTkpzTzZMY3hfbjN4VVgyYnpLaW56UEkwOW4zR1JvaUdMMUtyTDctd0twQzJWU2hpeG1Pb3BPaXFB?oc=5"
+},
+{
+"name": "The Times of India",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRHgwUXNpMG9pNlZiR0NYRWFQUTdFc0QtV19jcFdZQWhPcG5FMF9Xa1lhV0JMMUlYZDdPaDVPR243bDdxNVdwMGU5MVVncGhBZU9XamtmVWVjaGJQUXNvQXJ5WmQzNkxHY1BpQ0xDTXR5UUlKQmFfQjRocEp6UjJyVWJBX09tLXYta3plYTVHUzVjeEprNVp2Tm56X0FWbGFFcFRpWGNBQ0hFTlB6MG51WGlaQ1UzWTdxS3NpQ1JIbFVFMDJYb1FqRUNhaWxmMkNVUFk0bUJpXzd2RkHSAeABQVVfeXFMUEwzWVF2QWM5SlhrWmZrYVQwYW1IanNycW5EY0FEeS02d21aaEF4TkU5Vk13N05NOVByUmxvbThNS3JwNXZYeXYxaXc5ZmV2V0pKdTRaTUctT3BuY2dxLUM0NFhlM0JxNVJEY2t6S1c5TFpCOFlhT2ZCR0Z3LTF3QmZNdkgyNjk5ZWZ2azhZbzNhWGR5UFdhT2UzQUdRbDJWUFdoUXY4eFJvb1VZVkNaSFNQdEs4eDMyOVFCSXhndjJ2dDB4ekRCSnlwb0RmMmJLUGZDcnlzYUlTdE5WZWNueHc?oc=5"
+}
+]
+},
+{
+"id": "global-nato-vows-to-bolster-eastern-defences-after-russ",
+"section": "global",
+"topics": [
+"defense",
+"courts",
+"world"
+],
+"date": "Dec 25",
+"noRight": true,
+"headline": "Nato vows to bolster eastern defences after ‘Russian missile’ shot down over Finland",
+"summary": "Also reported as “Nato to bolster defences after suspected Russian missile shot down over Finland” (The Guardian).",
+"sources": [
+{
+"name": "The Independent",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQmRPSFl6dlJPVHRuclNiYzRhYWEtbGgwZVYxdDYwTjRrWHQ0cWJ4bFBzOFRyamNSUnZvb1dscVd2eTExOFNRelRKdXNkQVFSbU8zc3VMUE5tS0RCY1pvQ2JBU0xYSUJPTEphRzhMS25iU2NUYWVkMlZ4bl9hYmNvSHpHRG0wRThSOHZibVE3ZVpjTV9jdkktYldXaTNWN3N5YlpVWHc1WlhMTHAweVo3c01pZHc?oc=5"
+},
+{
+"name": "The Guardian",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNTUzRzNXYjJ3ajVRRkVwZ0o3SEo4Yi0xOWxKVEFUbUllUGt4dDY2VkV0c21RcFpZclAxOHFxNElKTGVsRUdGRlhDVDEyRmtOVl9adlFJRVZXa3R6QlNhcF9rZDBjLUpyTVlXTkNDd2M1MU1lR1F2ZVg5Si1GRF9DVkxveTNCZmZXUEJDWGNFT3FoUkxyaW5VTVRyU1RtWDBaV0I4d3RSZ01qdHpCMlpFeVZMTWFiY28?oc=5"
+},
+{
+"name": "The Times (London) (subscription)",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPa09QejhvenlGbjhYVFc0bXVQYTF3dUstanBsek9MWUFONFE4c1piT1lYRE9DUVpPdjJiOHFiNHJtZ2RSU2ZpcGpXNlpHUDhaYUwwNks0bVlTSlh1aGt2VVlzOUI4dnZvQ3dfTGZRWDVDckdkTlY0QlFOc2JzWjlmTmRQVUJoTktFQnE0TlBBcw?oc=5"
+}
+]
+},
+{
+"id": "global-indonesia-denies-planning-to-buy-s-400-air-defen",
+"section": "global",
+"topics": [
+"defense",
+"world"
+],
+"date": "Dec 26",
+"noRight": true,
+"headline": "Indonesia denies planning to buy S-400 air defence from Turkey",
+"summary": "Also reported as “Indonesia denies report of planned S-400 air defense deal with Turkey” (Times of Israel).",
+"sources": [
+{
+"name": "Reuters",
+"lean": "wire",
+"url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQmVSMG1yS2V5X3pPQmJZcEZJWE12WjZIZ3NQS0g3TnFQQ3dvWXA0TE5ab0NTeXdiSDlnLVZES1RzUVNYZU4xVXQ5VWZKRGV0RkY4aEEzNEhhVTlOXzNGSmxiaGRsQklZa2IxYU9HY1JTWGZBNWRwOFRaZklxckx0V1NxN2tUSFJpc00yWEd3NFl1eGdhZW9BNjctVk5pVk93dW5pVmY0WlJJckVJNkE?oc=5"
+},
+{
+"name": "Times of Israel",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVEp0WC1kQ043ZDdfdmRUaWF5dWl5V3hhZ2hfbllEaFVycFE1SENNbmUtUkwzVHljWWxSSVpWRkpmeEg1TmVWaG1Bd0RldmtqQnJkWGxCRUtiV0tOMHN2VHVsUzJnTHo0UlA4elVSakhudG9vN2NFcS0yczFZNlEzRXl6UXhORExUVG02NEFoejZBRmhUb1EzV2xidnk0VFJRZkHSAacBQVVfeXFMUEMxcTN0d1ZZbG9kNU9UdXVYbUtnY1FnZ0JIOXhfRnI3dktydExjeWdCVzYySGJybVc0SkFOWHJxelFnbVk1MDAyS3c1c2xxQWNES3F1eVVWUkJjOG5vQUZHSmMxbWJWM2VlRmtMWlBjMWlQQ3JTTGlIRGpKVl9UVjhmYlBXWHB3WE93SnpPa2xkbDMzTV9XNHBTQkllSi0wdHhJZ3RtZW8?oc=5"
+}
+]
+},
+{
+"id": "global-javier-milei-says-trump-will-help-argentina-take",
+"section": "global",
+"topics": [
+"politics",
+"world"
+],
+"date": "Dec 25",
+"noRight": true,
+"headline": "Javier Milei says Trump will help Argentina take UK's Falkland Islands",
+"summary": "Also reported as “Javier Milei: The US will help Argentina ‘recover’ Falkland Islands” (The Times (London)).",
+"sources": [
+{
+"name": "Newsweek",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE90ZTRNYjZGTVpvMVUtaTVfZ0paSDgtUHU2ZGJ0eWlQd19INWRxQjdUSWV2bUN4dGlwakd6OTJldk5pd3FRekxpejV2c1R0ZE4zUExPOEdyd3MwWnRxNFhZS3N5NWR6ZkxGMzJlbEZ3NXNNdHUtTi1Vaw?oc=5"
+},
+{
+"name": "The Times (London) (subscription)",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPM3Zld2dzZDMwWmlWWUlvbF9QSEtWRDlMTUVFN0NzVXZTLTFES1BjczNOalBhTkxmc0s4dlZvbXU1RzVabXB6N0d1VEYwWjczeHUwcHY3NXgtclF5RndTUkFfQURnQlhiTEU0VzdOYVA1cXN3ak0zaXlySFp6WUJGWUpFXzNjRTI0UldQb1dOMlFRNTlhcFE?oc=5"
+}
+]
+}
+],
+"held": [
+{
+"section": "local",
+"headline": "List: Columbus-area restaurants that opened in 2026",
+"why": "Only NBC4 Columbus (WCMH) so far",
+"url": "https://www.nbc4i.com/news/local-news/columbus/list-columbus-area-restaurants-that-opened-in-2026/"
+},
+{
+"section": "national",
+"headline": "Inside a nonpartisan push to stop 'fast food' anti-Israel TikTok myths from infecting Congress",
+"why": "Only Fox News so far",
+"url": "https://www.foxnews.com/media/nonpartisan-push-stop-fast-food-anti-israel-tiktok-myths-infecting-congress"
+},
+{
+"section": "national",
+"headline": "Pentagon Memo Authorizes Nine Military Flights a Week for ICE Deportations",
+"why": "Only The Defense Post so far",
+"url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd3htNkhLTmUyZlBpdDFtcEhKbGVXdlA1ZTFybVpWTjA0Rkx0cDZaZDgxdFp1bUlJZHhLZmpYc1pNdlF1VEIxUmdEVXFLTWpHZnNDV3dmczA4Tm45cS1sY2ZGVWJHY1ZpVldCeGt1ZUNIQmN5a0J4SG9USmc0eHNqQzVtWFkxWUFuTWtoak5LRTdQU3M4NzZUU2pOZVNYNC1jMUNCc2dtVS1RRERLNlc2bWZWQQ?oc=5"
+},
+{
+"section": "global",
+"headline": "Hanwha Systems Wins $48.5M Contract to Jam North Korean Drones at Border",
+"why": "Only The Defense Post so far",
+"url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMWVGU2hBQUFSbjhTNE5SVGVKbW1iMm55dTh5eXRiYW9QTWR0M0IxUmRBZXUzdk5CM0ZoczZhZWY2R3Nsc0w1QVppVWNtMTV3a3RTNG15QUtUSjRfdkd1VTNHalFrS2toVWtvNHpjcVJfZF9EUlU0WlZUU3plNjVkZzFLTW9ocUN2U19NaWpRTjZhS1REYkZuMTdOakRkNkJzZ0lyS2h4THFIcHlEVjJ3?oc=5"
+},
+{
+"section": "global",
+"headline": "Four tankers catch fire after hitting mines in Hormuz, Iran’s military claims",
+"why": "Only Times of Israel so far",
+"url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNR3Bycl9GZ1B5bWxqdjFIWWF3cmFyOHdQcGFaVDh2ek83X1BRejFiU2k1cG5VOHlJbjZLbHFkU2lqbkhqQ3pvNHoybXV4aFIzNFNHQnNBRzV1MW42M1FFWlN0RDRSU1lZaVpGaUt5eWVpNk5Ka1dpczFNTFlGX3VLNHBPOVdVNE1QUG5razNLbkpScUpySk9FQ0JQY2trLXpUQ3hIZFlJOEJfbE5wRjg0eTRLUE53QzZhMjNUczNB?oc=5"
+},
+{
+"section": "state",
+"headline": "K-12 in 2026: Ten Commandments, fetal video coming to Ohio schools",
+"why": "Only cleveland.com so far",
+"url": "https://www.cleveland.com/open/2026/12/ohio-schools-to-show-disputed-fetal-video-may-display-ten-commandments-top-issues-from-2026.html"
+},
+{
+"section": "state",
+"headline": "The surprising gap in Congress that an Ohio freshman just filled — and why truckers across America are grateful",
+"why": "Only cleveland.com so far",
+"url": "https://www.cleveland.com/open/2026/12/this-ohio-congressman-couldnt-find-a-trucking-caucus-in-congress-so-he-built-one-himself.html"
+},
+{
+"section": "continental",
+"headline": "Canada Takes New Step to Diversify Trade Away From Trump’s America",
+"why": "Only Newsweek so far",
+"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWU5KbXhTZVREckpJOURncUNOaEpmY1lnNk5VS0JtMV9Ibk1USDFJSjZ2dkg5QnQ3NTY0RHoydFdoVEExcHJYbjBTZXdOUGxmcDhidFlJbnk3eHhkakVsSkpGZTMxYjZJR2tUQUMyYmVwWFBzZElzZ0hGOUxMQ25haVRGR1N3YnVx?oc=5"
+},
+{
+"section": "national",
+"headline": "‘Mr. Secy, We’re Trapped In Iran’: Navy Veteran Shows Absolutely No Mercy To Hegseth",
+"why": "Only The Times of India so far",
+"url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPV1JtNnFzaXpseS1lQ0pvSWg0QVNBVjdoREl6Ylk3NlQzQWJTdzFjak9nOUhhR3BOUHpYZ3dmSElLWVN2bHl2dmxJdk16QmVYM3h3Z0VrSWtfdnFMWUxNTkpLeG5sY2JndEQ2aEVIaHo2QWRfdWJmNUpqVWpsNTNXcGFGUzYzVmhPdzc1Uk5XWFV2ZVl1U0lHV1hIYnAtVWhIenU4VkUyZTBlOUFVVXFKWXMxNzlmZmZUOW4taWpIX1pFTVpQWVdHQ1A2cHI5OWZGLUw5WVFzZ3JwSjlMM2hpelo4NURKOTRxYlNsTkVsLTNaSVN3OVBDaNIB_gFBVV95cUxOZFNZam15U1JXMnNTRHpGbHUzTHpZUWpETnhLUXJ6Y0lJclcxR1JwZTFCZUFXaXRlMUpCN3RaTTNZclI3M2dzRER5WmFheEJ4VjVBREpzM3lLSU1TUmM0RVJMamxXUlNVZElScFdrdmZqZHA3RjlyTmNjNFc3VFFLUHJoZU5xSzExakF2TkFPTDJ3R055VU03ejVvVVJBTWM5VUhibW5kNy1zX2xOSWNMQ1ZmdFlZbWNWTEpJVE9MYXdkR2VROVZHbmRiZFBfNjJxOS10dm9obFc1WE12Mi1jLTdoTVE3cnZuc3lrb19xSkk1RkQ1WGxFeExXRUI3QQ?oc=5"
+},
+{
+"section": "global",
+"headline": "Inside a humanoid robot factory in China",
+"why": "Only Sky News Australia so far",
+"url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYmhRSFdWMDdKUV80aWMwcHVKbXBSejNPTzh3cUUtblhJTDFaWExVY1JNOE5QUUN5WVN2UHl6cDlWTUpzQ0dnYWliVlhTV1MycWFtalh4MnEtc0hQbXRIU0JEZV9jTFNfbjNhS2NieTBPM1p1RnhHVWRSTzk3bnQybHNTN2RJWjVDZkFQbFYzQ2ROOTdCMzRmRTFnTU03VnV0QTZVYkIzWjdueTVTWWFKVmlaMUVUQVh1MXlCbkhqeUxwLVI0WTRVQ0dLVUdnUHfSAdQBQVVfeXFMUFJ0b3RYMHloM0Fob09idGt0R2hEdTRqcHdiMUgyVG5zTHlicUJpWF9uSllCZHRyRGRXNnlhYmwxUU1Zc0l2ZGY0ZlN0dkZOSGRlbFNYYTY3Q0R3eUh3RGVqTWJkeVRpQklNVjg5TUt3SVhLeXBrQ25JZVA2aHUwbEpkejFITDVoSzZxM1hSVm1wZlVjYklMbkk1d0JmeEhOc1VKSkRrVjVaUFZsdXNiVWdXWHJOZkVXVldncWdJMURrNXBQVjFqaXpQWF9zWkMtMkc5cGk?oc=5"
+},
+{
+"section": "global",
+"headline": "Iranian MP boasts of holding global economy ‘hostage’ at Hormuz",
+"why": "Only Iran International so far",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jUGpzeFhHS2M4UVVtV1hvV29oWXIybVRyMlRzWlRnNDk1UmJHLXJabHB2Snpwa3hCYmtXSl8wZnQ1WC14cXplb2E4MUFkdmhPUGc?oc=5"
+},
+{
+"section": "global",
+"headline": "Have some Christmas courage, like China's Christians",
+"why": "Only Christian Post so far",
+"url": "https://www.christianpost.com/voices/have-some-christmas-courage-like-chinas-christians.html"
+},
+{
+"section": "global",
+"headline": "First Boeing 737 MAX Delivered To Brand-New Australian Airline Taking On Qantas & Virgin",
+"why": "Only Simple Flying so far",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTE92UjJxeUZYcHh3UWlRYmRqX0lRa1JXRFota2g1M0YzSFg2eFM3SnRfWjFyNFRUSGhnQlQ0UU5sSTJ3YjN5Y1BHU0JEMWw0MVoxcEMtYk1UNkp2bHpZMFVDRmt2U3pDOGhVMk1HQnBmcUFQZw?oc=5"
+},
+{
+"section": "global",
+"headline": "Turkey Launches Pair of Kamikaze Drones From Frigate in Coordinated Strike",
+"why": "Only The Defense Post so far",
+"url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYUNUZ096VGYxQUo3Vks5aUxuUzlnUjJDOHFYWmU5dXJCU3pQV3pabm9MQzd5TkNDZnpRLW5CekNqeDI5S1g5bG1GZEY1R3E2MWFKMHZhdHNzYkRtN2pSZ2lyMVZ0YWNvOTFRS193MnBKNjJnSWxKc3l6SDJhLXJ6MlIwNVNTaDZ0dC15b2R3c2tES3NTanNwbmVlbmI4TXJvWjhIOW5MbUVQS1lRcEJDUGVXcw?oc=5"
+},
+{
+"section": "local",
+"headline": "Person killed, 3 others hurt in crash in southeast Columbus",
+"why": "Only ABC6 Columbus (WSYX) so far",
+"url": "https://abc6onyourside.com/news/local/person-killed-3-others-hurt-in-crash-in-southeast-columbus-ohio-winchester-pike-schwartz-road-watkins-refugee-hospital"
+}
+]
+}
