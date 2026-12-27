@@ -1,0 +1,1165 @@
+{
+"id": "2026-12-27-am",
+"label": "Sunday morning edition",
+"generated": "2026-12-27T06:38:11-05:00",
+"stories": [
+{
+"id": "national-polls-open-for-serbian-presidential-vote-in-wake",
+"section": "national",
+"topics": [
+"politics",
+"business"
+],
+"date": "Dec 27",
+"noRight": false,
+"headline": "Polls open for Serbian presidential vote in wake of deadly factory blast",
+"summary": "Polls opened on Sunday in Serbia for a presidential election with a student-led movement seeking to cement its historic October electoral victory over the long-ruling nationalist party. (AFP)",
+"sources": [
+{
+"name": "Catholic News Agency",
+"lean": "right",
+"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeUJuMXFEekVrVjRFb1hucElhelZ1VUxhbzFfcEVxY3JLa01HOTlzNXZrYnVNTU1pVUtZN0NER1pManlpbHBTLWdENnlRWnc1Z09CMHhPRk94X2ZFZEkyb3U2c2hvWE41OGVPTHNyVFJBbWNwSGhvandkZjFqQmdlWDRCVkZsQTNuckZSMkZnN1hiYmswMkRnZVlnUzBsdW5W?oc=5"
+},
+{
+"name": "AFP",
+"lean": "wire",
+"url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign"
+},
+{
+"name": "Associated Press",
+"lean": "wire",
+"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0tGejBuNmVVT3JSMlJJVXpHcnBYemFlYXhBY2FfMThIWjFfcUhBMi1kYjJhUVpCT0k4N2UycDdXbnNCSG5kcjRjbEMweFFmMng0VkNmelZuX25EZGUtd195bWtRVzcxSE9HS3ZzOVBDMU1oNFIxN3hBTXFBUlZzWkpaM0tOX0k5WDBpRzdrRUhzQVRjOHdfbmJfdnNDb3F6Q0k1NzlR?oc=5"
+},
+{
+"name": "ABC News",
+"lean": "mainstream",
+"url": "https://abcnews.com/International/wireStory/serbia-votes-presidential-election-wake-deadly-factory-blasts-139192629"
+},
+{
+"name": "Al Jazeera",
+"lean": "mainstream",
+"url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss"
+},
+{
+"name": "WDIV ClickOnDetroit",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcTRTZjBwV2V4MjA4OVJpMWU4VFVsV2llT0w5a29Rb1czeTkyVG5aakZQZmxnUm1mbFltNnc5MEp4UXJrekw5NkpERThOYkg2V0YwTGJZbUxRX1QzY0t1TXk2QlhDV3prTEY3UjdDUm5IdlRpWldxZ2NWUUQyV25kMVJBbXRNOGdQUmduQWIweVZWUjczWW5WcUFfWWVuNEl2NV9Va3h3dDJKU2hmUnR4RE1OcWlFdDRxWFNoREJUTzlLVndwTFQzN1RzSkFPMGEtNnZjNDBn?oc=5"
+}
+],
+"top": true
+},
+{
+"id": "global-hezbollah-confirms-death-of-chief-of-staff-in-is",
+"section": "global",
+"topics": [
+"defense",
+"world"
+],
+"date": "Dec 27",
+"noRight": false,
+"headline": "Hezbollah confirms death of chief of staff in Israeli strike",
+"summary": "The Israeli military says it has killed Hezbollah’s top military commander in an air strike south of Beirut. (AFP)",
+"sources": [
+{
+"name": "Fox News",
+"lean": "right",
+"url": "https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut"
+},
+{
+"name": "New York Post",
+"lean": "right",
+"url": "https://nypost.com/2026/12/26/world-news/israel-targets-hezbollah-chief-of-staff-bilal-abu-issa-in-airstrike-near-beirut/"
+},
+{
+"name": "AFP",
+"lean": "wire",
+"url": "https://www.france24.com/en/hezbollah-confirms-death-of-chief-of-staff-in-israeli-strike"
+},
+{
+"name": "Reuters",
+"lean": "wire",
+"url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5"
+},
+{
+"name": "CBS News",
+"lean": "mainstream",
+"url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/"
+},
+{
+"name": "Al Jazeera",
+"lean": "mainstream",
+"url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss"
+},
+{
+"name": "Arab News",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd0FzVk5KVWE2djhMWFFzT0cxZHRZVXVqNjhfcUpHRUduVHpGRlRnYXRSaWUtWF8yZjNMS0Vnd2ladnJiUDFiSVRwWVZRZnZQalI0ZjRTN1VubFJmZjJNMi1aTnBUSW9vNjJsUmxrdHdmTlIxVUQ3RFBGLW9wcTB6SnhpQmRsYjRyaUZQbjF5OS14a0VkYThzMkhpeW9KM2I4Tmc0MnhWQ1JNUXM?oc=5"
+},
+{
+"name": "Deutsche Welle",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTUpZbGk1X0s2V19faE5HSWFPamVQV2ZuWHZHT0c0d3hod1g2T1QxX0pIZml6a2h4Wm1weEx0bGRiTDJmQlg0REU0QjFXa096NHFWaUE3SmZUbTAweFRHTk55Z2VwaVRtUVdJT051OUJxQlEtYmxSX0ZUd3lNam5qbWl4Tm5KR1R6dkh0OXJWYVlqS3hWcEVHY0lneGjSAZwBQVVfeXFMTklfVUtQYlNMRXFjTDlodmg1SERCdUpjZDNnbXkzajFrck9HN1d2WWZFbVZBdW10dl8xUHlmcHlQU05aSllsZWdTVVdic2xOVTA4RlI4Smh0dFB2d2owRTdpcG5yOTAwbGtPVFdsay00ZEVZWFdoMWdmcllXbEpIN093Y2pEZnhtSVFPQ01iMWQyV3g4d3ZBcGZVTUd2?oc=5"
+}
+],
+"top": true
+},
+{
+"id": "global-naval-mines-tanker-fires-iran-says-two-more-ship",
+"section": "global",
+"topics": [
+"defense",
+"energy",
+"world"
+],
+"date": "Dec 27",
+"noRight": true,
+"headline": "Naval Mines, Tanker Fires': Iran Says Two More Ships Hit Naval Mines In Hormuz Strait",
+"summary": "Also reported as “Iran says oil tanker ablaze after sea mine collision in Hormuz” (Al Jazeera).",
+"sources": [
+{
+"name": "The Times of India",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNT2pnQmRwS2hyTG9UeXhMZjdnalNGTFVma0hocmdieHlfUEtsc0V4b2s2Y182VUwxZVFSd0tKWXVja3Z0bXRiMVdqZmJ5c3dUZWV2ZnZhY1hJazlFZGw2dzNmdzhxeVo4aV9FRmRtY3NseHBLUVRXQ3FzejZnTmpfdmZEWlZwVWl3enpfNUxPYnQ1elJHLTZ0aEpPcXFYUVhuZ245UVJmNXN1Wms2dXF5S1FBcEFKY3Z4d3NMdGEydk9PWXNUT3RzZlJrUzh5VS0wWUpHcm5qSzhCYmFYSy1CRzBkeUdpR1FGbEpkTmUyS19DLTFjWEHSAfsBQVVfeXFMTXdnQmRtcFdubFZvZWJFMWQwRG5PU1ZzUExMMWdIcnh1ZDlWYWtOQXJTcVlfMExXZldzQjVwZmN0RFVrTzNUY1pLYlJsY0Z2b1VFazA4T1E0SDhSbTB1UWE0eXVMRnRiZDQwVHkzVzUyT3ZjSUVTVWM1OFZ3Yk83cXgwdi0yRG5DZVNLS2hsLUVObmpDNXEzTElma0dTbFFkczNiNVUyTFp5SnY1YTc5b2VmRFo2SnFDT3NuUXZNNFRObVFaMTVMUXBXOVNhNjNIVk1QdE1RZENmSW1pUmprZDMyNUc3UjlYUXVtWWRMaXBvUHJ4OEIxeGx4VVU?oc=5"
+},
+{
+"name": "Times of Israel",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNR3Bycl9GZ1B5bWxqdjFIWWF3cmFyOHdQcGFaVDh2ek83X1BRejFiU2k1cG5VOHlJbjZLbHFkU2lqbkhqQ3pvNHoybXV4aFIzNFNHQnNBRzV1MW42M1FFWlN0RDRSU1lZaVpGaUt5eWVpNk5Ka1dpczFNTFlGX3VLNHBPOVdVNE1QUG5razNLbkpScUpySk9FQ0JQY2trLXpUQ3hIZFlJOEJfbE5wRjg0eTRLUE53QzZhMjNUczNB?oc=5"
+},
+{
+"name": "Al Jazeera",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdlQ0S3o4VVhic0t0ZkhNY2g1WUpadHpNTFdqYXRTZFdTalVsLThuLWRDM2ZJQ3pURVFCREdfNS1PVGp1UUt3b1V4REJFZGtnZGIwY0NvdWFKWGFhemppQWk5WWVwSVNIZjlFUklHQ1lDaDhSRVB5S3NsVEd3LXNBbUlLWHcxQ2lIeURPdlNzQXVJSlFaRFl2cDVfVDZHeWlBYlFOY2g4NGUtOWprWE5FVUNLLTDSAboBQVVfeXFMTnRNVGVFekNZUXRHYWxQLTJFVDE2MFhaWER0cWJRQVhINzEyRWNqcTNrN25yeWxBcWVPWFdpUjVGd01VN3A1SWUwQUhsNVR4YkdDLTBpQUFkb0k5M1c4Tk14UnlXWFdnWXZzSWZIQktYV2lJY29RdHQwSlUyV1JGNV90TTBfa0Z2aVU4ajJFTUZKS3N4Wm5lZ05Bc0dyUmtvM3pQc3pOb2ZFQ2NYUkM4TWpXcFZNclFJM0Vn?oc=5"
+}
+],
+"top": true
+},
+{
+"id": "global-bangladesh-s-ousted-leader-hasina-to-return-home",
+"section": "global",
+"topics": [
+"courts",
+"world"
+],
+"date": "Dec 27",
+"noRight": false,
+"headline": "Bangladesh’s ousted leader Hasina to return home as tensions rise in the country",
+"summary": "Ousted Prime Minister Sheikh Hasina plans to return to Bangladesh on Monday via a land border despite facing a death sentence. (New York Post)",
+"sources": [
+{
+"name": "New York Post",
+"lean": "right",
+"url": "https://nypost.com/2026/12/26/world-news/bangladeshs-ousted-prime-minister-sheikh-hasina-to-return-after-exile/"
+},
+{
+"name": "Associated Press",
+"lean": "wire",
+"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObU52clE0eDVTQnRMYzB5cmhuVW9XU0xQdGtaMnFnbC13ZWhyQUNpUm1hMnFwcmJkQVJOZmdVSnN2V0NOMVdlcGVRaWhobWxaQUF2a2hyeTFHQ05wYXhHU2xzSy12M29FZjVqcDNRZzg0dWE3WWpqTXNDVGlwZXBKZVMxZ2JyZHlyby1pN1ZUSWlrZDVWazhxc1pDOEV6MUY3ZDNtWXZB?oc=5"
+},
+{
+"name": "AFP",
+"lean": "wire",
+"url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9raWNRUm5WR00yemt5OTBOVDdDT1hiNThuZVI2NXg0V3pUSlFMbmlsRjUwRFBBRjh6TUswWUNKLW1iSHZvWTJfOGJEdw?oc=5"
+},
+{
+"name": "Reuters",
+"lean": "wire",
+"url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSFUwM2ZMdXNmdGxPNV9JTk5EQ0VwV1dOeGlZRU1UMnMxNEFOSHI0MWNNRU9ZdFcxSk9TTzBDME1RanJiZjZmZ1V5a3ZDXy1QOXZBMVpQSEMtaElqRjZtZ1N4SU9WNDBHMGM1SllRT2UtbEwtbzJPQUtmMUpCak04ZGYzTlVET0hnZmVzVWdPNWU0Y0MtMXlndmtSRzZ2V1pxZ2prdlNBRU5JYTExdkpTblZ2cmlFZU56cGZlUzFSX0FwSmxvc09pdQ?oc=5"
+},
+{
+"name": "NBC News",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNM1FQS3hEX2Q5VklPdzEyM2tJdnVJM2xuYkNxMndXMUxQN3JMQkFPXzB4MklyUGhKM1lzdEN5cEdfWjE1R05iUlo2YzA2UDU0WjJsNG1pcHZIQ3RaQXJDcUNZejJ3LVdQQnlsMkxJVV9adGstZHVSY0NOd0NMWDNpb05xUm5rU1hCZVUtVHRWekcxSG55UmZOWG55WlFsWUxxY0w2NkZYNWRKSldqNHdTZzd1SUNPR0M1VVNPX3VSdw?oc=5"
+},
+{
+"name": "The Guardian",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT2U4d1R3YmVKLXA1SVRZUnZhMEU5bTZKTDMyR05HSE5MOTRBYUR6bVNIT3RuaWxkdmUzc2hpeE9reTMzTzdSckFkdjFpaUJhN284eHJKeVBvTWh1ZTZodlVDN1NvYWloTEs0anF1VXJpb1kzUlBYR2tpTlJxTGd1cmJvZy13WmVJVkFXdnZQTDFtSmZ0dUt4QXJUVG8waDBxNnEtREJGY0w?oc=5"
+}
+],
+"top": true
+},
+{
+"id": "local-these-columbus-restaurants-closed-in-2026",
+"section": "local",
+"topics": [
+"local"
+],
+"date": "Dec 27",
+"noRight": true,
+"headline": "These Columbus restaurants closed in 2026",
+"summary": "Also reported as “Columbus restaurants and bars that closed permanently in 2026” (Columbus Dispatch).",
+"sources": [
+{
+"name": "Lexington Herald-Leader",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1iaWMzbXlkRjJndHZrRjNscmNxM1RQMk9Xa3R5VlNkR2YzbkJiV2E5TXVub0QxVm5fZjJaeVA1amdEdE5MMnNTR0hMYkJGS1pNUWpvUDZBVVZoR3k1TmhvY3g5OG5ZZFhDWFRQMTRMMkVjdUF4M1lXclhFNXpTZw?oc=5"
+},
+{
+"name": "Columbus Dispatch (subscription)",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaks3RE5kcDJwRFZONVl3YXFCSWN4V1ZhMnczZE43eG9USVl6WlpDUk5DTlJOVTRPZGpKd3hjM05fSTA4OTZFZlRPamhjdW1KUXNza0VVc2VDbGxYSG5hUnpqSmhJZVFzdGp5eDY2NTcyS0piNndRNHdQTHk5Ni1tWlFqSlB4dFNXS2lOb0NBbXZhMXQ0MHdCZHdQYmpPdHY0amJrak8tczZQdHBPNWl1ekNtUjFpUkN1bENQM3VTU0FoZ2gtb2hZTnlOVExva3dqQ2pCOE1peEZjUUdnUEJDQQ?oc=5"
+}
+],
+"top": true
+},
+{
+"id": "hemisphere-brazil-s-lula-eyes-bigger-army-than-india-china",
+"section": "hemisphere",
+"topics": [
+"defense",
+"world"
+],
+"date": "Dec 26",
+"noRight": true,
+"headline": "Brazil's Lula eyes bigger ‘army’ than India, China, says it will fight hunger, defend women",
+"summary": "Also reported as “'My army is bigger': Brazil's Lula aims to build support network larger than India, China” (The Times of India).",
+"sources": [
+{
+"name": "The Times of India",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOemJtbW4xNENzWlZJWWZhcW1MR29kOTlCZmFMcGxzZ3NsVWNvTlV1VW4xenRuSDVjbWRlWDAwWEFUYndFc1hveHE3a08zQi1TMC1hZy0wY3VXbzgwVlFlOVE5WVB0TGNDQ3RnSUVZRUFWb256OUg2bnh1Ti0xZWFOcUs5dl91RjVLNGVQMGdoRGVVMXlKcjB0VmpRY3A0UnhGTGhJR01NcmU2cGd5SDRSS2E1cUMtaktVNjgxd0FWeVJRTDNTcGZpM2paOUw3QUMzSGUwX0N4SkVsMjRjaHRZZ1JUM2N5V3PSAewBQVVfeXFMTWpLUEhQWGhuQjhJVWYtYnRMTEp4YnVBWmkwbk85OXJvdWZhQnZfejJ6aUN6N01ZSHJ2QU9td0MtQ2RfOFY2ZEY0R0JiSzdacjZlSldpVE9wUGVybnhacksySEstSTc5S0hKV0JZNTZsdlVYTGduRkxVU1Y3V0MtNlhqRkNZVElCM05XSmRkZ0V4djk3MGJBUHRwMnVrVGNUNHltQlBQZnZVOXRTNjFuZWJZT1ZTdEpHQWdnQnNHaHJLeFNoazhjY3preG81enZTU3ozS0ZtMUJxUWpiT0FpcEtqZjQ3NndlMEQtN0I?oc=5"
+},
+{
+"name": "Hindustan Times",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcnMwaXFTSzhRR09palU4aGp3UEUtMEpoV193ZU82UXR2d29vM1NWblYwc0stazBHWHlQQy1zOE5KYURERExWWk9VcmVFX3cxVHZOVlVla2t3NzNmanlMSHB1RGZtUzZ6dXQ3R0lTNzBiUjEtUVluYkg2YXItWloyQ3J6SThZTFUtemNjY1RRSW5Lam0xZmN3bEs4bFlBU3I4bVpYRjlRVHdNaUdVUmVvT0pzY0hRLXFrQ0ZsaUdRS21pM050UExFN1lJWUk2WjdtZmN6NXYwbUxSTnN1STRneHNB0gHnAUFVX3lxTE9XUTliUUlvWU5sZlAzQUtJRzVsMi0tdWowRjV6V2gteWRJU21yNjUxemQ5RENOaGRibFRJcTR0VGQxSzFzd1lCMF9lWXU3WGRvSU9XWFB2dE1QV1JIZnpHbE1KSmtEYXZPYjZLb2FpdHRKdkZYZUR3NUdNbzQ5ZGRiZmJEV3k1MGhhNVJEY0N3NzBXZ29VdlBTZlFZb3NwUmxIXzlaREhoOWRuZ2g5cE5obTZiQWR6Z1BHcF9TUkVnUFpsSWt2T2Z5LS1ibkdLNU9sMlVpZ256MUlmUnhSa3dvZm1oZ1B2NA?oc=5"
+}
+],
+"top": true
+},
+{
+"id": "local-what-s-changing-on-ohio-property-tax-bills-in-20",
+"section": "local",
+"topics": [
+"politics",
+"local"
+],
+"date": "Dec 27",
+"noRight": true,
+"headline": "What’s changing on Ohio property tax bills in 2027",
+"summary": "Ohio homeowners will see a bigger discount on their 2027 property tax bills, and some will get a second break if their home’s value went up. (cleveland.com)",
+"sources": [
+{
+"name": "NBC4 Columbus (WCMH)",
+"lean": "mainstream",
+"url": "https://www.nbc4i.com/news/local-news/columbus/where-does-your-franklin-county-property-tax-bill-go/"
+},
+{
+"name": "cleveland.com",
+"lean": "mainstream",
+"url": "https://www.cleveland.com/open/2026/12/whats-changing-on-ohio-property-tax-bills-in-2027.html"
+}
+]
+},
+{
+"id": "local-fight-at-polaris-mall-prompts-large-police-respo",
+"section": "local",
+"topics": [
+"local",
+"health",
+"courts"
+],
+"date": "Dec 26",
+"noRight": false,
+"headline": "Fight at Polaris Mall prompts large police response; 1 hospitalized",
+"summary": "Shoppers making post-holiday returns and families out for the evening found chaos inside Polaris Mall on Saturday night, prompting a large police response amid rumors that a gun was involved. (ABC6 Columbus (WSYX))",
+"sources": [
+{
+"name": "ABC6 Columbus (WSYX)",
+"lean": "right",
+"url": "https://abc6onyourside.com/news/local/fight-at-polaris-mall-prompts-large-police-response-1-hospitalized-columbus-ohio-stable-saturday-night"
+},
+{
+"name": "10TV Columbus (WBNS)",
+"lean": "mainstream",
+"url": "https://www.10tv.com/article/news/local/polaris-mall-large-fight-hospitalized-one-northeast-columbus/530-46d565d9-9a11-44c0-b4a9-0ce2cd0fac53"
+}
+]
+},
+{
+"id": "national-china-threatens-retaliation-over-us-ai-chip-expo",
+"section": "national",
+"topics": [
+"politics",
+"tech"
+],
+"date": "Dec 26",
+"noRight": true,
+"headline": "China threatens retaliation over US AI chip export bill",
+"summary": "Also reported as “China warns of \"chaos\" if Trump signs chip exports bill” (Axios).",
+"sources": [
+{
+"name": "NewsNation",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa1hNaDUwYzFCaWg5cXR1LXhEdGNmLWxWcnRJYWNZNUx2a2pKbUxnMFNsUVNEVFZSWFlaajVmLThmYXg4RUhnWm1xZmh2MkNpSmlyX0N4SThabURvbGRkTUlyajdNTEFsOXBfa004WjQwWEIyWUc1WGs4dXFkZlZUMkw1Qzl0SEd5LTRWeDdrM3ZqMnhRZG9UYTJkX01TTDjSAaQBQVVfeXFMUFRGdHJCSk5KdlJ4TC1rTXc3NVNleG9VamJ4MGhNanRMc1lMUjN6QklqdUtoS0Jqc25VNVpqZGNEN0NZdm1kY1Z4NlBBZDhlTHpmU1FPaGFWT2VDODdrXzMxcGtyeFhaVTlvRVFpVUFHdkVwVWJfMkxxbFRLd2xKQzdxWkY3LWo5T0d3a0UyX1dvb2l4eWNmdkt4TEpRMXZwNFJjbkE?oc=5"
+},
+{
+"name": "Axios",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CM2VfZmJUbWxETl9LY0Z5TlI1UDlxX3RjYlltR0pPb09RMmNETV9EcFliZTJWZ016ZFNJLS1UM0cwbWtQMFZzVFc5YzBUREMybjhLdVVIdGp3M1BqRExPVVdOelVxYmVYRWtN?oc=5"
+}
+]
+},
+{
+"id": "national-pentagon-memo-authorizes-nine-military-flights-a",
+"section": "national",
+"topics": [
+"politics",
+"defense"
+],
+"date": "Dec 26",
+"noRight": true,
+"headline": "Pentagon Memo Authorizes Nine Military Flights a Week for ICE Deportations",
+"summary": "Also reported as “Hegseth approves Pentagon assistance to ICE for deportation flights” (NewsNation).",
+"sources": [
+{
+"name": "NewsNation",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLVQ4bWMyTTBTWWlYcjh0eWxfZFFBdDI3UlVZOC1NZVV2cE9GcVRhMm5BV1NoYUFjdXFnbTY5WFF2TnVRbi1VVUVOZFdLbmNNOWxNbVNFcHBIM3E1SWduQWlxWHV3azVEaHVtYmFrWkdEWnNxRE1ld0QzV3FjQXpzbS11aFNxTmw2Z21Z0gGQAUFVX3lxTE5NMG5lelAzbWdhQXl3WjZhcHM4azJQMkhaMUp2YXlvQXU1b1hCVUg2emxDN3ZBRVI5czRfR0lqWVdBVUZPOWJuSzA5ZzNPcEhPV3llaXpNbk1VTklnTzM1U3ZiUU9ueGdnSExDalcxeGgzeXdyUF9uVjQ4LUtacElueko5dVluZWdlTTk2MldxTg?oc=5"
+},
+{
+"name": "The Defense Post",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd3htNkhLTmUyZlBpdDFtcEhKbGVXdlA1ZTFybVpWTjA0Rkx0cDZaZDgxdFp1bUlJZHhLZmpYc1pNdlF1VEIxUmdEVXFLTWpHZnNDV3dmczA4Tm45cS1sY2ZGVWJHY1ZpVldCeGt1ZUNIQmN5a0J4SG9USmc0eHNqQzVtWFkxWUFuTWtoak5LRTdQU3M4NzZUU2pOZVNYNC1jMUNCc2dtVS1RRERLNlc2bWZWQQ?oc=5"
+}
+]
+},
+{
+"id": "national-musk-says-spacex-will-transfer-two-shares-to-cla",
+"section": "national",
+"topics": [
+"politics",
+"tech"
+],
+"date": "Dec 27",
+"noRight": true,
+"headline": "Musk says SpaceX will transfer two shares to claimed US child accounts",
+"summary": "Also reported as “Elon Musk says SpaceX will transfer two shares to more US children through Trump Accounts” (Hindustan Times).",
+"sources": [
+{
+"name": "Reuters",
+"lean": "wire",
+"url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVGZjZzRNbkh2QlVtQTVEX0NlNHBRUGk0VENmRlFnNGxkX3ZHMndVSnNudnFPME9hRzBrNF9vUnBKOXFleGVtMm1jSEJZUWJydHFTX3lfdDRKa2VaM0paY2Nhc01EQUNQTDVIUEl0cWlxUDJlM0wzRjhiR0lXeFYydDQ2bmFHUE5uZHNlRGNBMHJQb1FtR0xYT0ZLY3lIQ2w5STVSbDFZTkd3SUtKd3VQTlRSQklkTjlhb1FqTWNQLXV3cUxz?oc=5"
+},
+{
+"name": "Hindustan Times",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPOFBTRnEweHhYMmJUNEVLNy1EdU9QZXhvSGFxbDhkYnZqS0x0NUZnWEhONDlHMnFxMDBLR0hoeEJROENwbHliQ2RlRGpLMTBmWWJjSldtb0swQmpjaWhJZzNRRUFfOUJiX0N5MlZBdWdYX2JSNkhPamVXemxuVFVTR2dWWHBTdHo3V2lPLTN5bTZIYzJ5R2ZOX21ZbTNpeUh5dlRiWDhfcU04NWp0SGs5WU1PQ1VPZnF2Q3BjdUh4NTdSVjR6WG5UU1d0MmVLQ2hZMXBOQ0ZkNmxERmJ1Zkk5cjhZWlZYTlZLc0hyRTM1ZlE0UdIB9wFBVV95cUxQNDlleFJBUkdJVzZHS2pRSE44SXJiN2RqRklIYlh1bDc3cU5QbVFxSmhGYnJLU20xM09CanFSLWFzdHV3WVh5bUlkRGpxSURfR2lhWVRYQ1JpZTNRaU1nNUthZ2p5WTFEM1lHNWJKb25sUThBeWN1LVN2TmtLM0dySDU0NU9VMGVnM2tueVh0Y3Fjc2ZDLUhzR1ZSQlNBWkhaVXJ2eDFmRUVIeUpiWHJOSU9YWmlJYzhobldKaVlSbVVUa3JvSUdKTUlRcVlQVGs4MkpYbjZFZHVuRjRqeEF2ZTZzcDYyZXVqbmJMV0x4M3NOdGZSTWNF?oc=5"
+},
+{
+"name": "Yahoo Finance",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3dFN25kRV9EUmZSSUl2WkI3cXFOZDEyUElHV0pYcVF3X0c5X0Vva1VXcnN4RDM2TGJXbmhXVlB1V1FwVVN0V1NkS2s0NFdTdDdrdm1tbm43cV9RZmY4OTEwN1JxT19ILWNFd2dlQnpaSUhoVXQyVkJkNkk0M3NfMzR4SzMzcUFiOEdzZElGZFhhRTc1Z0djcUxB?oc=5"
+}
+]
+},
+{
+"id": "national-is-wall-street-too-bullish-for-2027",
+"section": "national",
+"topics": [
+"business",
+"tech"
+],
+"date": "Dec 26",
+"noRight": false,
+"headline": "Is Wall Street too bullish for 2027?",
+"summary": "Also reported as “Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech’s 2027 Champs.” (Wall Street Journal).",
+"sources": [
+{
+"name": "Wall Street Journal (subscription)",
+"lean": "right",
+"url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX0duX3RhWWlhZk8wbXQzQmg1SWszY3hHRHBaOENrTlZOeVdCUGRHTXRKbmxRTDhiR2cxMndFa2pCLWNSaEpiRUoxS2RVV1ZUbkQwMzRoNlNabjdiaDVRUFVFMkdPMkd5Rm54VlA5VldldVZveEM4VnRBWjhEcnRxdl9ZQVlqdjR3SGo1SWN1dWdVVWZJR1NhS19aZm4yc1RMVzJodl9nNXlOU1lsRUFObFFHd0tKVEJ3RG5VM3dLMA?oc=5"
+},
+{
+"name": "Yahoo Finance",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM1VOTEx3bHhjTWdFWWtSWTRrX05iWnRwVlNVWDRpYk95djQ2ZmFZM1ViRFZpUzBiZkJRQ01EMThlNzJjV1dLeW1GLWRFR3dMTDVObEl4RllvZ3JiSXR0V0JpYzZybEVUSnNhQzRKNWtHTU1tTnpWZmc4cm5uS1k1UjVVcXBiRGZaNXRHdWRHYWppZzJCMVZ4bw?oc=5"
+}
+]
+},
+{
+"id": "national-shots-fired-at-american-dream-mall-sending-shopp",
+"section": "national",
+"topics": [
+"courts"
+],
+"date": "Dec 27",
+"noRight": false,
+"headline": "Shots fired at American Dream Mall, sending shoppers fleeing",
+"summary": "Chaos ensued at American Dream Mall in New Jersey as police surrounded the area as reports surfaced of a shooting. (New York Post)",
+"sources": [
+{
+"name": "New York Post",
+"lean": "right",
+"url": "https://nypost.com/2026/12/26/us-news/chaos-erupts-as-possible-shooting-reported-at-american-dream-mall-in-nj/"
+},
+{
+"name": "ABC7 Chicago",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVjNKSEZBaGtNVGZndjdDTXoyeV9PTllkMW53SC10X2wxUTAzQk9fQ2hlTlFkTHlRRWdwck0zRWFVQzEyTTZwcXE0amVrUW0xaXJjUUVGZHlHUFhkVmlMM1V5QVZNNTJHcHExd0Npd0I0d0t0ODRadTRudTR5U2VkZnpXS3JyTTZCS3lPSGM3Y2pxV1lwOG83aFNTd3k0dE5OZ3hobGJyOW5lRU9MbnpTLTNpZDNRZFUwRVpOcGVjcE5XalFlZEtEOFpaSGptUXpOZUlrTkxISEJoOGFKVE5RRW5UYVRqOWV0bGx4LTl3MnFnRFU?oc=5"
+},
+{
+"name": "USA Today",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVUpvVDRubGpaZ1Y3WVBHYmFmWGtaRThLUjRDQVdIb29majhwaGg4UWhYU2NQUHVla1NqNnUzM2w1MnNqcmVHU2VJQjVLRUE5YmhTaUE5cGZ3d3ZSSUQzUXRNUXdNT3hTOTlQSk9CMkozUjFCdjVKT2d1dkVZYWthblF0NlczRlpBSzNQaE1YS19xdm8yM2YxLUFlMnBBWEh1VWotY20xcVRnYUhFQjlzV3lsVU0?oc=5"
+}
+]
+},
+{
+"id": "national-41-of-s-p-500-stocks-couldn-t-beat-treasury-bill",
+"section": "national",
+"topics": [
+"politics",
+"business"
+],
+"date": "Dec 27",
+"noRight": true,
+"headline": "41% of S&P 500 Stocks Couldn’t Beat Treasury Bills This Year",
+"summary": "Also reported as “Prediction: These 3 Stocks Will Beat the S&P 500 in 2027” (Globe and Mail).",
+"sources": [
+{
+"name": "Yahoo Finance",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeDNkVmdhMkZWYjhJbVp5dUxfMlFMdlQ4MHdkYkJKV3FWTGFQSFRMUWlkUzZDalhva2s5bmJzMlFaSm1FdzBGTENaOFpjLWRlVTF0MURoQVFyRG5IaUVvck9fRGVMOXRReTRDbWcxU3hxd25MZmhhdnlOd19vWDBpY2RWQVZKNzQ2UThkblpYb2Y?oc=5"
+},
+{
+"name": "Globe and Mail (subscription)",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRkV0TndqaDhUTlBtdTAxckpxbUhDVFlrc3Bra29TMUROYXcwZEFqY1VuSVE3Qi1ESTVlQmNUOGpLeXY2cjFUVkVNZ3VBQnZCYmlxRkxuUzZkUVJta0RNTzFEMU5vQUxzLWNOMkNVV0hzWHNodDg0Zk1rNmE3YlJ6OHphRlBZMGtFN2d4ekcwazhTXy0zOURjXzVMSllMaEFvTHZLcGdDU0F5bkdEZnBzeW14NjN6djNRZ2RzQ0wxSV9nZUhsNmxFZVJ2S3dNQQ?oc=5"
+}
+]
+},
+{
+"id": "national-trump-posts-christmas-message-focused-on-crime-i",
+"section": "national",
+"topics": [
+"politics",
+"courts"
+],
+"date": "Dec 26",
+"noRight": true,
+"headline": "Trump posts Christmas message focused on crime, immigration and the midterm elections",
+"summary": "Also reported as “Trump shares Christmas message on crime, midterm losses” (The Hill).",
+"sources": [
+{
+"name": "NBC News",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSHJOS3V4bUNQU1pOaGFPWVRtajNJbEJCRlVla1BHUGFhb1IxaExjRzdXWEZQaTlmbDBMRnZDdUtaTDRWRGVsM3NNTWdkZk5fNUJjQXo5UWkyZ0hENV9EM2ZEcGx5c0NmRXlwbTNFU3kyME5JUnlYNHZ5alhsZTNaTzdXVlVxM1FqZ2lKOURuT1U3aFVLTE8xelE4ek5iU0kzWjhUbXVUVkJNdm4yTHlPMjFzb01uemJCR0tnaFZHTUdUVW8?oc=5"
+},
+{
+"name": "The Hill",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM1RnNl9DQkRZeDlCTm9yUkRVWm9ZaDJNUXROeUMxbU8tSEY5NDItdC11Um16ZDBYVFc4TmVQd3ZWTENoQXozMmYyY2RYM1Q2Q2ZsZnhpblN4VzV0RGVLV3p0SDd4SkNKa05Gc0tsX3djVzhOaUNPTi1sa2JuOHNjNXB6MzNQTjJwb0dZ0gGQAUFVX3lxTFB0ZldicEs4XzJndmR3SE5GTkZuSnd6aC10WmVvNnRsYzU3WTFuNkxEc2tXb05PVGhJc2duZ09Mc0dRSm1UWG1xSGZ3cUd1SVFYSjB4OEh5Q0VJeEdpcFZOdTBJRmhiWjRwSHhRTDhfSVVuMWVEY3U5ckNTXzgtdTNKRXpkUnhCUWxEdW9qbURnbA?oc=5"
+}
+]
+},
+{
+"id": "national-hackers-exploit-coinbase-platform-bug-to-steal-s",
+"section": "national",
+"topics": [
+"tech"
+],
+"date": "Dec 27",
+"noRight": false,
+"headline": "Hackers exploit Coinbase platform bug to steal ‘small amount’ of corporate cash, exchange says",
+"summary": "The company confirmed the breach in response to an unverified post on X claiming roughly $80M was withdrawn during the Christmas Day hack. (New York Post)",
+"sources": [
+{
+"name": "New York Post",
+"lean": "right",
+"url": "https://nypost.com/2026/12/27/business/coinbase-says-hackers-exploited-platform-bug-to-steal-small-amount-of-corporate-cash/"
+},
+{
+"name": "Yahoo Finance",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdVVwN2VubHRXLUdyWmxxY050eUZlWVVRajlpbzZlZDRjNkp4NVhGRXNnelBZZ2Z5aW9kaVJUaEVZaVRuSEQyOE8xanZBT1lGcU1jbG5LeXVBWnQ2ekQ4MmVLSk5FNW5SUjc1bFV1bjg0Rlp1STQxbkoyd05pbGlubEZvTlJ1X2RkbmlXdWFodXRmbEJCSU5ycWIxdHY0aU0?oc=5"
+}
+]
+},
+{
+"id": "national-recent-data-breaches-in-singapore-involved-use-o",
+"section": "national",
+"topics": [
+"tech",
+"courts"
+],
+"date": "Dec 26",
+"noRight": false,
+"headline": "Recent data breaches in Singapore involved use of AI-enabled tools including agentic offensive frameworks: SPF, CSA",
+"summary": "Also reported as “Recent data breaches involved use of AI tools such as Artex by suspects overseas: Police, CSA” (The Straits Times).",
+"sources": [
+{
+"name": "Catholic News Agency",
+"lean": "right",
+"url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVGRSS1h1OUVnQzR0eGRpRlJIT0ZlZ3RqQldnVzdwV1loQ3FpcElBYWNLZGNKUG45aXV2c1EwWWdKeWFsREdReklfZUlOSV9VeHluSmZrZUJEMWhoV01INnVRLU1YMjduR3psdlVrSGtVc0ZaaTlkaWtQRHgxclFNdG9vczRRVjBwdWhWVmxhNld6ZnR6Y2xqTU81ZnZHUUs3TmtyNGc2NkoxTmEtVWRVdy13azBZdW5HUzk1NUhGZw?oc=5"
+},
+{
+"name": "The Straits Times",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSnhLZW1SaW1EbDZ2UkhhYVFuS3JuUlJZT3V2US05OFU3QlE2dHVPczhtRHc2WXJzdjhLb2pXRThEYkxJTHFnSWY5eWlMbzZFNk4tX2l5dzZZOG5VRVA3WW9qbHBiYzl5N283UGNTYklGRGxXN0R2RFkwbVlZQlJaX3VEdU5MUFhVc2QybmpVc0EyTkU1TGszRGRlUEppU2pJS2Ntbm56QnRLRWdZc2RTRDB0OU5ldFRfNkRncncxWUc5azFMZ0UxN0RjR04?oc=5"
+}
+]
+},
+{
+"id": "national-one-confirmed-case-of-measles-in-eaton-county",
+"section": "national",
+"topics": [
+"health"
+],
+"date": "Dec 26",
+"noRight": false,
+"headline": "One confirmed case of measles in Eaton County",
+"summary": "Also reported as “1 measles case confirmed in Eaton County” (MLive).",
+"sources": [
+{
+"name": "WWMT",
+"lean": "right",
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xYjhreFRzYl9Rak93RndtZkNDbWNUcFBLenNZYVo1UFRLZll4QlhuUDNaOHVhR2cteXhhcXUxTzZrY1FvdWtJR1F0cUx6cGxPTUs4ZC1pXzBObFlUZUtkSF9wRlFRVG1MWHpJZVdIRnBDQ29KXzV6QjlzcmxiUQ?oc=5"
+},
+{
+"name": "MLive",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcFFDaGhBRVhWLUZHVUp4V3k3ODlMOUJDV2RfTmhOSWpOVF9zcVpxb3ZfbV83T3BXWVNPMktNRVJReFp2bXJwYlVlQUdMSHNSa0wtYlFrX0RscVJacGthUGJ2UDN4WFhnN1JMSmdFZExBWWtUTl9kbF9DMmRsbTBuRFpVdFM3RFVVVUNjZV96MU1SUjln?oc=5"
+}
+]
+},
+{
+"id": "hemisphere-thousands-of-gallons-of-diesel-to-cuba-seized-as",
+"section": "hemisphere",
+"topics": [
+"politics",
+"defense",
+"world"
+],
+"date": "Dec 27",
+"noRight": true,
+"headline": "Thousands of gallons of diesel to Cuba seized - as US builds up forces amid possible military action",
+"summary": "Also reported as “Thousands of gallons of diesel seized from Cuba as Trump hints at US military action” (The Independent).",
+"sources": [
+{
+"name": "The Independent",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxON1ZOMllDR0VxQnpGbDNOVWg3NHluNllfdTRuTlRTdDJKNGJ6NktKa2xZdUhHWm0tVUVIWndKMGlwbl9vY1FsMTlOUGFrSVRrcnE2T2RnZ0hfaTc0dklJcHNFQktSY2EzVGxSdzBMZl9EQllJdmxoTlBmeWJURGdSQ2pESVFESE9oci10aVpMVllzMmNrRmVGREJuNEV6MDRPc1dlTng2TGxlNDEx?oc=5"
+},
+{
+"name": "Sky News",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRUxVYUlCeWJsU050MU9NU0dITDNJVmEwT0N3dS04RkNKYUtibFdQU243ZEFYbzloSEVrdGJBTDNiVld1enRBMXAzc2ZCMjd1S3NOeUItb25SamRtX3BvZTEyOGgteS1Ba01JcE8wajJqQ0k3azJsSG5IM2RFU20tSzZ2cE8xeGk4NDc3UWxPX2NvZDJDWjEtUGdWcmdLUEplNk5rZWhHcXZqbVRSX3pKSEJYUkxuZmpJVjVDbGx6NXgyWkVEODNmY0xTNjhKOGc?oc=5"
+}
+]
+},
+{
+"id": "hemisphere-military-tankers-warship-stoke-fears-of-trump-in",
+"section": "hemisphere",
+"topics": [
+"politics",
+"defense",
+"world"
+],
+"date": "Dec 27",
+"noRight": true,
+"headline": "Military tankers, warship stoke fears of Trump invasion of Cuba",
+"summary": "Also reported as “Cuba’s military: Could it withstand a modern US invasion?” (NewsNation).",
+"sources": [
+{
+"name": "NewsNation",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcVY3UktfQnptaVphbWdCV1dlVUZ4V1dSVmFFOUhfMXF5Z19aU0VXQ2JySmdYTUVIOUFUWjdjbHJGUTloc25ZdWZueWl5dy1EWlJ2eG1ma01ObzJndl9Gb05EaURPS2lXb3REQk15SmVFWFl5bjZDWXhTcmVnc1N6TjRUU3FUOVHSAYwBQVVfeXFMTUdja3cwd1E0MlMwMmxYN1VmTW1HTEVsTXFGZ0J2VGc4Y1FNM1hQSHNEOEhtVDBEWlVvWnYwTmQ4eFFJN1FSWEl6VktNVUtwUEVVbUxtS2NGdDd2SF9LYXd0M3ZVbjBYODdGa3FQWGZfVG8zWGExcm5NcUdmZUhGVnBUWGJrNHg2emR3ZWw?oc=5"
+},
+{
+"name": "USA Today",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQalMwTFd1Zmo0cUFqeGNNb3poclAxODFwbkZOeWlqM2E0VXZzTUg5S1Bna1pvRkpCSEVucFpWS25mdkdJT3N5d2VYWkxaVlkwd21KREJFcHBXX1ZsZE9McUVkc1kyNzBrLVVVTWNSckJyZVhteGl0Nl9LWXlyVjlCdm42TzdaYnplWVVRekpQeFFxcjdhOWhIZWRGQ0N1bllJN0E?oc=5"
+}
+]
+},
+{
+"id": "hemisphere-wave-of-us-military-aircrafts-deploy-near-cuba-a",
+"section": "hemisphere",
+"topics": [
+"defense",
+"world"
+],
+"date": "Dec 27",
+"noRight": true,
+"headline": "Wave of US military aircrafts deploy near Cuba as fears of strike grow",
+"summary": "The US military has repositioned at least 22 tanker planes from around the country to Florida, a stone's throw from Cuba, over the last day, an AFP review of flight data showed Saturday, amid growing speculation that the United States could launch an… (AFP)",
+"sources": [
+{
+"name": "AFP",
+"lean": "wire",
+"url": "https://www.france24.com/en/americas/20261226-wave-of-us-military-aircraft-positioning-near-cuba-afp-analysis"
+},
+{
+"name": "Times of Israel",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOODJHWEJhbXR5enpHaUM5cE5QbDlRcDVFNlkxc1EyUEJhNDBQZS15SzlaczhjaHpoWUJHblRrRTZkTXhBdFdZbTJPcWt6OTRzREttVC1ZRnlNUm1pTER5MGFlR25qQTlqRkZWcmdOZUlyRDdya183enhuVEI0T3p3MkV1X0xkUVA1YV9wNHNRWVl2SkZodnZ2WjdBaDFWdXNlbjBZNHVFaGtUSFVqcVV30gG0AUFVX3lxTE1fb180SjBZZEF4WW9Qd0FUSmdEa3N1bEViME1RZUo0Z1hNbUdzUjEtblRLMjV2ZW9ReU9OdEdOdVcwSThzbzhiTzlaUzNCOXRMR3haMWk2RGo3TmRfSGQ0ci04ajNWMEtod3RfcVRvSWpYdUZYeDVFUm1lWGFuOE55SUtvZmJXdFEzcFFDaVBvckZ6MmZwbnlPc3BMNEFSc25OQjRXTEhaSEo3SWw0UXlDN2lkZQ?oc=5"
+}
+]
+},
+{
+"id": "global-kyiv-mayor-says-city-was-struck-by-russia-minute",
+"section": "global",
+"topics": [
+"politics",
+"defense",
+"courts",
+"world"
+],
+"date": "Dec 26",
+"noRight": true,
+"headline": "Kyiv mayor says city was struck by Russia minutes after Christmas ceasefire ended",
+"summary": "Russia attacked Ukraine’s capital shortly after a Christmas truce brokered by the Trump administration concluded early Saturday, according to Ukrainian officials. (The Hill)",
+"sources": [
+{
+"name": "CBS News",
+"lean": "mainstream",
+"url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/"
+},
+{
+"name": "NBC News",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVWtwRVp5V2ZsQ3U0b1BIWThiRWs3eUhVMFBfSzVmWGhjTmgzM3NPX09lcGVLLXpmOFBYNEJDTlNLdEhMWFRySklIOTkwWEt4di0xejFUbnQwNnRRWjRMaUw5LWZ2TWpDRXFuVlBMdlZPTy16TDM1aEo4elV0X2s5U0Fqb2FEVF96eFZyYURKakIyNk10X1FLVnNHZjlDUm5UOHBSUTVB?oc=5"
+},
+{
+"name": "NDTV",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONjNMLW4tX2ExTW9Sa1N6RmlkeHNWenMtRHJxOVNCSjllVE1jM1V3MXZwUjB2NU1BbnkzUTdlbk9sMUpXelFvYWhPc3E3VVBLenE2WU5Gb3JvWEdBd1JnR2c4YkVQQmlLbTFoUUZMOXI5SUJ5c2Y1VVdOMEJlNjBzX3E2NEEzQjZ0aGlWYjBMMGs4YUxLUDYyeVAzSXZ4Y3JhZWt2aGtqdVcxdFIzUkpvZFdRcG1BQWppOU9JSWlIQ1NJc2xWT3VnNlB5NA?oc=5"
+},
+{
+"name": "The Hill",
+"lean": "mainstream",
+"url": "https://thehill.com/policy/international/6302582-russia-attacks-ukraine-capital/"
+}
+]
+},
+{
+"id": "global-israel-strikes-east-lebanon-after-evacuation-war",
+"section": "global",
+"topics": [
+"defense",
+"world"
+],
+"date": "Dec 27",
+"noRight": true,
+"headline": "Israel strikes east Lebanon after evacuation warning following death of Hezbollah commander",
+"summary": "Also reported as “IDF issues evacuation warning for building in eastern Lebanon” (Times of Israel).",
+"sources": [
+{
+"name": "Deutsche Welle",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdFhNMksxTEQtTlF2MWNxQ2NWN2pSNkJpeDN3bzVNc19Na0I3ZnBhQkNmbGtDQ1FCb1JBZ0hrQlQ0NzdCQnBZeDVPeHo5d3h4eEcxc0xVWFJPM2FBQldnZGM2c0tmNG5ON0oyT2hEMlFLb05HZWFLOEF0SFhKTURDTjI1ZDFYc3JjSmpoTVVNNVdpbjFRLW1aNNIBmAFBVV95cUxPd25WT3hyam5udW5yNzYxUGE3dFgzUDlfTksyb0I5UjJnZ1JxV2EzMG9kSHR4RG0yUnNwNF93dkszcDI2TjkxbDFORmhTeWxldXdjeXpyUEk5ZHc3NjdBa0F6SDdhVmtDY2xZZWhzT2JlN3RLbnhrb2tLSzcyWEI1TkhCU0FKWmFqNnE4V3ZWR0VTemk2NE44eQ?oc=5"
+},
+{
+"name": "Arab News",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdVVzNzl1QTRXZjR2TnNkTDR5M1dNYThaSllpdWVmZXFpT3ZEWG5GdE5OcGVEQldKc19hY0hIbzU1UVZtWFA2WGx4bzRVUWluM1UxWGxrVlR6VnVWVnlOSEV6ci1ZRUZmYTNrUTdLMjJLSzNaNzdIRW5ERk41NnFVYng0YTljZFdud3FRNjlwTXFKTE0ycGhhRVJmT2owMWdsS3VSYw?oc=5"
+},
+{
+"name": "Times of Israel",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRi0xbW9BMS1makJTMUx3SEpmX1R0Ym1jcGw2OU1iSDFfUVpoc01ycXRUZFJOV1Rvd29zOThxQlF3VzlGZ3cwRU10akNLNmVRNWpYajBhd2M0ZG1PSUlzZnZWd0VaOXIxLTNLWmtiQ1gwaGhEWkZWR1ZqYkFHQzBsbTZocWNiWXlBQVFSQURWV0dDM1VpRVQ5ZXhUUWFmamJEVUpTWHB5SjZfcmM?oc=5"
+}
+]
+},
+{
+"id": "global-the-bond-market-warns-china-s-economy-is-in-free",
+"section": "global",
+"topics": [
+"business",
+"world"
+],
+"date": "Dec 26",
+"noRight": true,
+"headline": "The bond market warns China's economy is in freefall and recession risk is on Wall Street's radar",
+"summary": "Also reported as “The bond market is warning China’s economy is in ‘freefall’ and recession risk is on Wall Street’s radar, forcing the central bank to change its tone” (Yahoo Finance).",
+"sources": [
+{
+"name": "Fortune",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQelctRlBrZGd1LWJQVDF3UXF6Z1NyNVoxVElnWjUxVWg4UF8tc2NOVmRRWXlvSUZpeGl4WXNWaF9VRFdIMVplSDIxamJTTVROb2JEMWdzakkwS0xfWW1BNHBEaDU4ak5yRXgwWkZ1a2lhbHFVd1RuRmpvT3J4RGMtc0tfMHBqNV9KTXhhU3AxaVRwazZWd3pKWFF0VmxYRWFoV19sM3dsdUtteVlyZ3NpX1Jn?oc=5"
+},
+{
+"name": "Yahoo Finance",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWmFRcUlxdzRhRlF6Zm90X19kRUFtQk9YSnBLcEZXNWR2SWlCZlhZMW9NMXNZOFJSem0xVllYQnVaTTlRUVRGZk50VFdKdVJHT2V5RkVTVnJDNEFJajN3eC0xd1AxT25TZkdCcUxUeU9GWTB6Q0hDc0N2N1Ytam1SLWxxSDQ0cEU4TGpOVUlsMUkwbDQwVW5wVG9PTVVPWU0?oc=5"
+}
+]
+},
+{
+"id": "global-idf-kills-head-of-hamas-west-bank-headquarters-i",
+"section": "global",
+"topics": [
+"business",
+"courts",
+"world"
+],
+"date": "Dec 26",
+"noRight": true,
+"headline": "IDF kills head of Hamas' West Bank headquarters in Gaza strike",
+"summary": "Also reported as “IDF confirms killing Hamas official in charge of West Bank terror efforts in Gaza strike” (Times of Israel).",
+"sources": [
+{
+"name": "Times of Israel",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTkZ2YTVqaWM4NmozT0MwQzA3bEUxb29CVzE1QURzRFFBQkFMcFRDbzl1WFpQT0dEQWZkUVpuQ3VocExndDdwcnNaX2xnOC1Eb1ZHRUVhZHhfc1Zadlp0RmU5SmljeEtVV25xNTZfMUx0YmNmdTNJSzhpLXVLdWZZYTl5Q1hMQllvdTlEd0h2WjhmN1VOWHBCUmlDcHh1YklTNVBfUGliNzNHSWZkMmRMdHdyWmdKUXROalBsUGh4a3Y5djZ4UEVKNERKQnEzR1k?oc=5"
+},
+{
+"name": "Ynetnews",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE92d2xuNm8tUDdzOTFsZHlOX1dMZ2FoNzhMVEQwbE5XZjRudGRtSkVBbUdnbWU3ZnJHaXV5bXpaMEpIRXVWa2xYRm1Vb0Z5aVlTSzhlZThSOA?oc=5"
+},
+{
+"name": "Haaretz (subscription)",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNamM2ejlFeXE4aEJMR1ZlaUNYSVE0UWQtMFF0bmQyVkkxajlGTlZKREUySklfYlpEZmt4YmFGcEJJVEFPVUlIYmZqSlNjZkFTcEFLNksxaFFkYTlKMXRfVkxHSlMwbUpCOUxyNU9OSENPT3NPUnlEbllXRWowWmtBTEp3eUlrQUU5ZkFvZVE5cVVzNXJhOVYwbTNSQUhNeHAzLWlvRkdvYmROLUs3WTdVUVJYLU5rb2tVUWdvalZ3b25LdmU3UDYxbWViaVUtVlpyZ2o4dUp6UTJqS092cUR0eURyNUNmbGNtVmlKZGpCOFplMTNPcUhNcEp2Mnh0WTJJYVlnckx3VDRMYnFIdVpOUmlTS1ZPSEhQeS1id0FR?oc=5"
+}
+]
+},
+{
+"id": "global-britain-weighs-second-ukraine-loan-repaid-from-r",
+"section": "global",
+"topics": [
+"business",
+"world"
+],
+"date": "Dec 27",
+"noRight": true,
+"headline": "Britain Weighs Second Ukraine Loan Repaid From Russian Asset Profits, Burnham Urges Allies to Act",
+"summary": "Also reported as “Andy Burnham says unlocking Russian assets would ‘change game’ for Ukraine” (The Times (London)).",
+"sources": [
+{
+"name": "Kyiv Post",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1vTF8wNXpvMEdUWWJiaDNYdnRrSXUxYURSbmpGZ2tmM1YtRFNlVjdyOW1xemM1QTdTMnBJa1RSdld5RGl5ZWw4QUhvMA?oc=5"
+},
+{
+"name": "The Times (London) (subscription)",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWVNMZHRJWmUxRHZ1aHY3aklyOHNzbFdTMFNmazRqOG5KOUhQNkc4dU9OX3RPUW00eVJ3MUtlT3hZRS1nNXRNT0M0aE9NYU5ndU1nSmZ4WHVreWtySnFiS0Q3d2d1TFVBNGFEVFJRb0pPc3NUek55UXJGTjdpNDJJbERBMkFYSXZ4TXB4RzRxTjd3YkN4SHVzM1A3XzY?oc=5"
+}
+]
+},
+{
+"id": "global-seven-killed-60-wounded-in-houthi-drone-strike-o",
+"section": "global",
+"topics": [
+"defense",
+"courts",
+"world"
+],
+"date": "Dec 26",
+"noRight": true,
+"headline": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says",
+"summary": "Also reported as “Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz” (The Guardian).",
+"sources": [
+{
+"name": "Reuters",
+"lean": "wire",
+"url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOTlmcDVXV2YzVHdBQmptLWxnUUl1R3hGNEpBMW9wVG5aRTlXSXVvbHh1eTRYZjRvNXk3bG5tcE5xSUpjY0QyYm9kc04yN2ZXNWlUeDI4TVZXWDdaSEhCWVN0aldyeTdCeWp4SFRxZDhlNFppM2RkX3hvaURhM0Y0dFhDZUNaYkZ2QWVDWF90MVdoaXVyM2pfS3Fnal9id3gyUk5DelpvTU4ycVg0bERPN1B3?oc=5"
+},
+{
+"name": "The Guardian",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdkVoSEp3V1VoSjBMSktILWJBNVpZSC1OZVI1dnhyeGpVVS1BVmdvMzk2N2pBcHZkbzhEc0NPMWU1NEJsd2JXSGdrMXZrUlhnb3RReXltSlBrMXNpZjZrS3hzaHhlbkN2UWJySjFmUUdUNWdyb0NiTi1SWjRvbFh4SjIwYmxhWWVvWVcwWllUZU92MjZsdUkzaEpEWGcxU01hRERFWWl2VVY1dzNmbl9KMERyd2tSUnNTTUl3c2pn?oc=5"
+},
+{
+"name": "Times of Israel",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMFJnczR4M2d2R0taQUU5TzBQV0g3TF9PUjA2aFlkSkxtY2JqRDkzdmdxcEEzd29XRWpDT2dCb3dOU0lWcXJ6Y0hQTGljYUxlZjBUazhJNjhOMldBR1BDbGNYRkwtczdBUjQ5eHZHTWJGZkZzMzFOalp6R3FnbjJNTWVXOXNCVUN6QWVORVVtdW9tUEw4d0lUUDN2LUZZVWpPZE42b3ZoOGNDeW5xSDRfTlhn?oc=5"
+},
+{
+"name": "The Defense Post",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNS2ZKTEVtYzNfa3pXemVDNElDZW5JNUlQaDJEaDRXUkl3ekQzX0RYSVg1c1U2NWhhdUhaYjZyMmxMYjJVREdhb1lPdHVjVVpLeW1HSDh6dGI3aHZzbGFhUXVuSVlGR0dpaW93amE5clk1SlEzNDMtY2hTQW9JVDFWdUFpUW0xQ1hESlc0ejU0NXFxWmlTeloxRTFPUldnc1Y3Y0RLdDA0X2hnQQ?oc=5"
+}
+]
+},
+{
+"id": "global-serbia-to-choose-a-president",
+"section": "global",
+"topics": [
+"politics",
+"defense",
+"world"
+],
+"date": "Dec 27",
+"noRight": true,
+"headline": "Serbia to choose a president",
+"summary": "Serbians are heading to the polls this Sunday to elect their next president, as a student-led movement seeks to build on its historic victory over the long-ruling nationalist party in October’s parliamentary elections. (AFP)",
+"sources": [
+{
+"name": "AFP",
+"lean": "wire",
+"url": "https://www.france24.com/en/serbia-to-choose-a-president"
+},
+{
+"name": "Reuters",
+"lean": "wire",
+"url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLXF0V0JjYld4V012UU9WWVpILWk4NS05R0FOaWhCaFd5ZmswMGh3amFHWFp5RTBIYWNZWkhVZWtmd3dpeFhvd25qN1VsVWcxa2NBVDBhZ0JJeXFJYjJCNndibE1jVXdwNW02cTNraW4tMUY2ZnZuRTZxN0FwZkgtOENzcFMycUczekRLTjBNcDBIdWUxNDNBNUFkT0oybXlIWEptU1ppMFYzbFh2eUxCSGN5SU94ejFXVVRR?oc=5"
+},
+{
+"name": "Deutsche Welle",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOc3VNSG5XZmdoVGxKbWt4YmxFekF1S0JBSTNlblpYMWpSRTNibzFQbU53U0lGOF9UNXRqZlBKMWNjeld0R3Y4OGdrUXI5SUk5bFFVSzJXTmZrbWREbE53eHFnMV9oaE1rSjFwamdmODBZLWpPaXpvaVJUSDBRZ2dGRnFIcHJVdGg5bzRVazFORXrSAZABQVVfeXFMT2dLTVZvb0EyU2xiVDMtTFMxWW9Sd2hqWWRmclFRNFdfQzZydUhmMk95enhabWhLSDJyMTdieG9WRHNPa1d5OFZwNV80VGFmaU5sUC1rZC1mM3Z4Z3V5UGF3SmYyTzh5ajRHYXdhcDZWUkVYdmtCckp3UU1JMklJRVJ0c05XdjFuaVJrdGEzY3NX?oc=5"
+}
+]
+},
+{
+"id": "global-russian-strikes-on-kyiv-kill-1-wound-13-after-ch",
+"section": "global",
+"topics": [
+"politics",
+"courts",
+"world"
+],
+"date": "Dec 27",
+"noRight": true,
+"headline": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
+"summary": "Russian missile attacks on Kyiv killed one person and wounded 13 after a 48-hour US-backed Christmas ceasefire ended late Friday, Ukrainian authorities said. (AFP)",
+"sources": [
+{
+"name": "AFP",
+"lean": "wire",
+"url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends"
+},
+{
+"name": "CNN",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNY19QWEZZaFFnNlJXSERKX3RJUUJsOFZ6WUhrMl9ocEN0RXllY0hzeHJacFctbEdMblZEd0ZNcVhzTDdtLU52bVRCcHlBb2E5elFMVmJwdl9yQXlwLTE0R0JtV1FLc2FBblBpZEdZUzZzV3FBZjM0X2MzMkpFNkEtaEZNWmFwdUlVV19BRA?oc=5"
+},
+{
+"name": "CBS News",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdlVrZWRrNkdHNklsa3lwb1pGdzZValJNb1YycEVZNzdLMDJCNTZUYmVVLWVITXNlZ0RtY1VrczE0VjJka2pKZ09QMDFnOG1MVHloZ0kzS0o4X0RqNFRwVXJ6dGJDWlBGVzQ5d1hIR3c2T28xekJuUUVTTEQ3ZzEwVW50RQ?oc=5"
+}
+]
+},
+{
+"id": "global-serbian-presidential-frontrunner-says-it-is-too",
+"section": "global",
+"topics": [
+"business",
+"courts",
+"world"
+],
+"date": "Dec 26",
+"noRight": false,
+"headline": "Serbian presidential frontrunner says it is too soon to blame Russia for deadly blasts",
+"summary": "Radomir Saičić, the frontrunner in Serbia's presidential election, warns against rushing to blame Russia for the Barič factory blasts that killed 20. (Fox News)",
+"sources": [
+{
+"name": "Fox News",
+"lean": "right",
+"url": "https://www.foxnews.com/us/serbian-presidential-frontrunner-says-too-soon-blame-russia-deadly-blasts"
+},
+{
+"name": "New York Post",
+"lean": "right",
+"url": "https://nypost.com/2026/12/26/world-news/serbias-presidential-frontrunner-says-its-irresponsible-to-blame-russia-for-factory-blast-that-killed-20/"
+},
+{
+"name": "Kyiv Post",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1lRWFnVnZFbUFiRzV4UUR0dW9TaF81ZVdXTklrM2l4blNrQ2F6NWg2cGM4S3hweE5lSEJVTzRiY01LaUEwYzktYXVHZw?oc=5"
+}
+]
+},
+{
+"id": "global-japan-adds-35-airports-and-seaports-for-military",
+"section": "global",
+"topics": [
+"defense",
+"world"
+],
+"date": "Dec 26",
+"noRight": true,
+"headline": "Japan Adds 35 Airports and Seaports for Military, Coast Guard Use",
+"summary": "Also reported as “Japan designates 35 more airports and seaports for use by SDF” (The Japan Times).",
+"sources": [
+{
+"name": "The Defense Post",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ2dfeEJONmxIajZvU3RYXzUwcFRlQS02TXpCS0gtZkh6TXliUDRTRjJQakEtU2pmTUdqRjNEUVd5MWJBZEtvanhKZy1FRlB5MXRLYVZ1a3RrLUVUVkxyUTNCbVVOTG4tYzEyVFduTXhqQWlfUFp6X3p0MTZqQ3ZodEQ2U05Ndzg5ejVyM1ZHTXZUbGkxOHgzUDBBT1N0OExzbVA1aWNB?oc=5"
+},
+{
+"name": "The Japan Times",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVVFfT2xyV2RvdE9DWUpkNGp6NzFIaDJ4bXN6cXNEMG9FLXM1bERJYXFTNlV4SGFwU1kxWnFvWVA3SlUzTjBzWEYwbmZwYkpHSFRBUWNOT3ZVSk8wRE5yVEZVRElROEVReWtIWGQxQl9lV0M5ajktMzZ2YjRxQWxrSkRYWXhadjF2dy1OQg?oc=5"
+}
+]
+},
+{
+"id": "global-drone-that-crashed-in-southeastern-poland-was-li",
+"section": "global",
+"topics": [
+"politics",
+"defense",
+"world"
+],
+"date": "Dec 27",
+"noRight": true,
+"headline": "Drone that crashed in southeastern Poland was likely Russian, Polish minister says",
+"summary": "A drone that crashed in southeastern Poland was likely Russian and had been sent off course by the Ukrainian military, the Polish defense minister said Sunday. (WLWT)",
+"sources": [
+{
+"name": "Associated Press",
+"lean": "wire",
+"url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1NFLWVSYVNZZTRvNEhLUlQwRkhHU1NvVFdZdmNSY3I2V1pPdHZMZjQ1cndaaXFablcyVHVjMUtVNVFjbjdQNUg5Umx3NGp4dDZQUDVlMjlRMW94NTBJME9xdFZzajF2LXAzOGNHVER3VUVFc25mR3cyaUVQSFRDaE9Tb2VZUTdNNk1pVU84dURFcU02am5XckU4MDJnWUU?oc=5"
+},
+{
+"name": "WLWT",
+"lean": "mainstream",
+"url": "https://www.wlwt.com/article/russia-drone-crash-southeastern-poland/74797767"
+},
+{
+"name": "South China Morning Post",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZTN4QUhSOWN5aWZ1TTFlbHRXVkR5ZjdpVjhBMGE4ckMzRG5lcXI5ZlY4WGJOR2c4clRjSHRHQzduc21ZVkZRT3IyelMyODRabzJqeS11Y2Q1cXVkTDFsLXZ0aGUxa0RnRkN1QzhPelVCRmVNNlYtMmU1anNKX2VIV2lCcksxODlwVG8ySlZMWHI4VGxkVmp4cTVpcWtwZEo5c1V3VHBxVUZhWWFUenRDc1BJblVjUdIBtgFBVV95cUxQRTRPRzFCazFtQUZQUUJqaldUQ3VjTXNTU0UxWGpqNkNpcWNuNjRXeUVkNlhIWXlTaDZHbUpsQV9zVGtvY202LW1WU0VWSkhzUE5PeE5temxvVmU0bUxFVUNFRlplcEw1WXlWeGY1T0RTLVdGcGRWaElRdk9Gc0w0MlpSS3ZMUnRGWEVyRi10a25uc0lCWjBicUMzckpBS0FrQWo1WjdUZzY0VGthM1hHV2FqUWRaQQ?oc=5"
+}
+]
+},
+{
+"id": "global-western-wall-rabbi-assaulted-by-haredi-extremist",
+"section": "global",
+"topics": [
+"faith",
+"world"
+],
+"date": "Dec 26",
+"noRight": true,
+"headline": "Western Wall rabbi assaulted by Haredi extremists while returning from holy site with family",
+"summary": "Also reported as “Western Wall rabbi attacked by ultra-Orthodox extremists in Jerusalem” (Ynetnews).",
+"sources": [
+{
+"name": "Times of Israel",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQLTFVbEVXXzJKZEhTU0RGa09RRFJqNTRzVnNtVHk1VVlJdk50X2VudUY5ellEVl9iWEtsNzNnYTFXc1AzeE96blJEYnhxMDN2cDdxNk5UQWVVQURoQVhiQUNMdGM4dHRySGhsVEhBd0ROek81cnVyWTFvblQtUzRRa0VOTmR5RmRvejhwTFViZjEwZUdVRU9kQWExZGdRNjgwZzVIVmlhaDhKZ00zYWpiQk9iMzhPUl9TYnNFZ3hFTHbSAcYBQVVfeXFMTlYzMUVPTjVMdU9tbFpyTnZHT09hbjJYYkVLazZlR05fQTBUeTBNcTI5RHhRQjhNaGNvckpXN2hPVXZsTHJSbjFxRW1aZjJ6VUxuZnFSc1dsNDRnUEhTbEhDVS1Jb19rTkhnUFBxSHl6UlNXQkY0QVViY3JTeXJXUnFPSTV1cEp6a1hJdjdZSTMwemZaWi12elJoRURfWUhGNXBPdnVfR2N2b085RF9IZDJnNm5zdnJreGlhN2VOYlZkWFdoLWt3?oc=5"
+},
+{
+"name": "Ynetnews",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wSnRPTGhKVHBmMGo2MFBHWlZkQUxWdFZ3LU1UY2VwS3FvS2R3S2k3M3NxWUllWjZTWHhLUG85XzZGdldsZkhHbkY1ZDZsWkFHdFhBbHVZRzVVNkxjTGpRNl91QTVBSk0?oc=5"
+},
+{
+"name": "Haaretz (subscription)",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMingJBVV95cUxONGlUbjNVcXNjbTRqaEZqelMwa0o5MGdSZVpvVGZLZ0pYQjhyU1Azamx4S215ZmV1X0F5YVJXTHNZN3VxbWU0NDRUenhyQ1lpdVdtaGJkWUVKTkR2WXdYX2Rrbmw2d3FubWxXMHNRcmhTRW9oWlpUd1NWU3lrX21BQU9UZUxiRVpoamRJYjRmYUZORzdzQTZhYVZtcUNSUnpTSnZ0cWJTcEVhUWFHWWpqNHBmcl9vSmtkWTV0b1NKTlVVQnA3OVpwbGZzQUU0ZUtTdDQ0NzItaWRwa0tvNy1HYzEwZ1NXdTJ2c1BQeUxfMjBUNVljdkxTOENGNUUxZmkwcVRpcTZuR1RTcmJnS195aHJXM1Jta0IyQm5mYnhR?oc=5"
+}
+]
+},
+{
+"id": "global-iraq-s-crackdown-on-kataib-hezbollah-threatens-i",
+"section": "global",
+"topics": [
+"defense",
+"world"
+],
+"date": "Dec 26",
+"noRight": true,
+"headline": "Iraq's crackdown on Kataib Hezbollah threatens Iran's influence",
+"summary": "Also reported as “Iran war updates: Kataib Hezbollah threatens US embassy in Baghdad” (Al Jazeera).",
+"sources": [
+{
+"name": "Jerusalem Post",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqOVg2dEpYaHFNbUdXLUZEUEUzdXRXQnJSRzFmS3M0ZGJiNWExS29KOVV6T1VxbDhvcVhEN2FteUdISnY5NHNla0ZOR2x0SU56REs1M3paenpHM3pM?oc=5"
+},
+{
+"name": "Al Jazeera",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRlY5R2oxWTdBWDA3YzZMMnQ4RlQzc0kwMk5FUUF6THI3TjJGUW84SThZSE1HWVJCYXZoUDZ0Q2gwdVB2NzR2R1JDT3NCRm9OcmkzTmF3Szl3YVB3ZktZaG1kQ3FQNDZEODYyX2ZzNmZpVm5LS19TZm12cHBydHRZV0FLNGVETVZ4N3BXdFpVVEtoMzZLWXdGUFBrQWtMRzBMYXBVR1luTTVxVEpTWElnVXl1Mm56eFRYMkpQMVp30gHDAUFVX3lxTFBYelJtQzhHVXVyME5pRVZXMzlGeDRCREc1QkxKUHIzRGtDb25sUExyaklKN21aSDM1bU9KVTB1M2JkOU5YUXhfd0RLeTFZRWowVUQzVW5qOGdqTDd0a2pMWjZESjU5SDNoVlpQZlZkeTg5OW1XVk83ZlZkNXJKaTloNjZMNGVQYUw2dTVwUEJ1V2d1ZmhXcXE2dTZPMkY5aE9hTWlrbkxQcFgwS01CeFByUGxuVE9wNjgyaVRxLTJBVlh6VQ?oc=5"
+}
+]
+},
+{
+"id": "global-idf-confirms-killing-of-hezbollah-military-chief",
+"section": "global",
+"topics": [
+"defense",
+"courts",
+"world"
+],
+"date": "Dec 27",
+"noRight": false,
+"headline": "IDF confirms killing of Hezbollah military chief Bilal Abu Issa",
+"summary": "Hezbollah said its military commander Abu Issa was killed in an Israeli strike on Mount Lebanon. (New York Post)",
+"sources": [
+{
+"name": "New York Post",
+"lean": "right",
+"url": "https://nypost.com/2026/12/27/world-news/idf-confirms-killing-of-hezbollah-military-chief-bilal-abu-issa/"
+},
+{
+"name": "Sky News",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOW5WWlAwdDlGUlctZHF5TERHSGJrUlNKcTNyM1FWQWxiNDhucWQ3MGtoNzdHU1V5R0tDa2NHZGZyRTQ3bzkweUlZd1RLLVJHbmo0NHVoMnhrek5xVjNlUmZFVC1IX19oOVhpYzF1bUxFM2Y4Q1IwaDM0cEk5dUc2THNVRFhpenlJLU1jQ2NmcENYZXlDam9wTlh1Z3RVWlNZVV9RamxEZ1pZOVU?oc=5"
+}
+]
+},
+{
+"id": "global-thousands-flee-sudan-s-gallabat-as-army-rsf-batt",
+"section": "global",
+"topics": [
+"defense",
+"world"
+],
+"date": "Dec 27",
+"noRight": true,
+"headline": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
+"summary": "UN migration agency says 5,000 people flee the town in a single day. (Al Jazeera)",
+"sources": [
+{
+"name": "Al Jazeera",
+"lean": "mainstream",
+"url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss"
+},
+{
+"name": "The Defense Post",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeTRjbmNiVEhoM2IwS2JiWFM0X2xfR1ZjR0R3RFlnWm0wVE01b01JdTl2OG02dWE4blpwbTVmdlotcnpIUV9weG1PUWRjbnpPelRfUlFmVXVqaGpDWDFhZk0zcWJMbl9teVExTkpzTzZMY3hfbjN4VVgyYnpLaW56UEkwOW4zR1JvaUdMMUtyTDctd0twQzJWU2hpeG1Pb3BPaXFB?oc=5"
+}
+]
+},
+{
+"id": "global-iraq-puts-forces-on-highest-alert-after-kataib-h",
+"section": "global",
+"topics": [
+"world"
+],
+"date": "Dec 27",
+"noRight": false,
+"headline": "Iraq puts forces on highest alert after Kataib Hezbollah warns residents near US Embassy to leave",
+"summary": "The Iran-backed militia Kataib Hezbollah threatened business partners of Prime Minister Ali al-Zaidi. (New York Post)",
+"sources": [
+{
+"name": "New York Post",
+"lean": "right",
+"url": "https://nypost.com/2026/12/27/world-news/iraq-puts-forces-on-highest-alert-after-militia-warns-residents-near-us-embassy-to-leave/"
+},
+{
+"name": "Al Jazeera",
+"lean": "mainstream",
+"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcWtxdXhNSFYzTE1LMm9mQVVDZENEb2JOVXJsZWw5STQ3aGx2S2J5RDE0V0p3TnBnZGk3a2ZJNDdxYUhqbjRPZHdaSmpoZFBybGlRbUJ5UEFCalhSRUJiSXFBT05nVkprYnF5aHVCckM5aUVoN0pSNXVtRmJVZmZpTXNpcFNraWdMUDRVaUpLVVJLbTJaeWN0SWRVOVdEbS1RMm1lRnlnOEpaUE91YjQxcmV3X1ktUdIBuwFBVV95cUxOaXlXQ3RqRC1FS1FldGhpT21BQzhHM0hzOGV0dV9lWlVxUGpQd25BR3NqdWR1NzBaSTAwdnpwNFQ4YWxXS0RqcG5iWVNTNHZGVGs3VUd3VU1HN0FWd0hPTFFJZXR2azFMR1ZxNy1LZ1ZNY2cxQ1RwajFvOEFzdDIyRnRxSFhsc1NaanZ3NFktLWdLRHZYd09TSGFGa1FmXzVheU01ZnAxd3RQVzJPYTRpanl3NEdURmhuMkM0?oc=5"
+}
+]
+},
+{
+"id": "global-nearly-70-people-including-a-dozen-cops-injured",
+"section": "global",
+"topics": [
+"courts",
+"world"
+],
+"date": "Dec 27",
+"noRight": false,
+"headline": "Nearly 70 people, including a dozen cops, injured during anti-government protests in Tel Aviv",
+"summary": "Thousands of Israelis returned to the streets of Tel Aviv Saturday to protest recently-elected Prime Minister Gadi Eisenkot and his government, leaving nearly 70 people injured, including a dozen police officers. (New York Post)",
+"sources": [
+{
+"name": "New York Post",
+"lean": "right",
+"url": "https://nypost.com/2026/12/26/world-news/nearly-70-people-including-a-dozen-cops-injured-during-anti-government-demonstration-in-tel-aviv/"
+},
+{
+"name": "CBS News",
+"lean": "mainstream",
+"url": "https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot/"
+}
+]
+}
+],
+"held": [
+{
+"section": "global",
+"headline": "Iran puts military expansion at heart of budget as economy falters",
+"why": "Only Iran International so far",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE91T01KNmE1Vmpsc19jLXR6TVJRS0lQYVpUSFVrM1lUd0lsdnpBX1I3cWpNc0ZlZjBLMDJKOWl0LWFtY2g5ZGN3TEV0YU9tMWNWNWc?oc=5"
+},
+{
+"section": "national",
+"headline": "Only 3 Airlines Still Fly Passenger Boeing 747-8s: The US Military Wants Them All",
+"why": "Only Simple Flying so far",
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVGJya3RpNWJsektQUkFQbGZWc0lZaFYwZlhCdVZQUmw3ZUJ0S3g4enl1elczMFBDTEh6MVhZN3N3dzFwSFMzQXlhOGlRZGtUVXJ4Z0JtdzQxTVRsc3BmX1llMHgyU3NUcGNXU0xxMldOVFotak5PMWR2R0JjMWstcg?oc=5"
+},
+{
+"section": "national",
+"headline": "Investigation launched after Royal Navy warship HMS Glasgow took on water",
+"why": "Only BBC so far",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WZXZwYjhVcUtEaVFLOHZhZEE2UTJ6UmczMHJTejR3T0J5SzZSei04dmN3ak5XdWJ1MG1jTEIxT3U4SExtdVVBaTdZbHNtdUh0dGgyLXNqMU14YnM?oc=5"
+},
+{
+"section": "state",
+"headline": "Amy Acton has a long to-do list as Ohio governor. Here are 7 major challenges awaiting her",
+"why": "Only cleveland.com so far",
+"url": "https://www.cleveland.com/open/2026/12/amy-acton-has-a-long-to-do-list-as-ohio-governor-here-are-7-major-challenges-awaiting-her.html"
+},
+{
+"section": "global",
+"headline": "Taiwan’s Hai Kun Submarine Conducts First Deep-Submergence Trial",
+"why": "Only Naval News so far",
+"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSUVMV2hobUE0Q1JOQmRkYXBfZWxQbXo5UFRsSGJ1bmxIWllHZ0lFZ1dvY3AwT3owaXhaQktZMVNrLV9FNmloMVZheFdGUG1UeE8wSmxRZXBvRkYxYmszVmxsemx2NHF3Z3FtMTNnTWhrY3VrSkJ5b1d3ajgyV181emJjc2F1bE11TTQ5aVdGT1BuQ0t4T2gxeGhsT0RZVnRY?oc=5"
+},
+{
+"section": "global",
+"headline": "Live - Iraq on alert over Iran-backed militia threats, Israel targets Hezbollah military chief",
+"why": "Only Iran International so far",
+"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2Rzg2Y2dnOU14UjhTVjNPWFpxcHlsNjRsaVJMdVI3OWJWMnQ2VnVSRlg1WGh3R0FVR1BNTVdZRGtVWUFRVUUwcUVZRG8wNUlTTXlMUTZXaVhvY2R0ZGc?oc=5"
+},
+{
+"section": "global",
+"headline": "3 China AI Hardware Stocks Retail Investors Are Watching For Data Center Growth",
+"why": "Only Yahoo Finance so far",
+"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQTFZWnhxX2hBTzlFdkVmeVBmTW82aXFHZmEwbF9tc1doZzFxZ0VvRk5jWEhVX3NzQTJkSUM1b0pSRjNOcXpEN2IxbDVFZnR2ZXNodkRnemdieUdHWVhubk1jRGpkQjFDOXpXM0xkenQ4Q0FTSXQxNkYzYnUyUVlYV0pwUHZoeG0yZ2ZPWkxVSUs1RTdz?oc=5"
+},
+{
+"section": "national",
+"headline": "How Many VIP-Configured Boeing 747-8s Are Still Flying Worldwide?",
+"why": "Only Simple Flying so far",
+"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOLUVsaDNGdnZjc2FkQTZjUlc3NzV2MXVrRU9TX2YtTFJ3c2ptQ0RXeHVoWGZCQmVGT0ZEMENBUTgxREo1T3R2MFRJak9iZTFxRnROX2wwM0xCWTRoM2oxZjYyaXlnRHJ4ZjNGRmdNajF0bC1lZW1IV0M0NUpXTWpUQ0M5VlNUSVptNDZ6YnNmRQ?oc=5"
+},
+{
+"section": "continental",
+"headline": "Canada moves to explore trade deal with Qatar as Carney seeks to reduce US dependence",
+"why": "Only Hindustan Times so far",
+"url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTURRQkV3cUZ1b25YeWhuMkdRSlVMbHFoMWtwT2lBTEl4TXhnS3N4UzlNQjJ5UzlrQWlFdGtvelJtb0ZrMU44a3ZybjVYTEotTm5KS3lsR1JtWEtvUFZRSjczenNpMHlrZ0pRVGRqOThjUmpNMVVIN1o4RkVPNnVKNHVFRGJySkVUWUx3TnRUV20xRzNOaDJEaW4ybVpGMnVwMTFROEc4ZnpzdU4ydEt0SzE1M09rVC1YSV9QZUQxMHdrODZORGgtNnY3c20yR2dYTHVnTDRpeXdHc1U4Q2otMDl30gHnAUFVX3lxTFBpcDZQSjMzaW9MN0xIQkpLRkNsTk85ekcyd09Ncm1UU1hCR0RoREdsTDU3bDZlVlNvbUpGbmxPSG0wUW9lNFBVX3lwdnNvY2hJS19ySGt6T0toMkxDVWFheWNEWWxhdU1tbUFZQ0FOVnY2QVhQeUU3SU9uMzRUbDVCVng0aG9JajRzVHRUbDd3R2o2eTZyRlYwMXQxY0V3QmFmMHFwWW9QR3ZJTXlMSUx4OWs4V0Yzd2tvR01kRURtN3dKal92VmNWOWFoMmNNRy1La1NtV3hwNl9JWVJZejFuLUJ3R1pndw?oc=5"
+},
+{
+"section": "national",
+"headline": "How China’s navy is teaming manned patrol planes with drones to hunt submarines",
+"why": "Only South China Morning Post so far",
+"url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZk9oa2ROVmJxa1p6aktwRDR3R3h1SS1lWWVLSXk0VS1nNUpfWFBoOG9lNHBQOU1pNlBOMWpqVGpiSFdNVzBGU0N5NWJ2b2ttSG4wWnhrMk1DTW55Z25xeUVwNUVBVDg5YjV6OUc4QnozS2FKbVhnZnpXbWRSdTljMTBmbVU4REJyNnNGZGxpbDZSZ3hadTJHSEFJZ0dacVczcHA3WGItWXZnTFV5VUc0RC1NSWVkSHZ6WUFwOEJZQ0RhUdIBwgFBVV95cUxNbWowdTRQb0ZHekZNN3BZYXM0enJtQWZPUnM4a2hXOFZ2YjB0UUxaSlFMd1pWWHFibEZuTThIMXpiSURKRW9PejlnRkd1c0Q0a0s3MXhvem4ydlR3Unh1NmtoVW9Xd19GZXhJU1lHdVI5VEFyOHhaOTl3WDJOZUJzbHA2WHBfT1ZrMzl1MXQwbXQ4ZlZMSDJJTDlsUDdjMGhXeF9KMWpUV21PRHJBcDNqUFpDNXJ6NzlzX0hITGlZdjBoQQ?oc=5"
+},
+{
+"section": "national",
+"headline": "Cathie Wood Just Sold Nvidia Stock and Bought Archer Aviation. Should Investors Follow Suit for 2027?",
+"why": "Only Yahoo Finance so far",
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSnlXaW9ta24xNExOcHN5OFQ2VjJwZjh6d01IVGZMVFlLVFFJc1NZSWhiVmw0TDR3eEtpNEd4RVFfdk02RTNtbC1QZ055cjRWQjZNekdJU2Z5X0FCOHhXQ21jbnN2Qm15WUVma1Z0UkxUQ25xUk5fTGVzQnpsX0NDRGdHRUlxcXRuVmZUOEE2VFNkZGQ2NVBNVA?oc=5"
+},
+{
+"section": "global",
+"headline": "Israel’s campaign against Iran-backed Hezbollah and Hamas enters the Eisenkot era",
+"why": "Only Iran International so far",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzTlhxM1g4ckRMVFgtMHNodzR6VmdLeHF2MWd5M01sTml5R3VzZVRLUmJmMF9Ec0ZORk1GQ2o2YnlFa0FXN0FJekpKMU9WeXh4blE?oc=5"
+},
+{
+"section": "global",
+"headline": "The US naval blockade is strangling Iran's economy, and Tehran's budget assumes zero oil revenue",
+"why": "Only Fortune so far",
+"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYm5scm1RRGhKNGRnRERlZWV5Z3BnVGtzUEZKZkc1blZaQVRnSFo0UE5kUFJhZ1RBQU5Fd0ZWWkdwTTl3LVhHak9BbEE2akhOSk1kT0F2ZWhlaE9LMTFBV2Z5MEVTem8zdXQzMWFhZ0RQWTdmYUlFb1VWT0E1ZTQtcHZCVDlZRWl4SGh0T0phMGgtV3BPSmc?oc=5"
+},
+{
+"section": "state",
+"headline": "Join in urging outgoing Gov. DeWine to commute death sentences",
+"why": "Only Akron Beacon Journal so far",
+"url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPeUl5UjJLYWhkZi1McUlZa3AxQlFSdHlyZEQ3cGtQNHhaZ0l3OXJrSGY1bkprTVdKNkpWbkNsZHdSTS1KZ2s0Z0IyVGVPa2xtenJiM2NSQ0JCcm9heHNPdDF2ejV6WVRxQVVpMlIzRDdOZVpTcmNJRENaSUhFNXlTYXdTRDRRZXFxemRSU0NLNkhhdFJSZTYwRkdJYmZBYjg1Q1lKWklrekpwWEdEQy04T2JrY3pxWm9XMjZnRTdJakZnd3J1N1BSTUQ1MGlCckRhNTY5ZjF3NE9ZcXd5V2ZBb3IwOTNOdHFoTGExT204S0w4MVVjb055d1Q3b3FlVVU?oc=5"
+},
+{
+"section": "global",
+"headline": "Mobs attack Christians celebrating Christmas in India’s West Bengal",
+"why": "Only Catholic News Agency so far",
+"url": "https://www.ewtnnews.com/world/asia-pacific/mobs-attack-christians-celebrating-christmas-in-india-s-west-bengal"
+}
+]
+}
