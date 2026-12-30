@@ -1,0 +1,441 @@
+{
+"id": "2026-12-30-noon",
+"label": "Wednesday noon edition",
+"generated": "2026-12-30T11:45:13-05:00",
+"stories": [
+{
+"id": "national-donald-trump-defends-cuba-strikes-at-summit",
+"section": "national",
+"topics": [
+"politics",
+"defense",
+"energy"
+],
+"date": "Dec 30",
+"noRight": false,
+"headline": "Donald Trump defends Cuba strikes at Summit",
+"summary": "Donald Trump has defended the US strike on Cuba, saying he ordered the bombing partly to “drive communism out of our hemisphere”. His comments come after Monday’s attack on a Cuban shipyard sparked international condemnation. (AFP)",
+"sources": [
+{
+"name": "Fox News",
+"lean": "right",
+"url": "https://www.foxnews.com/world/trumps-cuba-strikes-fuel-kim-jong-uns-case-expanding-north-koreas-nuclear-arsenal"
+},
+{
+"name": "New York Post",
+"lean": "right",
+"url": "https://nypost.com/2026/12/29/world-news/cuba-weighs-military-strike-against-us-as-iran-urges-havana-to-retaliate-for-trump-bombing-drone-facility/"
+},
+{
+"name": "AFP",
+"lean": "wire",
+"url": "https://www.france24.com/en/donald-trump-defends-cuba-strikes-at-summit"
+},
+{
+"name": "UPI",
+"lean": "wire",
+"url": "https://www.upi.com/Top_News/World-News/2026/12/30/Kim-Jong-Un-Trump-Cuba-speech-Supreme-Peoples-Assembly/3521798619631/"
+},
+{
+"name": "WLWT",
+"lean": "mainstream",
+"url": "https://www.wlwt.com/article/world-leaders-trump-us-strikes-cuba/74816912"
+},
+{
+"name": "The Hill",
+"lean": "mainstream",
+"url": "https://thehill.com/homenews/administration/6307217-nikki-haley-criticizes-trump-cuba-strike/"
+},
+{
+"name": "CBS News",
+"lean": "mainstream",
+"url": "https://www.cbsnews.com/news/cuba-strikes-2028-potential-presidential-candidates/"
+}
+],
+"top": true
+},
+{
+"id": "global-russia-ukraine-start-swap-of-prisoners-after-exc",
+"section": "global",
+"topics": [
+"world"
+],
+"date": "Dec 30",
+"noRight": false,
+"headline": "Russia, Ukraine start swap of prisoners after exchanging deadly strikes ahead of 48-hour truce",
+"summary": "Russia and Ukraine ‌each exchanged 350 of ​their military personnel ​in a prisoner swap, the Russian Ministry of Defence said, after the two countries carried out deadly strikes just hours before a U.S.-backed new year ceasefire is due to take effect. (CBC)",
+"sources": [
+{
+"name": "Fox News",
+"lean": "right",
+"url": "https://www.foxnews.com/world/russia-ukraine-swap-hundreds-prisoners-despite-unease-before-next-ceasefire"
+},
+{
+"name": "CBS News",
+"lean": "mainstream",
+"url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
+},
+{
+"name": "BBC",
+"lean": "mainstream",
+"url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss"
+},
+{
+"name": "CBC",
+"lean": "mainstream",
+"url": "https://www.cbc.ca/news/world/russia-ukraine-attacks-truce-prisoner-exchange-9.7476964?cmp=rss"
+},
+{
+"name": "NBC News",
+"lean": "mainstream",
+"url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-war-miners-trapped-us-christmas-ceasefire-prisoner-swap-rcna617019"
+}
+],
+"top": true
+},
+{
+"id": "national-at-least-34-men-found-beheaded-after-mozambique",
+"section": "national",
+"topics": [
+"faith"
+],
+"date": "Dec 30",
+"noRight": true,
+"headline": "At least 34 men found beheaded after Mozambique church abduction",
+"summary": "More than 34 men were killed after gunmen attacked a church in Mozambique and kidnapped 50 men. The attack happened at a Catholic church. (UPI)",
+"sources": [
+{
+"name": "UPI",
+"lean": "wire",
+"url": "https://www.upi.com/Top_News/World-News/2026/12/29/mozambique-34-men-beheaded-church/5941798573394/"
+},
+{
+"name": "cleveland.com",
+"lean": "mainstream",
+"url": "https://www.cleveland.com/news/2026/12/34-men-found-beheaded-after-church-kidnapping-in-mozambique-16-others-missing.html"
+},
+{
+"name": "CBS News",
+"lean": "mainstream",
+"url": "https://www.cbsnews.com/news/men-beheaded-kidnapped-catholic-church-mozambique/"
+}
+],
+"top": true
+},
+{
+"id": "national-trump-says-he-has-strong-feeling-putin-wants-to",
+"section": "national",
+"topics": [
+"politics",
+"defense"
+],
+"date": "Dec 30",
+"noRight": false,
+"headline": "Trump says he has ‘strong feeling’ Putin wants to end Ukraine war",
+"summary": "President Trump said early Wednesday that he has a “strong feeling” Russian President Vladimir Putin wants to end the nearly five-year-long war with Ukraine. (The Hill)",
+"sources": [
+{
+"name": "Just the News",
+"lean": "right",
+"url": "https://justthenews.com/government/diplomacy/trump-says-he-has-strong-feeling-putin-wants-ukraine-war-end-ahead-prisoner?utm_source=justthenews.com&utm_medium=feed&utm_campaign=external-news-aggregators"
+},
+{
+"name": "The Hill",
+"lean": "mainstream",
+"url": "https://thehill.com/policy/international/6308006-donald-trump-vladimir-putin-russia-ukraine-war/"
+}
+],
+"top": true
+},
+{
+"id": "hemisphere-christian-leaders-react-to-us-strike-on-cuba-no",
+"section": "hemisphere",
+"topics": [
+"faith",
+"world"
+],
+"date": "Dec 30",
+"noRight": false,
+"headline": "Christian leaders react to US strike on Cuba: 'No more bloodshed'",
+"summary": "The U.S. airstrike against targets in Havana, Cuba, prompted reactions from Christian leaders across denominations, including Franklin Graham and Douglas Wilson, Secretary of War Pete Hegseth's pastor. (Christian Post)",
+"sources": [
+{
+"name": "Christian Post",
+"lean": "right",
+"url": "https://www.christianpost.com/news/christian-leaders-react-to-us-strike-on-cuba-no-more-bloodshed.html"
+},
+{
+"name": "BBC",
+"lean": "mainstream",
+"url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
+}
+],
+"top": true
+},
+{
+"id": "global-israel-s-new-prime-minister-living-in-hotel-beca",
+"section": "global",
+"topics": [
+"politics",
+"world"
+],
+"date": "Dec 30",
+"noRight": true,
+"headline": "Israel’s new prime minister living in hotel because Netanyahu won’t vacate the official residence",
+"summary": "About three weeks after taking office, Israel’s new prime minister has yet to move into his official residence in Jerusalem. That’s because his predecessor, Benjamin Netanyahu, is refusing to leave. (WLWT)",
+"sources": [
+{
+"name": "WLWT",
+"lean": "mainstream",
+"url": "https://www.wlwt.com/article/netanyahu-delays-jerusalem-residence-move/74817897"
+},
+{
+"name": "CBS News",
+"lean": "mainstream",
+"url": "https://www.cbsnews.com/news/netanyahu-israel-prime-minister-residence-eisenkot/"
+}
+],
+"top": true
+},
+{
+"id": "national-trump-s-paid-early-access-to-truth-social-posts",
+"section": "national",
+"topics": [
+"politics",
+"business",
+"courts"
+],
+"date": "Dec 30",
+"noRight": false,
+"headline": "Trump’s paid early access to Truth Social posts for Wall Street likely unconstitutional: Judge",
+"summary": "A federal judge ruled Tuesday that President Trump’s paid service offering early access to market-moving posts on his social platform Truth Social likely violates First Amendment and Fifth Amendment rights. Judge J. (The Hill)",
+"sources": [
+{
+"name": "Fox News",
+"lean": "right",
+"url": "https://www.foxnews.com/politics/judge-rules-charging-100k-month-early-access-trumps-truth-social-posts-likely-unconstitutional"
+},
+{
+"name": "Just the News",
+"lean": "right",
+"url": "https://justthenews.com/politics-policy/all-things-trump/federal-judge-rules-100k-month-fee-early-access-trumps-posts?utm_source=justthenews.com&utm_medium=feed&utm_campaign=external-news-aggregators"
+},
+{
+"name": "CBS News",
+"lean": "mainstream",
+"url": "https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/"
+},
+{
+"name": "The Hill",
+"lean": "mainstream",
+"url": "https://thehill.com/regulation/court-battles/6306969-judge-rules-truth-api-unconstitutional/"
+}
+]
+},
+{
+"id": "national-kering-ceo-apologizes-for-saying-gucci-s-biggest",
+"section": "national",
+"topics": [
+"business"
+],
+"date": "Dec 30",
+"noRight": true,
+"headline": "Kering CEO apologizes for saying Gucci's biggest spenders were milked 'like cows'",
+"summary": "Kering CEO Luca de Meo apologized Wednesday for comments made about its luxury-goods clients during a town hall with Gucci employees, acknowledging that the company had taken its most loyal customers for granted. (CBC)",
+"sources": [
+{
+"name": "BBC",
+"lean": "mainstream",
+"url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
+},
+{
+"name": "CBS News",
+"lean": "mainstream",
+"url": "https://www.cbsnews.com/news/kering-ceo-gucci-customers-leaked-video-backlash/"
+},
+{
+"name": "CBC",
+"lean": "mainstream",
+"url": "https://www.cbc.ca/news/business/gucci-executive-comment-9.7477022?cmp=rss"
+}
+]
+},
+{
+"id": "national-google-says-hacker-stole-code-of-two-widely-avai",
+"section": "national",
+"topics": [
+"tech"
+],
+"date": "Dec 30",
+"noRight": false,
+"headline": "Google says hacker stole code of two widely available Gemini AI models in data breach",
+"summary": "Alphabet-owned Google said on Tuesday a hacker stole copies of code from two of its widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, in one of the first disclosed thefts of AI technology from a major Silicon Valley firm. (New York Post)",
+"sources": [
+{
+"name": "Just the News",
+"lean": "right",
+"url": "https://justthenews.com/nation/technology/hacker-steals-code-gemini4-ai-model-google-says?utm_source=justthenews.com&utm_medium=feed&utm_campaign=external-news-aggregators"
+},
+{
+"name": "New York Post",
+"lean": "right",
+"url": "https://nypost.com/2026/12/29/business/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach/"
+},
+{
+"name": "CBC",
+"lean": "mainstream",
+"url": "https://www.cbc.ca/news/business/google-gemini-hack-9.7477071?cmp=rss"
+},
+{
+"name": "CBS News",
+"lean": "mainstream",
+"url": "https://www.cbsnews.com/news/alphabet-gemini-code-stolen-cloud-breach/"
+}
+]
+},
+{
+"id": "national-here-are-the-top-10-most-insufferable-people-of",
+"section": "national",
+"topics": [
+"faith"
+],
+"date": "Dec 30",
+"noRight": false,
+"headline": "Here Are The Top 10 Most Insufferable People Of 2026",
+"summary": "From AOC to Talafreako, 2026 was filled with nauseatingly insufferable people, many who will come back to haunt in 2027. (The Federalist)",
+"sources": [
+{
+"name": "Catholic News Agency",
+"lean": "right",
+"url": "https://www.ewtnnews.com/world/us/top-10-pro-life-moments-of-2026"
+},
+{
+"name": "The Federalist",
+"lean": "right",
+"url": "https://thefederalist.com/2026/12/29/here-are-the-top-10-most-insufferable-people-of-2026/?utm_source=rss&utm_medium=rss&utm_campaign=here-are-the-top-10-most-insufferable-people-of-2026"
+}
+]
+},
+{
+"id": "global-uae-refers-flydubai-hijacking-suspect-for-trial",
+"section": "global",
+"topics": [
+"courts",
+"world"
+],
+"date": "Dec 30",
+"noRight": false,
+"headline": "UAE refers FlyDubai hijacking suspect for trial",
+"summary": "The United Arab Emirates attorney general has referred the man suspected of hijacking a FlyDubai flight for criminal trial on terrorism charges. (UPI)",
+"sources": [
+{
+"name": "New York Post",
+"lean": "right",
+"url": "https://nypost.com/2026/12/30/world-news/uae-orders-trial-of-flydubai-co-pilot-over-suicide-crash-plan-in-israel/"
+},
+{
+"name": "UPI",
+"lean": "wire",
+"url": "https://www.upi.com/Top_News/World-News/2026/12/30/uae-flydubai-hijacking-suspect-referred-for-trial/3611798642524/"
+},
+{
+"name": "Al Jazeera",
+"lean": "mainstream",
+"url": "https://www.aljazeera.com/news/2026/12/30/uae-orders-trial-of-flydubai-co-pilot-for-attempted-murder-and-hijacking?traffic_source=rss"
+}
+]
+}
+],
+"held": [
+{
+"section": "state",
+"headline": "Ohio Gov.-elect Acton announces nominations for state job and family services, aging agencies",
+"why": "Only Ohio Capital Journal so far",
+"url": "https://ohiocapitaljournal.com/2026/12/30/ohio-gov-elect-acton-announces-nominations-for-state-job-and-family-services-aging-agencies/"
+},
+{
+"section": "state",
+"headline": "Key dates to watch in Ohio Gov.-elect Amy Acton’s first six months",
+"why": "Only Signal Ohio so far",
+"url": "https://signalohio.org/key-dates-to-watch-in-ohio-gov-elect-amy-actons-first-six-months/"
+},
+{
+"section": "state",
+"headline": "DeWine’s final vetoes: DEI ban in public schools, over-the-counter ivermectin and more",
+"why": "Only Ohio Capital Journal so far",
+"url": "https://ohiocapitaljournal.com/2026/12/30/dewines-final-vetoes-dei-ban-in-public-schools-over-the-counter-ivermectin-and-more/"
+},
+{
+"section": "state",
+"headline": "Child marriage remains legal in Ohio as lawmakers fail to pass bipartisan bill",
+"why": "Only Ohio Capital Journal so far",
+"url": "https://ohiocapitaljournal.com/2026/12/30/child-marriage-remains-legal-in-ohio-as-lawmakers-fail-to-pass-bipartisan-bill/"
+},
+{
+"section": "local",
+"headline": "DeWine signs bills addressing gaps in criminal investigations",
+"why": "Only NBC4 Columbus (WCMH) so far",
+"url": "https://www.nbc4i.com/news/local-news/dewine-signs-bills-addressing-gaps-in-criminal-investigations/"
+},
+{
+"section": "local",
+"headline": "Columbus man charged in ketamine-related crash has lengthy criminal history near Cleveland",
+"why": "Only NBC4 Columbus (WCMH) so far",
+"url": "https://www.nbc4i.com/news/local-news/columbus/columbus-man-charged-in-ketamine-related-crash-has-lengthy-criminal-history-near-cleveland/"
+},
+{
+"section": "state",
+"headline": "Ohio legislature exempts hospice, opioid abuse treatment from in-person requirements",
+"why": "Only Ohio Capital Journal so far",
+"url": "https://ohiocapitaljournal.com/2026/12/29/ohio-legislature-exempts-hospice-opioid-abuse-treatment-from-in-person-requirements/"
+},
+{
+"section": "national",
+"headline": "Supreme Court handed Trump two big losses in 2026 as Dems schemed to pack bench",
+"why": "Only New York Post so far",
+"url": "https://nypost.com/2026/12/30/us-news/supreme-court-handed-trump-two-big-losses-in-2026-as-dems-schemed-to-pack-bench/"
+},
+{
+"section": "national",
+"headline": "China’s closest spy foothold to US soil comes into focus after Trump's Cuba strikes",
+"why": "Only Fox News so far",
+"url": "https://www.foxnews.com/politics/chinas-closest-spy-foothold-us-soil-comes-focus-after-trumps-cuba-strikes"
+},
+{
+"section": "national",
+"headline": "Pentagon Annual Report on Chinese Military and Security Developments",
+"why": "Only USNI News so far",
+"url": "https://news.usni.org/2026/12/30/pentagon-annual-report-on-chinese-military-and-security-developments-3"
+},
+{
+"section": "global",
+"headline": "Trump’s tariffs have been ‘abject failure’ in achieving any goals: Experts",
+"why": "Only Al Jazeera so far",
+"url": "https://www.aljazeera.com/economy/2026/12/30/trumps-tariffs-have-been-abject-failure-in-achieving-any-goals-experts?traffic_source=rss"
+},
+{
+"section": "national",
+"headline": "Person missing in water off San Diego after boat tries to avoid Coast Guard",
+"why": "Only CBS News so far",
+"url": "https://www.cbsnews.com/news/person-missing-water-off-san-diego-near-border-boat-tries-avoid-coast-guard/"
+},
+{
+"section": "local",
+"headline": "Columbus gun shop owner credits political blue wave for recent boost in sales",
+"why": "Only ABC6 Columbus (WSYX) so far",
+"url": "https://abc6onyourside.com/news/local/columbus-gun-shop-owner-credits-political-blue-wave-for-recent-boost-in-sales-lepd-firearms-range-training-facility-sandy-hook-obama-election-day-anti-violence-organization-brady-eric-delbert-erick-bellomy"
+},
+{
+"section": "hemisphere",
+"headline": "Trump uses holidays as ‘cloak-and-dagger’ cover for Cuba, policing America’s backyard: Christian Datoc",
+"why": "Only Washington Examiner so far",
+"url": "https://www.washingtonexaminer.com/news/white-house/4847689/trump-uses-holidays-cloak-and-dagger-cover-cuba-christian-datoc/"
+},
+{
+"section": "local",
+"headline": "Columbus-area pizza chain shares update on upcoming New Albany, Hilliard locations",
+"why": "Only NBC4 Columbus (WCMH) so far",
+"url": "https://www.nbc4i.com/news/local-news/columbus/columbus-area-pizzeria-shares-update-on-upcoming-new-albany-hilliard-locations/"
+}
+]
+}
