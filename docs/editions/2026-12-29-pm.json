@@ -1,0 +1,787 @@
+{
+"id": "2026-12-29-pm",
+"label": "Tuesday night edition",
+"generated": "2026-12-29T21:00:03-05:00",
+"stories": [
+{
+"id": "local-cuba-protests-against-us-strikes-held-around-the",
+"section": "local",
+"topics": [
+"politics",
+"defense",
+"local"
+],
+"date": "Dec 29",
+"noRight": false,
+"headline": "Cuba: Protests against US strikes held around the world",
+"summary": "#Demonstrators across several countries condemned #US strikes on #Cuba, voiced solidarity with the Cuban people and defended the island’s sovereignty. (AFP)",
+"sources": [
+{
+"name": "New York Post",
+"lean": "right",
+"url": "https://nypost.com/2026/12/29/world-news/cuba-weighs-military-strike-against-us-as-iran-urges-havana-to-retaliate-for-trump-bombing-drone-facility/"
+},
+{
+"name": "Fox News",
+"lean": "right",
+"url": "https://www.foxnews.com/world/cuba-weighs-military-strike-against-us-iran-backing-trump-havana"
+},
+{
+"name": "AFP",
+"lean": "wire",
+"url": "https://www.france24.com/en/cuba-protests-against-us-strikes-held-around-the-world"
+},
+{
+"name": "NBC4 Columbus (WCMH)",
+"lean": "mainstream",
+"url": "https://www.nbc4i.com/news/local-news/columbus/military-strikes-against-cuba-prompt-columbus-protest/"
+}
+],
+"top": true
+},
+{
+"id": "local-ohio-governor-vetoes-school-vaccine-exemption-bi",
+"section": "local",
+"topics": [
+"politics",
+"local",
+"health"
+],
+"date": "Dec 29",
+"noRight": false,
+"headline": "Ohio governor vetoes school vaccine exemption bill",
+"summary": "The governor issued the veto Monday, while approving and signing several other bills into state law, which comes as he prepares to leave office next month. Democrat Amy Acton will take over as governor on January 11. (Just the News)",
+"sources": [
+{
+"name": "Just the News",
+"lean": "right",
+"url": "https://justthenews.com/nation/states/ohio-governor-vetoes-school-vaccine-exemption-bill?utm_source=justthenews.com&utm_medium=feed&utm_campaign=external-news-aggregators"
+},
+{
+"name": "cleveland.com",
+"lean": "mainstream",
+"url": "https://www.cleveland.com/open/2026/12/ohio-gov-dewine-vetoes-schools-bill-with-dei-ban-standardized-testing-overhaul.html"
+},
+{
+"name": "NBC4 Columbus (WCMH)",
+"lean": "mainstream",
+"url": "https://www.nbc4i.com/news/politics/gov-dewine-vetoes-bill-that-would-have-banned-dei-in-k-12-ohio-schools/"
+}
+],
+"top": true
+},
+{
+"id": "global-at-least-34-men-found-beheaded-after-mozambique",
+"section": "global",
+"topics": [
+"faith",
+"world"
+],
+"date": "Dec 29",
+"noRight": false,
+"headline": "At least 34 men found beheaded after Mozambique church abduction",
+"summary": "More than 34 men were killed after gunmen attacked a church in Mozambique and kidnapped 50 men. The attack happened at a Catholic church. (UPI)",
+"sources": [
+{
+"name": "Catholic News Agency",
+"lean": "right",
+"url": "https://www.ewtnnews.com/world/africa/mozambique-34-kidnapped-christians-found-beheaded-during-attack-on-church"
+},
+{
+"name": "UPI",
+"lean": "wire",
+"url": "https://www.upi.com/Top_News/World-News/2026/12/29/mozambique-34-men-beheaded-church/5941798573394/"
+},
+{
+"name": "CBS News",
+"lean": "mainstream",
+"url": "https://www.cbsnews.com/news/men-beheaded-kidnapped-catholic-church-mozambique/"
+}
+],
+"top": true
+},
+{
+"id": "national-could-cuba-s-drones-even-reach-florida-experts-q",
+"section": "national",
+"topics": [
+"politics",
+"defense"
+],
+"date": "Dec 29",
+"noRight": false,
+"headline": "Could Cuba’s drones even reach Florida? Experts question Trump administration’s claims",
+"summary": "National security experts who spoke with Hearst Television say the Trump administration appears to be overstating the threat posed by Cuban weapons shown to the public, while U.S. allies question the legal justification for airstrikes. (WLWT)",
+"sources": [
+{
+"name": "Fox News",
+"lean": "right",
+"url": "https://www.foxnews.com/world/us-strike-cuba-shipyard-crushed-iran-style-drone-blockade-florida-strait-expert-says"
+},
+{
+"name": "WLWT",
+"lean": "mainstream",
+"url": "https://www.wlwt.com/article/could-cubas-drones-even-reach-florida-experts-question-trump-administrations-claims/74813121"
+}
+],
+"top": true
+},
+{
+"id": "local-police-investigate-large-fight-at-polaris-fashio",
+"section": "local",
+"topics": [
+"local",
+"courts"
+],
+"date": "Dec 29",
+"noRight": false,
+"headline": "Police investigate large fight at Polaris Fashion Place",
+"summary": "The Columbus Division of Police is investigating what they described as a large fight which took place at Polaris the night after Christmas. (NBC4 Columbus (WCMH))",
+"sources": [
+{
+"name": "ABC6 Columbus (WSYX)",
+"lean": "right",
+"url": "https://abc6onyourside.com/news/local/teen-fight-at-polaris-fashion-place-sparks-big-police-response-no-shots-fired-cpd-says"
+},
+{
+"name": "10TV Columbus (WBNS)",
+"lean": "mainstream",
+"url": "https://www.10tv.com/article/news/local/columbus-police-seeking-tips-fight-polaris-fashion-place-suspects/530-68b62e1f-4d49-4a12-af4b-a9da1ddea3a0"
+},
+{
+"name": "NBC4 Columbus (WCMH)",
+"lean": "mainstream",
+"url": "https://www.nbc4i.com/news/local-news/police-investigate-large-fight-at-polaris-fashion-place/"
+}
+],
+"top": true
+},
+{
+"id": "national-frontier-flight-lands-at-nyc-s-laguardia-airport",
+"section": "national",
+"topics": [
+"business"
+],
+"date": "Dec 29",
+"noRight": false,
+"headline": "Frontier flight lands at NYC's LaGuardia Airport after bomb threat, no explosives found",
+"summary": "The incident was called in at approximately 4 p.m. when pilots on flight 2652 reported there “may be five or six bombs onboard our aircraft.\" Passengers on the flight, which departed the Detroit Metropolitan Wayne County Airport, were safely evacuated. (Just the News)",
+"sources": [
+{
+"name": "Just the News",
+"lean": "right",
+"url": "https://justthenews.com/government/security/frontier-flight-lands-nycs-laguardia-airport-after-bomb-threat-no-explosives?utm_source=justthenews.com&utm_medium=feed&utm_campaign=external-news-aggregators"
+},
+{
+"name": "New York Post",
+"lean": "right",
+"url": "https://nypost.com/2026/12/29/us-news/frontier-plane-makes-urgent-landing-at-nycs-laguardia-after-active-bomb-threat/"
+},
+{
+"name": "ABC News",
+"lean": "mainstream",
+"url": "https://abcnews.com/Business/wireStory/frontier-airlines-plane-swept-new-york-after-bomb-139246777"
+}
+],
+"top": true
+},
+{
+"id": "local-one-man-found-dead-beaten-in-northeast-columbus",
+"section": "local",
+"topics": [
+"local",
+"courts"
+],
+"date": "Dec 29",
+"noRight": true,
+"headline": "One man found dead, beaten in northeast Columbus",
+"summary": "COLUMBUS, Ohio (WCMH) -- One person died after being found beaten in northeast Columbus on Tuesday morning near a day care center. A police dispatcher said that officers were called at the 4300 block of Cleveland Avenue just after 9:30 a.m. (NBC4 Columbus (WCMH))",
+"sources": [
+{
+"name": "10TV Columbus (WBNS)",
+"lean": "mainstream",
+"url": "https://www.10tv.com/article/news/local/1-dead-stabbing-northeast-columbus-cleveland-avenue/530-1643f6b7-e6f2-443a-8337-9c75dcb790cb"
+},
+{
+"name": "NBC4 Columbus (WCMH)",
+"lean": "mainstream",
+"url": "https://www.nbc4i.com/news/local-news/columbus/one-dead-in-northeast-columbus-stabbing/"
+}
+]
+},
+{
+"id": "national-trump-to-sign-protect-college-sports-act-at-the",
+"section": "national",
+"topics": [
+"politics"
+],
+"date": "Dec 29",
+"noRight": false,
+"headline": "Trump to sign Protect College Sports Act at the White House next week",
+"summary": "The bipartisan legislation seeks to regulate the big business of college sports and grant the NCAA antitrust protection shielding it from litigation over the enforcement of its rules. (Just the News)",
+"sources": [
+{
+"name": "Deseret News",
+"lean": "right",
+"url": "https://www.deseret.com/politics/2026/12/29/trump-to-sign-protect-college-sports-act/"
+},
+{
+"name": "Just the News",
+"lean": "right",
+"url": "https://justthenews.com/government/white-house/trump-sign-protect-college-sports-act-white-house-next-week?utm_source=justthenews.com&utm_medium=feed&utm_campaign=external-news-aggregators"
+},
+{
+"name": "ABC News",
+"lean": "mainstream",
+"url": "https://abcnews.com/US/wireStory/trump-sign-college-sports-bill-law-white-house-139243838"
+}
+]
+},
+{
+"id": "national-tech-ceos-to-testify-in-democrats-first-major-ai",
+"section": "national",
+"topics": [
+"politics",
+"tech"
+],
+"date": "Dec 29",
+"noRight": true,
+"headline": "Tech CEOs to testify in Democrats’ first major AI hearing for new Congress",
+"summary": "Elon Musk, Dario Amodei of Anthropic, Sundar Pichai of Alphabet, Sam Altman of OpenAI and Mark Zuckerberg of Meta will appear before House lawmakers Feb. 9. (NBC News)",
+"sources": [
+{
+"name": "NBC News",
+"lean": "mainstream",
+"url": "https://www.nbcnews.com/business/corporations/musk-altman-zuckerberg-amodei-testify-house-ai-hearing-rcna616915"
+},
+{
+"name": "CBS News",
+"lean": "mainstream",
+"url": "https://www.cbsnews.com/news/ai-ceos-to-testify-before-congress-in-february/"
+}
+]
+},
+{
+"id": "national-judge-trump-media-early-access-plan-likely-uncon",
+"section": "national",
+"topics": [
+"politics",
+"courts"
+],
+"date": "Dec 29",
+"noRight": true,
+"headline": "Judge: Trump Media early-access plan likely unconstitutional",
+"summary": "A judge said Tuesday that a plan that charges users for early access to President Donald Trump's social media posts is likely unconstitutional. (UPI)",
+"sources": [
+{
+"name": "UPI",
+"lean": "wire",
+"url": "https://www.upi.com/Top_News/US/2026/12/29/judge-trump-media-subscription-plan-likely-unconstitutional/1241798594070/"
+},
+{
+"name": "CBS News",
+"lean": "mainstream",
+"url": "https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/"
+}
+]
+},
+{
+"id": "national-woman-fatally-shot-by-oregon-officer-was-unarmed",
+"section": "national",
+"topics": [
+"courts"
+],
+"date": "Dec 29",
+"noRight": false,
+"headline": "Woman fatally shot by Oregon officer was unarmed, investigators say",
+"summary": "As the inquiry into the deadly police shooting of a Utah woman while she stopped in rural Oregon continues, officials of a nearby community with ties to the investigation have released a statement. (Fox 8 Cleveland)",
+"sources": [
+{
+"name": "Just the News",
+"lean": "right",
+"url": "https://justthenews.com/nation/crime/woman-shot-oregon-police-was-unarmed-state-investigators-say?utm_source=justthenews.com&utm_medium=feed&utm_campaign=external-news-aggregators"
+},
+{
+"name": "CBS News",
+"lean": "mainstream",
+"url": "https://www.cbsnews.com/news/katie-timmernan-shot-killed-oregon-police-officer-unarmed-investigators-say/"
+},
+{
+"name": "Fox 8 Cleveland",
+"lean": "mainstream",
+"url": "https://fox8.com/news/woman-fatally-shot-by-oregon-officer-was-unarmed-investigators-say/"
+}
+]
+},
+{
+"id": "national-the-christian-post-s-top-10-news-stories-of-2026",
+"section": "national",
+"topics": [
+"faith"
+],
+"date": "Dec 29",
+"noRight": false,
+"headline": "The Christian Post's Top 10 news stories of 2026 (part 2)",
+"summary": "The year 2026 reshaped American politics and tested Christians at home and abroad. In this second part of its look at the year's top 10 news stories, The Christian Post counts down the final five. (Christian Post)",
+"sources": [
+{
+"name": "The Federalist",
+"lean": "right",
+"url": "https://thefederalist.com/2026/12/29/here-are-the-top-10-most-insufferable-people-of-2026/?utm_source=rss&utm_medium=rss&utm_campaign=here-are-the-top-10-most-insufferable-people-of-2026"
+},
+{
+"name": "Christian Post",
+"lean": "right",
+"url": "https://www.christianpost.com/news/the-christian-posts-top-10-news-stories-of-2026-part-2.html"
+}
+]
+},
+{
+"id": "national-hackers-steal-code-from-google-gemini-in-cloud-t",
+"section": "national",
+"topics": [
+"tech"
+],
+"date": "Dec 29",
+"noRight": false,
+"headline": "Hackers steal code from Google Gemini in cloud testing environment",
+"summary": "Google announced Tuesday that it \"experienced a cyber intrusion\" last week in which a hacker stole code from versions of Google's Gemini AI models. (UPI)",
+"sources": [
+{
+"name": "New York Post",
+"lean": "right",
+"url": "https://nypost.com/2026/12/29/business/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach/"
+},
+{
+"name": "UPI",
+"lean": "wire",
+"url": "https://www.upi.com/Top_News/US/2026/12/29/hackers-steal-code-google-gemini/5991798568833/"
+},
+{
+"name": "CBS News",
+"lean": "mainstream",
+"url": "https://www.cbsnews.com/news/alphabet-gemini-code-stolen-cloud-breach/"
+}
+]
+},
+{
+"id": "national-j-j-moves-forward-with-5-5-billion-talc-settleme",
+"section": "national",
+"topics": [
+"health"
+],
+"date": "Dec 29",
+"noRight": false,
+"headline": "J&J moves forward with $5.5 billion talc settlement",
+"summary": "Johnson & Johnson said it will make an initial $3 billion payment early next year under a prior settlement over claims that its talc products can cause cancer. (CBS News)",
+"sources": [
+{
+"name": "New York Post",
+"lean": "right",
+"url": "https://nypost.com/2026/12/29/business/johnson-johnson-to-start-paying-out-5-5-billion-settlement-over-talc-cancer-claims/"
+},
+{
+"name": "CBS News",
+"lean": "mainstream",
+"url": "https://www.cbsnews.com/news/johnson-johnson-talc-settlement-ovarian-cancer-claims/"
+}
+]
+},
+{
+"id": "national-feds-expand-tesla-door-handle-probe-to-3-7m-vehi",
+"section": "national",
+"topics": [],
+"date": "Dec 29",
+"noRight": false,
+"headline": "Feds expand Tesla door handle probe to 3.7M vehicles",
+"summary": "The NHTSA upgraded its preliminary evaluation it began September 2025 covering 174,000 Model Y cars to a more advanced stage of investigation. (New York Post)",
+"sources": [
+{
+"name": "New York Post",
+"lean": "right",
+"url": "https://nypost.com/2026/12/29/business/feds-expand-tesla-door-handle-probe-to-3-7m-vehicles/"
+},
+{
+"name": "Al Jazeera",
+"lean": "mainstream",
+"url": "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country?traffic_source=rss"
+}
+]
+},
+{
+"id": "hemisphere-cuba-warns-un-security-council-that-us-strikes-t",
+"section": "hemisphere",
+"topics": [
+"politics",
+"world"
+],
+"date": "Dec 29",
+"noRight": true,
+"headline": "Cuba warns UN Security Council that US strikes threaten regional security",
+"summary": "Cuba warned the UN Security Council on Tuesday that US military action against the island threatens regional and international security, as Washington defended its strikes and accused Havana of building up an offensive military threat. (AFP)",
+"sources": [
+{
+"name": "AFP",
+"lean": "wire",
+"url": "https://www.france24.com/en/americas/20261229-cuba-warns-un-security-council-that-us-strikes-threaten-regional-security"
+},
+{
+"name": "UPI",
+"lean": "wire",
+"url": "https://www.upi.com/Top_News/World-News/2026/12/29/united-nations-emergency-meeting-military-strikes-cuba/6161798555885/"
+},
+{
+"name": "Al Jazeera",
+"lean": "mainstream",
+"url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss"
+},
+{
+"name": "The Hill",
+"lean": "mainstream",
+"url": "https://thehill.com/policy/international/6305490-watch-live-un-security-council-emergency-meeting-us-cuba-strikes/"
+}
+]
+},
+{
+"id": "hemisphere-what-does-trump-administration-s-justification-f",
+"section": "hemisphere",
+"topics": [
+"politics",
+"defense",
+"world"
+],
+"date": "Dec 29",
+"noRight": false,
+"headline": "What does Trump administration’s justification for Cuba strikes say about the drone threat landscape?",
+"summary": "Trump’s Cuba strike turns crude drones into a war trigger, testing presidential power and global precedent—see why the fallout matters. (Washington Examiner)",
+"sources": [
+{
+"name": "Washington Examiner",
+"lean": "right",
+"url": "https://www.washingtonexaminer.com/policy/defense/4846696/trump-administration-justification-cuba-strikes-drone-threat-landscape/"
+},
+{
+"name": "Deseret News",
+"lean": "right",
+"url": "https://www.deseret.com/politics/2026/12/29/latest-on-us-strikes-on-cuba-world-leaders-react/"
+},
+{
+"name": "BBC",
+"lean": "mainstream",
+"url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss"
+}
+]
+},
+{
+"id": "hemisphere-poll-finds-americans-oppose-cuba-strikes-by-near",
+"section": "hemisphere",
+"topics": [
+"defense",
+"world"
+],
+"date": "Dec 29",
+"noRight": false,
+"headline": "Poll finds Americans oppose Cuba strikes by nearly 2 to 1 margin",
+"summary": "Most Americans oppose U.S. airstrikes on Cuban weapons facilities, a new poll found, showing voters largely do not have an appetite for a new foreign conflict after months of dissatisfaction with the state of the Iran war. (The Hill)",
+"sources": [
+{
+"name": "New York Post",
+"lean": "right",
+"url": "https://nypost.com/2026/12/29/us-news/most-americans-oppose-us-airstrikes-on-cuba-polls/"
+},
+{
+"name": "Fox 8 Cleveland",
+"lean": "mainstream",
+"url": "https://fox8.com/news/poll-finds-americans-oppose-cuba-strikes-by-nearly-2-to-1-margin/"
+},
+{
+"name": "The Hill",
+"lean": "mainstream",
+"url": "https://thehill.com/policy/defense/6306057-americans-oppose-cuban-strikes-poll/"
+}
+]
+},
+{
+"id": "hemisphere-schumer-calls-for-rubio-hegseth-to-testify-under",
+"section": "hemisphere",
+"topics": [
+"politics",
+"defense",
+"world"
+],
+"date": "Dec 29",
+"noRight": true,
+"headline": "Schumer calls for Rubio, Hegseth to testify under oath over Cuba strikes",
+"summary": "Democratic Senate Leader Chuck Schumer (N.Y.) is leading the call for Secretary of State Marco Rubio and Defense Secretary Pete Hegseth to testify before Congress while under oath about the reason the Trump administration chose to launch strikes against Cuba. (The Hill)",
+"sources": [
+{
+"name": "Al Jazeera",
+"lean": "mainstream",
+"url": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss"
+},
+{
+"name": "The Hill",
+"lean": "mainstream",
+"url": "https://thehill.com/homenews/senate/6304951-schumer-demands-rubio-hegseth-testimony/"
+}
+]
+},
+{
+"id": "hemisphere-polymarket-bets-on-u-s-strikes-in-cuba-raise-ins",
+"section": "hemisphere",
+"topics": [
+"world"
+],
+"date": "Dec 29",
+"noRight": false,
+"headline": "Polymarket bets on U.S. strikes in Cuba raise insider trading concerns",
+"summary": "Newly created accounts on an online prediction market stood to collect approximately $143,000 from bets placed ahead of U.S. military strikes on Cuba. (UPI)",
+"sources": [
+{
+"name": "New York Post",
+"lean": "right",
+"url": "https://nypost.com/2026/12/29/world-news/lucrative-polymarket-bets-placed-before-us-strikes-on-cuba-report/"
+},
+{
+"name": "UPI",
+"lean": "wire",
+"url": "https://www.upi.com/Top_News/US/2026/12/29/latam-us-cuba-polymarket-strikes-insider-trading/8341798565316/"
+},
+{
+"name": "The Hill",
+"lean": "mainstream",
+"url": "https://thehill.com/policy/technology/6304939-cuba-attack-polymarket-bets-us-strikes-havana/"
+},
+{
+"name": "Defense News",
+"lean": "mainstream",
+"url": "https://www.defensenews.com/pentagon/2026/12/28/polymarket-bets-placed-before-us-strikes-on-cuba-report-says/"
+}
+]
+},
+{
+"id": "hemisphere-us-revokes-citizenship-of-former-ambassador-char",
+"section": "hemisphere",
+"topics": [
+"politics",
+"courts",
+"world"
+],
+"date": "Dec 29",
+"noRight": false,
+"headline": "US revokes citizenship of former ambassador charged with spying for Cuba: DOJ",
+"summary": "A former diplomat who admitted to spying for the Cuban government has officially been stripped of U.S. citizenship, the Department of Justice (DOJ) confirmed Tuesday. A federal judge on Dec. (The Hill)",
+"sources": [
+{
+"name": "Just the News",
+"lean": "right",
+"url": "https://justthenews.com/nation/crime/court-revokes-citizenship-former-us-ambassador-accused-spying-cuba?utm_source=justthenews.com&utm_medium=feed&utm_campaign=external-news-aggregators"
+},
+{
+"name": "The Hill",
+"lean": "mainstream",
+"url": "https://thehill.com/homenews/administration/6306406-former-diplomat-cuban-spy-loses-citizenship/"
+}
+]
+},
+{
+"id": "hemisphere-house-to-vote-next-week-on-cuba-war-powers-resol",
+"section": "hemisphere",
+"topics": [
+"politics",
+"defense",
+"world"
+],
+"date": "Dec 29",
+"noRight": false,
+"headline": "House to vote next week on Cuba war powers resolution limiting Trump",
+"summary": "Rep. Gregory Meeks (D-N.Y.), the incoming chair of the House Foreign Affairs Committee, said a Cuba war powers resolution is expected to hit the House floor next Tuesday. Meeks told MS NOW that he is working with Sen. (The Hill)",
+"sources": [
+{
+"name": "Just the News",
+"lean": "right",
+"url": "https://justthenews.com/government/congress/house-will-vote-cuba-war-powers-resolution-next-tuesday?utm_source=justthenews.com&utm_medium=feed&utm_campaign=external-news-aggregators"
+},
+{
+"name": "The Hill",
+"lean": "mainstream",
+"url": "https://thehill.com/homenews/house/6306450-house-democrats-plan-cuba-war-powers-resolution/"
+}
+]
+},
+{
+"id": "hemisphere-venezuelan-businessman-with-ties-to-nicolas-madu",
+"section": "hemisphere",
+"topics": [
+"business",
+"courts",
+"world"
+],
+"date": "Dec 29",
+"noRight": true,
+"headline": "Venezuelan businessman with ties to Nicolas Maduro faces charges in Miami",
+"summary": "A Venezuelan man with ties to former president Nicolas Maduro faces charges in Miami for a \"sprawling international money laundering conspiracy.\" (UPI)",
+"sources": [
+{
+"name": "UPI",
+"lean": "wire",
+"url": "https://www.upi.com/Top_News/US/2026/12/29/latam-us-venezuelan-man-charges-miami-maduro-money-laundering/9911798576553/"
+},
+{
+"name": "Al Jazeera",
+"lean": "mainstream",
+"url": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss"
+}
+]
+},
+{
+"id": "hemisphere-fidel-castro-s-exiled-daughter-tells-cuba-s-lead",
+"section": "hemisphere",
+"topics": [
+"world"
+],
+"date": "Dec 29",
+"noRight": false,
+"headline": "Fidel Castro’s exiled daughter tells Cuba’s leaders: ‘Realize you have lost’",
+"summary": "The exiled daughter of former Cuban leader Fidel Castro said she hopes the U.S. strikes in Havana on Monday will bring about lasting change for the country but cautioned that the limited military action may not bring about an end to the communist regime. (The Hill)",
+"sources": [
+{
+"name": "Just the News",
+"lean": "right",
+"url": "https://justthenews.com/world/latin-america/fidel-castros-exiled-daughter-urges-family-cuba-realize-you-have-lost-pursue?utm_source=justthenews.com&utm_medium=feed&utm_campaign=external-news-aggregators"
+},
+{
+"name": "CBS News",
+"lean": "mainstream",
+"url": "https://www.cbsnews.com/news/fidel-castro-daughter-alina-fernandez-cuba-government/"
+},
+{
+"name": "The Hill",
+"lean": "mainstream",
+"url": "https://thehill.com/policy/international/6305852-castro-daughter-havana-strikes/"
+}
+]
+},
+{
+"id": "global-finland-shoots-down-nuclear-capable-russian-miss",
+"section": "global",
+"topics": [
+"defense",
+"energy",
+"world"
+],
+"date": "Dec 29",
+"noRight": false,
+"headline": "Finland shoots down nuclear-capable Russian missile in first since WWII amid Putin warning",
+"summary": "Russian President Vladimir Putin blamed a malfunction after a Kh-101 cruise missile breached Finland's airspace, but Alexander Stubb blames Moscow. (Fox News)",
+"sources": [
+{
+"name": "Fox News",
+"lean": "right",
+"url": "https://www.foxnews.com/world/finland-shoots-nuclear-capable-russian-missile-first-wwii-putin-warning"
+},
+{
+"name": "CBS News",
+"lean": "mainstream",
+"url": "https://www.cbsnews.com/news/russia-finland-vladimir-putin-missile-crossed-border/"
+},
+{
+"name": "ABC News",
+"lean": "mainstream",
+"url": "https://abcnews.com/International/wireStory/putin-confirms-russian-missile-crossed-finland-week-unintentional-139215568"
+}
+]
+}
+],
+"held": [
+{
+"section": "national",
+"headline": "Christians found beheaded in Mozambique after jihadists raid pre-Christmas church service",
+"why": "Only Fox News so far",
+"url": "https://www.foxnews.com/world/christians-found-beheaded-mozambique-after-jihadists-raid-pre-christmas-church-service"
+},
+{
+"section": "hemisphere",
+"headline": "FAA loosens flight restrictions over Cuba following US military strikes",
+"why": "Only Fox 8 Cleveland so far",
+"url": "https://fox8.com/news/faa-loosens-flight-restrictions-over-cuba-following-us-military-strikes/"
+},
+{
+"section": "local",
+"headline": "DeWine signs bills addressing gaps in criminal investigations",
+"why": "Only NBC4 Columbus (WCMH) so far",
+"url": "https://www.nbc4i.com/news/local-news/dewine-signs-bills-addressing-gaps-in-criminal-investigations/"
+},
+{
+"section": "local",
+"headline": "Columbus man charged in ketamine-related crash has lengthy criminal history near Cleveland",
+"why": "Only NBC4 Columbus (WCMH) so far",
+"url": "https://www.nbc4i.com/news/local-news/columbus/columbus-man-charged-in-ketamine-related-crash-has-lengthy-criminal-history-near-cleveland/"
+},
+{
+"section": "global",
+"headline": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+"why": "Only Al Jazeera so far",
+"url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss"
+},
+{
+"section": "global",
+"headline": "Taiwan pushes back against Trump’s repeated suggestions the island is part of China",
+"why": "Only ABC News so far",
+"url": "https://abcnews.com/International/wireStory/taiwan-pushes-back-trumps-repeated-suggestions-island-part-139228994"
+},
+{
+"section": "global",
+"headline": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
+"why": "Only Al Jazeera so far",
+"url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss"
+},
+{
+"section": "national",
+"headline": "Trump Says Taiwan Is Part Of China, Drawing Second Rebuke From Taipei",
+"why": "Only Daily Wire so far",
+"url": "https://www.dailywire.com/news/trump-says-taiwan-is-part-of-china-drawing-second-rebuke-from-taipei"
+},
+{
+"section": "global",
+"headline": "ISIS terrorists behead at least 34 Christians kidnapped from church they then set fire to",
+"why": "Only New York Post so far",
+"url": "https://nypost.com/2026/12/29/world-news/isis-linked-terrorists-behead-at-least-34-christians-kidnapped-from-mozambique-church-they-then-set-fire-to/"
+},
+{
+"section": "local",
+"headline": "Ohio creates Male Wellness Month and a day for dads’ checkups; more bills signed, 2 vetoed",
+"why": "Only ABC6 Columbus (WSYX) so far",
+"url": "https://abc6onyourside.com/news/local/ohio-creates-male-wellness-month-and-a-day-for-dads-checkups-more-bills-signed-2-vetoed-hb59-hb127-hb141-hb207-hb220-hb428-hb603-hb639-hb757-sb331-sb398-student-directory-k-12-adopt-a-trail-ohio-history-connection-rental-home-marketplace-guarantees-act"
+},
+{
+"section": "local",
+"headline": "DeWine vetoes 'anti-vax' bill, citing measles outbreak",
+"why": "Only NBC4 Columbus (WCMH) so far",
+"url": "https://www.nbc4i.com/news/politics/dewine-vetoes-anti-vax-bill-citing-measles-outbreak/"
+},
+{
+"section": "national",
+"headline": "Montana Supreme Court strikes down laws restricting Medicaid funding for abortion",
+"why": "Only Christian Post so far",
+"url": "https://www.christianpost.com/news/montana-supreme-court-invalidates-pro-life-laws.html"
+},
+{
+"section": "national",
+"headline": "Hegseth’s father criticizes Fox News reporter",
+"why": "Only The Hill so far",
+"url": "https://thehill.com/homenews/media/6306614-pete-hegseth-father-criticizes-fox-news-reporter/"
+},
+{
+"section": "global",
+"headline": "Russia, Ukraine to release 1,400 prisoners of war in exchange",
+"why": "Only UPI so far",
+"url": "https://www.upi.com/Top_News/World-News/2026/12/29/ukraine-russia-prisoner-swap-POW/9991798570384/"
+},
+{
+"section": "national",
+"headline": "Trump to Return to Roots in 2027",
+"why": "Only Daily Signal so far",
+"url": "https://www.dailysignal.com/2026/12/29/trump-to-return-to-roots-in-2027/"
+}
+]
+}
